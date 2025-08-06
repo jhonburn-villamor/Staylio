@@ -23,3 +23,16 @@ D:\Staylio\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.
 D:\Staylio\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\refint\Staylio.Core.dll
 D:\Staylio\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.pdb
 D:\Staylio\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\ref\Staylio.Core.dll
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\bin\Debug\net9.0\Staylio.Core.deps.json
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\bin\Debug\net9.0\Staylio.Core.dll
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\bin\Debug\net9.0\Staylio.Core.pdb
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.csproj.AssemblyReference.cache
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.AssemblyInfoInputs.cache
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.AssemblyInfo.cs
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.csproj.CoreCompileInputs.cache
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.sourcelink.json
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.dll
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\refint\Staylio.Core.dll
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\Staylio.Core.pdb
+C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.Core\obj\Debug\net9.0\ref\Staylio.Core.dll

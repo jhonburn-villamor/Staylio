@@ -3957,38 +3957,45 @@
     ]
   },
   "packageFolders": {
-    "/Users/sherwinalegre/.nuget/packages/": {}
+    "C:\\Users\\Win11\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/Staylio.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Tests\\Staylio.Tests.csproj",
       "projectName": "Staylio.Tests",
-      "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/Staylio.Tests.csproj",
-      "packagesPath": "/Users/sherwinalegre/.nuget/packages/",
-      "outputPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/obj/",
+      "projectPath": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Tests\\Staylio.Tests.csproj",
+      "packagesPath": "C:\\Users\\Win11\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Tests\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "/Users/sherwinalegre/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\Win11\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Staylio.API.csproj": {
-              "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Staylio.API.csproj"
+            "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.API\\Staylio.API.csproj": {
+              "projectPath": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.API\\Staylio.API.csproj"
             },
-            "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj": {
-              "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj"
+            "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj": {
+              "projectPath": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj"
             },
-            "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj": {
-              "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj"
+            "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Infrastructure\\Staylio.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Infrastructure\\Staylio.Infrastructure.csproj"
             }
           }
         }
@@ -4042,7 +4049,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

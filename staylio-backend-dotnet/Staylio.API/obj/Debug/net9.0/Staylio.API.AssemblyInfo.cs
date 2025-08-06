@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Staylio.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+590fbf9853c78af307d041ae1716b0acfa89c762")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4bc741b2e939f28b12e8f0a4a9c4b3fd68e6921")]
 [assembly: System.Reflection.AssemblyProductAttribute("Staylio.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Staylio.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

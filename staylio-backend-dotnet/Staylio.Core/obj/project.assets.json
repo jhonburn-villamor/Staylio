@@ -545,19 +545,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\User\\.nuget\\packages\\": {}
+    "C:\\Users\\Win11\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj",
+      "projectUniqueName": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj",
       "projectName": "Staylio.Core",
-      "projectPath": "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj",
-      "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-      "outputPath": "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\obj\\",
+      "projectPath": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj",
+      "packagesPath": "C:\\Users\\Win11\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Win11\\Desktop\\Repositories\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Win11\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -610,7 +615,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

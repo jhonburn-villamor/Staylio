@@ -20,7 +20,7 @@ public class SaligpayService : ISaligpayService
     private readonly IMemoryCache _cache;
     private readonly ILogger<SaligpayService> _logger;
     private readonly IBookingService _bookingService;
-    
+
     private const string AccessTokenCacheKey = "saligpay_access_token";
     private const string RefreshTokenCacheKey = "saligpay_refresh_token";
 
@@ -36,7 +36,7 @@ public class SaligpayService : ISaligpayService
         _cache = cache;
         _logger = logger;
         _bookingService = bookingService;
-        
+
         _httpClient.BaseAddress = new Uri(_settings.BaseUrl);
         _httpClient.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
     }
@@ -83,18 +83,18 @@ public class SaligpayService : ISaligpayService
 
             var json = await response.Content.ReadAsStringAsync();
             _logger.LogInformation("Saligpay auth response: {Response}", json);
-            
+
             var authResponse = JsonSerializer.Deserialize<SaligpayAuthResponse>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
             if (authResponse == null)
             {
                 throw new InvalidOperationException("Failed to authenticate with Saligpay - null response");
             }
-            
+
             if (!authResponse.Success || authResponse.Data == null)
             {
                 throw new InvalidOperationException($"Failed to authenticate with Saligpay - unsuccessful response. Response: {json}");
             }
-            
+
             if (string.IsNullOrEmpty(authResponse.Data.AccessToken))
             {
                 throw new InvalidOperationException($"Failed to authenticate with Saligpay - empty access token. Response: {json}");
@@ -121,7 +121,7 @@ public class SaligpayService : ISaligpayService
         {
             var request = new { token = refreshToken, clientId = _settings.ClientId };
             var response = await _httpClient.PostAsJsonAsync("/api/oauth/jwt/refresh", request);
-            
+
             if (!response.IsSuccessStatusCode)
             {
                 return null;
@@ -168,31 +168,31 @@ public class SaligpayService : ISaligpayService
         try
         {
             var accessToken = await GetValidAccessTokenAsync();
-            
+
             var jsonRequest = JsonSerializer.Serialize(request);
             _logger.LogInformation("Sending Saligpay checkout request: {Request}", jsonRequest);
-            
+
             using var requestMessage = new HttpRequestMessage(HttpMethod.Post, "/api/checkout");
             requestMessage.Headers.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
             requestMessage.Content = new StringContent(jsonRequest, Encoding.UTF8, "application/json");
 
             var response = await _httpClient.SendAsync(requestMessage);
-            
+
             if (!response.IsSuccessStatusCode)
             {
                 var errorContent = await response.Content.ReadAsStringAsync();
-                _logger.LogError("Saligpay checkout API error: Status {StatusCode}, Response: {Response}, Request: {Request}", 
+                _logger.LogError("Saligpay checkout API error: Status {StatusCode}, Response: {Response}, Request: {Request}",
                     response.StatusCode, errorContent, jsonRequest);
                 throw new InvalidOperationException($"Saligpay API error: {response.StatusCode} - {errorContent}");
             }
 
             var json = await response.Content.ReadAsStringAsync();
             _logger.LogInformation("Saligpay checkout response: {Response}", json);
-            
+
             // First, try to deserialize as a wrapped response similar to auth
             var jsonDoc = JsonDocument.Parse(json);
             SaligpayCheckoutResponse? checkoutResponse = null;
-            
+
             if (jsonDoc.RootElement.TryGetProperty("data", out var dataElement))
             {
                 // Response is wrapped in a data object
@@ -203,13 +203,13 @@ public class SaligpayService : ISaligpayService
                 // Try direct deserialization
                 checkoutResponse = JsonSerializer.Deserialize<SaligpayCheckoutResponse>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
             }
-            
+
             if (checkoutResponse == null)
             {
                 throw new InvalidOperationException($"Failed to create checkout session - null response. Raw: {json}");
             }
 
-            _logger.LogInformation("Created Saligpay checkout session: SessionId={SessionId}, CheckoutUrl={CheckoutUrl}, SessionToken={SessionToken}, Status={Status}", 
+            _logger.LogInformation("Created Saligpay checkout session: SessionId={SessionId}, CheckoutUrl={CheckoutUrl}, SessionToken={SessionToken}, Status={Status}",
                 checkoutResponse.SessionId, checkoutResponse.CheckoutUrl, checkoutResponse.SessionToken, checkoutResponse.Status);
             return checkoutResponse;
         }
@@ -225,12 +225,12 @@ public class SaligpayService : ISaligpayService
         try
         {
             var accessToken = await GetValidAccessTokenAsync();
-            
+
             _logger.LogInformation("Getting payment status for checkout: {CheckoutId}", checkoutId);
-            
+
             // Try different endpoints for getting payment status
             var endpoints = new[] { $"/api/payments/{checkoutId}", $"/api/checkout/{checkoutId}/status", $"/api/checkout/status/{checkoutId}" };
-            
+
             foreach (var endpoint in endpoints)
             {
                 try
@@ -240,17 +240,17 @@ public class SaligpayService : ISaligpayService
                     requestMessage.Headers.Authorization = new AuthenticationHeaderValue("Bearer", accessToken);
 
                     var response = await _httpClient.SendAsync(requestMessage);
-                    
+
                     var json = await response.Content.ReadAsStringAsync();
-                    _logger.LogInformation("Saligpay payment status response: Status={StatusCode}, Response={Response}", 
+                    _logger.LogInformation("Saligpay payment status response: Status={StatusCode}, Response={Response}",
                         response.StatusCode, json);
-                    
+
                     if (response.IsSuccessStatusCode)
                     {
                         // Try to parse as wrapped response first
                         var jsonDoc = JsonDocument.Parse(json);
                         SaligpayPaymentStatus? paymentStatus = null;
-                        
+
                         if (jsonDoc.RootElement.TryGetProperty("data", out var dataElement))
                         {
                             // Response is wrapped in a data object
@@ -261,18 +261,18 @@ public class SaligpayService : ISaligpayService
                             // Try direct deserialization
                             paymentStatus = JsonSerializer.Deserialize<SaligpayPaymentStatus>(json, new JsonSerializerOptions { PropertyNameCaseInsensitive = true });
                         }
-                        
+
                         if (paymentStatus != null)
                         {
                             paymentStatus.Normalize();
-                            _logger.LogInformation("Successfully parsed payment status from endpoint {Endpoint}: PaymentId={PaymentId}, Status={Status}, Amount={Amount}", 
+                            _logger.LogInformation("Successfully parsed payment status from endpoint {Endpoint}: PaymentId={PaymentId}, Status={Status}, Amount={Amount}",
                                 endpoint, paymentStatus.PaymentId, paymentStatus.Status, paymentStatus.Amount);
                             return paymentStatus;
                         }
                     }
                     else
                     {
-                        _logger.LogWarning("Endpoint {Endpoint} returned error: Status {StatusCode}, Response: {Response}", 
+                        _logger.LogWarning("Endpoint {Endpoint} returned error: Status {StatusCode}, Response: {Response}",
                             endpoint, response.StatusCode, json);
                     }
                 }
@@ -281,7 +281,7 @@ public class SaligpayService : ISaligpayService
                     _logger.LogWarning(ex, "Failed to get payment status from endpoint: {Endpoint}", endpoint);
                 }
             }
-            
+
             throw new InvalidOperationException($"Failed to get payment status from any endpoint for checkout: {checkoutId}");
         }
         catch (Exception ex)
@@ -298,7 +298,7 @@ public class SaligpayService : ISaligpayService
             using var hmac = new HMACSHA256(Encoding.UTF8.GetBytes(_settings.WebhookSecret));
             var computedHash = hmac.ComputeHash(Encoding.UTF8.GetBytes(payload));
             var computedSignature = Convert.ToBase64String(computedHash);
-            
+
             return computedSignature == signature;
         }
         catch (Exception ex)
@@ -312,38 +312,92 @@ public class SaligpayService : ISaligpayService
     {
         try
         {
-            _logger.LogInformation("Processing Saligpay webhook: {Event} for payment: {PaymentId}", 
+            _logger.LogInformation("Processing Saligpay webhook: {Event} for payment: {PaymentId}",
                 webhook.Event, webhook.Data.PaymentId);
 
-            // Extract booking ID from metadata or reference number
-            if (!webhook.Data.Metadata.TryGetValue("bookingId", out var bookingIdStr) || 
-                !Guid.TryParse(bookingIdStr, out var bookingId))
+            // Try to get booking ID from metadata
+            Guid bookingId = Guid.Empty;
+            string bookingIdStr = null;
+
+            // First try to get the externalId from metadata (now it's the full booking GUID)
+            if (webhook.Data.Metadata.TryGetValue("externalId", out var externalId) &&
+                !string.IsNullOrEmpty(externalId))
             {
-                _logger.LogWarning("Booking ID not found in webhook metadata");
+                bookingIdStr = externalId;
+                _logger.LogInformation("Using externalId as booking ID: {BookingIdStr}", bookingIdStr);
+            }
+            // Otherwise try bookingId directly from metadata
+            else if (webhook.Data.Metadata.TryGetValue("bookingId", out bookingIdStr))
+            {
+                _logger.LogInformation("Found booking ID in metadata: {BookingIdStr}", bookingIdStr);
+            }
+
+            // Try to parse the booking ID
+            if (!string.IsNullOrEmpty(bookingIdStr) && Guid.TryParse(bookingIdStr, out bookingId))
+            {
+                _logger.LogInformation("Successfully parsed booking ID: {BookingId}", bookingId);
+            }
+            else
+            {
+                _logger.LogWarning("Failed to parse booking ID from string: {BookingIdStr}", bookingIdStr);
+            }
+
+            if (bookingId == Guid.Empty)
+            {
+                _logger.LogWarning("Booking ID not found or invalid in webhook metadata. ExternalId: {ExternalId}, BookingIdStr: {BookingIdStr}",
+                    externalId, bookingIdStr);
                 return false;
             }
 
-            switch (webhook.Event.ToLower())
+            // Map the payment status from the webhook data instead of event type
+            var incomingStatus = (webhook.Data.Status ?? "").ToUpper();
+            _logger.LogInformation("Processing payment status: {Status} (uppercase: {IncomingStatus}) for booking: {BookingId}", 
+                webhook.Data.Status, incomingStatus, bookingId);
+            
+            PaymentStatus paymentStatus;
+            switch (incomingStatus)
             {
-                case "payment.succeeded":
-                    await _bookingService.UpdatePaymentStatusAsync(bookingId, PaymentStatus.Paid);
-                    _logger.LogInformation("Payment succeeded for booking: {BookingId}", bookingId);
+                case "COMPLETED":
+                case "SUCCESS":
+                case "PAID":
+                    paymentStatus = PaymentStatus.Paid;
+                    _logger.LogInformation("Mapping status {Status} to Paid for booking: {BookingId}", incomingStatus, bookingId);
                     break;
                     
-                case "payment.failed":
-                    await _bookingService.UpdatePaymentStatusAsync(bookingId, PaymentStatus.Failed);
-                    _logger.LogInformation("Payment failed for booking: {BookingId}", bookingId);
+                case "FAILED":
+                case "FAILURE":
+                case "ERROR":
+                    paymentStatus = PaymentStatus.Failed;
+                    _logger.LogInformation("Mapping status {Status} to Failed for booking: {BookingId}", incomingStatus, bookingId);
                     break;
                     
-                case "payment.cancelled":
-                    await _bookingService.UpdatePaymentStatusAsync(bookingId, PaymentStatus.Failed);
-                    _logger.LogInformation("Payment cancelled for booking: {BookingId}", bookingId);
+                case "REFUNDED":
+                    paymentStatus = PaymentStatus.Failed; // Map refunded to failed since we don't have a refunded status
+                    _logger.LogInformation("Mapping status {Status} to Failed (refunded) for booking: {BookingId}", incomingStatus, bookingId);
+                    break;
+                    
+                case "CANCELLED":
+                case "CANCELED":
+                    paymentStatus = PaymentStatus.Failed;
+                    _logger.LogInformation("Mapping status {Status} to Failed (cancelled) for booking: {BookingId}", incomingStatus, bookingId);
+                    break;
+                    
+                case "PROCESSING":
+                case "PENDING":
+                    paymentStatus = PaymentStatus.Pending;
+                    _logger.LogInformation("Mapping status {Status} to Pending for booking: {BookingId}", incomingStatus, bookingId);
                     break;
                     
                 default:
-                    _logger.LogWarning("Unknown webhook event: {Event}", webhook.Event);
+                    paymentStatus = PaymentStatus.Pending;
+                    _logger.LogWarning("Unknown payment status: {Status}, defaulting to Pending for booking: {BookingId}", 
+                        incomingStatus, bookingId);
                     break;
             }
+            
+            // Update the booking payment status
+            await _bookingService.UpdatePaymentStatusAsync(bookingId, paymentStatus);
+            _logger.LogInformation("Updated booking {BookingId} payment status to {Status}", bookingId, paymentStatus);
 
             return true;
         }

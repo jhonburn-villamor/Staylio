@@ -20,6 +20,31 @@ const PaymentSuccess = () => {
 
   const bookingId = searchParams.get('bookingId');
 
+  // Helper function to normalize payment status (handle both string and number)
+  const normalizePaymentStatus = (status: any): number => {
+    if (typeof status === 'number') return status;
+    if (typeof status === 'string') {
+      const statusLower = status.toLowerCase();
+      if (statusLower === 'paid' || statusLower === 'completed' || statusLower === 'success') return 1;
+      if (statusLower === 'failed' || statusLower === 'cancelled' || statusLower === 'error') return 3;
+      if (statusLower === 'refunded') return 2;
+      if (statusLower === 'pending' || statusLower === 'processing') return 0;
+    }
+    return 0; // Default to pending
+  };
+
+  // Helper function to normalize booking status
+  const normalizeBookingStatus = (status: any): number => {
+    if (typeof status === 'number') return status;
+    if (typeof status === 'string') {
+      const statusLower = status.toLowerCase();
+      if (statusLower === 'confirmed' || statusLower === 'active') return 1;
+      if (statusLower === 'cancelled') return 2;
+      if (statusLower === 'completed') return 3;
+    }
+    return 0; // Default to pending
+  };
+
   useEffect(() => {
     const fetchBooking = async () => {
       console.log('[PaymentSuccess] Page loaded with bookingId:', bookingId);
@@ -43,8 +68,13 @@ const PaymentSuccess = () => {
         console.log('[PaymentSuccess] Booking status:', bookingData.status, '(0=Pending, 1=Confirmed)');
         console.log('[PaymentSuccess] Payment status:', bookingData.paymentStatus, '(0=Pending, 1=Paid, 2=Refunded, 3=Failed)');
         
+        // Normalize the payment status to handle both string and number values
+        const paymentStatus = normalizePaymentStatus(bookingData.paymentStatus);
+        bookingData.paymentStatus = paymentStatus; // Update the booking data with normalized status
+        console.log('[PaymentSuccess] Normalized payment status:', paymentStatus);
+        
         // Check if payment is actually successful
-        if (bookingData.paymentStatus === 0) { // 0 = Pending
+        if (paymentStatus === 0) { // 0 = Pending
           console.log('[PaymentSuccess] Payment is pending, will attempt to sync with Saligpay');
           
           // First, try to sync payment status from Saligpay
@@ -77,7 +107,7 @@ const PaymentSuccess = () => {
           
           // If still pending after sync, poll for updates
           const currentBooking = booking || bookingData;
-          if (currentBooking?.paymentStatus === 0) {
+          if (normalizePaymentStatus(currentBooking?.paymentStatus) === 0) {
             let attempts = 0;
             const maxAttempts = 5; // Reduced since we already tried sync
             
@@ -100,7 +130,10 @@ const PaymentSuccess = () => {
                 console.log('[PaymentSuccess] Payment status:', updatedBooking.paymentStatus, '(0=Pending, 1=Paid, 2=Refunded, 3=Failed)');
                 console.log('[PaymentSuccess] Booking status:', updatedBooking.status, '(0=Pending, 1=Confirmed)');
                 
-                if (updatedBooking.paymentStatus === 1) { // Payment confirmed
+                const updatedPaymentStatus = normalizePaymentStatus(updatedBooking.paymentStatus);
+                updatedBooking.paymentStatus = updatedPaymentStatus; // Normalize for UI
+                
+                if (updatedPaymentStatus === 1) { // Payment confirmed
                 console.log('[PaymentSuccess] Payment confirmed! Updating local storage...');
                 // Store as confirmed
                 const existingBookings = JSON.parse(localStorage.getItem('confirmedBookings') || '[]');
@@ -120,7 +153,7 @@ const PaymentSuccess = () => {
                   title: "Payment Confirmed!",
                   description: "Your booking has been successfully confirmed.",
                 });
-              } else if (updatedBooking.paymentStatus === 3) { // Payment failed (3 = Failed)
+              } else if (updatedPaymentStatus === 3) { // Payment failed (3 = Failed)
                 console.log('[PaymentSuccess] Payment failed! Redirecting to cancelled page...');
                 // Redirect to payment cancelled page
                 navigate(`/booking/payment-cancelled?bookingId=${bookingId}`);
@@ -144,7 +177,7 @@ const PaymentSuccess = () => {
             // Start checking
             setTimeout(checkPaymentStatus, 3000);
           }
-        } else if (bookingData.paymentStatus === 1) { // Already paid
+        } else if (paymentStatus === 1) { // Already paid
           // Store as confirmed
           const existingBookings = JSON.parse(localStorage.getItem('confirmedBookings') || '[]');
           const bookingExists = existingBookings.some((b: any) => b.id === bookingId);
@@ -159,7 +192,7 @@ const PaymentSuccess = () => {
           localStorage.setItem('pendingBookings', JSON.stringify(updatedPending));
           
           setIsCheckingPayment(false);
-        } else if (bookingData.paymentStatus === 3) { // Payment failed (3 = Failed)
+        } else if (paymentStatus === 3) { // Payment failed (3 = Failed)
           // Redirect to payment cancelled page
           navigate(`/booking/payment-cancelled?bookingId=${bookingId}`);
         }
@@ -207,7 +240,7 @@ const PaymentSuccess = () => {
                   Please wait while we confirm your payment...
                 </p>
               </>
-            ) : booking?.paymentStatus === 1 ? (
+            ) : normalizePaymentStatus(booking?.paymentStatus) === 1 ? (
               <>
                 <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                   <CheckCircleIcon className="h-10 w-10 text-green-600" />
@@ -243,8 +276,8 @@ const PaymentSuccess = () => {
                     </div>
                     <div>
                       <p className="text-text-subtle">Booking Status</p>
-                      <p className={`font-medium ${booking.status === 1 ? 'text-green-600' : 'text-yellow-600'}`}>
-                        {booking.status === 1 ? 'Confirmed' : 'Pending Payment'}
+                      <p className={`font-medium ${normalizeBookingStatus(booking.status) === 1 ? 'text-green-600' : 'text-yellow-600'}`}>
+                        {normalizeBookingStatus(booking.status) === 1 ? 'Confirmed' : 'Pending Payment'}
                       </p>
                     </div>
                     <div>
@@ -265,14 +298,14 @@ const PaymentSuccess = () => {
                     </div>
                     <div>
                       <p className="text-text-subtle">Payment Status</p>
-                      <p className={`font-medium ${booking.paymentStatus === 1 ? 'text-green-600' : 'text-yellow-600'}`}>
-                        {booking.paymentStatus === 1 ? 'Paid' : 'Processing'}
+                      <p className={`font-medium ${normalizePaymentStatus(booking.paymentStatus) === 1 ? 'text-green-600' : 'text-yellow-600'}`}>
+                        {normalizePaymentStatus(booking.paymentStatus) === 1 ? 'Paid' : 'Processing'}
                       </p>
                     </div>
                   </div>
                 </div>
 
-                {booking.paymentStatus === 1 ? (
+                {normalizePaymentStatus(booking.paymentStatus) === 1 ? (
                   <div className="bg-luxury-gold/10 border border-luxury-gold/20 rounded-lg p-4">
                     <p className="text-sm text-center">
                       A confirmation email has been sent to your registered email address with all booking details.
@@ -306,7 +339,10 @@ const PaymentSuccess = () => {
                               const updatedBooking = await bookingService.getBookingById(bookingId);
                               setBooking(updatedBooking);
                               
-                              if (updatedBooking.paymentStatus === 1) {
+                              const manualCheckStatus = normalizePaymentStatus(updatedBooking.paymentStatus);
+                              updatedBooking.paymentStatus = manualCheckStatus; // Normalize for UI
+                              
+                              if (manualCheckStatus === 1) {
                                 // Payment confirmed
                                 const existingBookings = JSON.parse(localStorage.getItem('confirmedBookings') || '[]');
                                 if (!existingBookings.some((b: any) => b.id === bookingId)) {
@@ -322,7 +358,7 @@ const PaymentSuccess = () => {
                                   title: "Payment Confirmed!",
                                   description: "Your booking has been successfully confirmed.",
                                 });
-                              } else if (updatedBooking.paymentStatus === 3) { // 3 = Failed
+                              } else if (manualCheckStatus === 3) { // 3 = Failed
                                 navigate(`/booking/payment-cancelled?bookingId=${bookingId}`);
                               } else {
                                 toast({

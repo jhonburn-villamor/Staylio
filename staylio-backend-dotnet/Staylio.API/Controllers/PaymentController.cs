@@ -7,6 +7,7 @@ using Staylio.Core.Enums;
 using Staylio.Core.Interfaces;
 using System.Security.Claims;
 using System.Text;
+using System.Text.Json;
 
 namespace Staylio.API.Controllers;
 
@@ -23,17 +24,20 @@ public class PaymentController : ControllerBase
     private readonly IBookingService _bookingService;
     private readonly ILogger<PaymentController> _logger;
     private readonly SaligpaySettings _saligpaySettings;
+    private readonly IConfiguration _configuration;
 
     public PaymentController(
         ISaligpayService saligpayService,
         IBookingService bookingService,
         ILogger<PaymentController> logger,
-        IOptions<SaligpaySettings> saligpaySettings)
+        IOptions<SaligpaySettings> saligpaySettings,
+        IConfiguration configuration)
     {
         _saligpayService = saligpayService;
         _bookingService = bookingService;
         _logger = logger;
         _saligpaySettings = saligpaySettings.Value;
+        _configuration = configuration;
     }
 
     [HttpPost("checkout/{bookingId}")]
@@ -66,12 +70,13 @@ public class PaymentController : ControllerBase
                 bookingId, booking.TotalPrice, booking.Room?.RoomNumber, booking.User?.Email);
             
             // Create checkout session
+            var apiBaseUrl = _configuration["ApiBaseUrl"] ?? $"{Request.Scheme}://{Request.Host}";
             var checkoutRequest = new SaligpayCheckoutRequest
             {
-                ExternalId = $"STAY-{booking.Id.ToString().Substring(0, 8).ToUpper()}",
+                ExternalId = booking.Id.ToString(), // Use full booking ID as external ID
                 Amount = (int)(booking.TotalPrice * 100), // Convert to minor units (cents)
                 Description = $"Booking for Room {booking.Room?.RoomNumber} - {booking.CheckIn:MMM dd} to {booking.CheckOut:MMM dd}",
-                WebhookUrl = $"{Request.Scheme}://{Request.Host}/api/payment/webhook",
+                WebhookUrl = $"{apiBaseUrl}/api/payment/webhook",
                 ReturnUrl = $"{_saligpaySettings.ReturnUrl}?bookingId={bookingId}",
                 Contact = new SaligpayContact
                 {
@@ -209,60 +214,101 @@ public class PaymentController : ControllerBase
 
     [HttpPost("webhook")]
     [AllowAnonymous]
-    public async Task<IActionResult> HandleWebhook()
+    public async Task<IActionResult> HandleWebhook([FromBody] PaymentWebhookDto paymentData)
     {
         try
         {
-            // Enable buffering to read the body multiple times
-            Request.EnableBuffering();
-            
-            // Read raw body for signature validation
-            using var reader = new StreamReader(Request.Body, Encoding.UTF8, leaveOpen: true);
-            var rawBody = await reader.ReadToEndAsync();
-            Request.Body.Position = 0;
+            var payloadJson = JsonSerializer.Serialize(paymentData, new JsonSerializerOptions { WriteIndented = true });
+            _logger.LogInformation("Received webhook payload: {PaymentData}", payloadJson);
 
-            _logger.LogInformation("Received webhook payload: {Payload}", rawBody);
-
-            // Get signature from headers (check different possible header names)
-            var signature = Request.Headers["X-Saligpay-Signature"].FirstOrDefault() 
-                          ?? Request.Headers["X-Signature"].FirstOrDefault()
-                          ?? Request.Headers["Saligpay-Signature"].FirstOrDefault();
-                          
-            if (string.IsNullOrEmpty(signature))
+            // Validate payment data
+            if (paymentData == null || string.IsNullOrEmpty(paymentData.Id))
             {
-                _logger.LogWarning("Webhook received without signature. Headers: {Headers}", 
-                    string.Join(", ", Request.Headers.Keys));
-                // For testing, allow webhooks without signature but log warning
-                // In production, you should return BadRequest();
+                _logger.LogWarning("Invalid payment webhook data received: PaymentData is null or ID is empty");
+                return BadRequest(new { message = "Invalid payment data" });
+            }
+
+            // Extract booking ID from external ID (now it's the full GUID)
+            string bookingIdString = paymentData.ExternalId;
+            _logger.LogInformation("Using ExternalId as booking ID: {BookingIdString}", bookingIdString);
+
+            // Log payment details
+            _logger.LogInformation("Payment webhook details - ID: {Id}, ExternalId: {ExternalId}, Amount: {Amount}, Status: {Status}, PaymentMethod: {PaymentMethod}, PaymentSessionId: {SessionId}",
+                paymentData.Id, paymentData.ExternalId, paymentData.Amount, paymentData.Status, 
+                paymentData.PaymentMethod?.Type, paymentData.PaymentSessionId);
+
+            // Process payment based on status
+            if (!string.IsNullOrEmpty(bookingIdString))
+            {
+                try
+                {
+                    // Try to find the booking and update its status
+                    var statusLower = paymentData.Status?.ToLower() ?? "";
+                    _logger.LogInformation("Processing payment with status: {Status} (lowercase: {StatusLower})", 
+                        paymentData.Status, statusLower);
+                    
+                    // Determine the event based on status
+                    string eventType = "payment.pending";
+                    if (statusLower == "success" || statusLower == "paid" || statusLower == "completed")
+                    {
+                        eventType = "payment.success";
+                    }
+                    else if (statusLower == "failed" || statusLower == "cancelled" || statusLower == "expired")
+                    {
+                        eventType = "payment.failed";
+                    }
+                    
+                    // Parse the booking ID to get the full GUID
+                    Guid fullBookingId = Guid.Empty;
+                    if (bookingIdString.Length >= 8)
+                    {
+                        // The bookingIdString is just the first 8 characters, we need to find the full GUID
+                        // For now, we'll store it as-is and let the service handle it
+                        _logger.LogInformation("Attempting to parse booking ID from string: {BookingIdString}", bookingIdString);
+                    }
+                    
+                    // Convert the webhook into a format the service expects
+                    var webhookPayload = new SaligpayWebhookPayload
+                    {
+                        Event = eventType,
+                        Data = new SaligpayPaymentStatus
+                        {
+                            PaymentId = paymentData.Id,
+                            Status = paymentData.Status,
+                            Amount = paymentData.Amount,
+                            Metadata = new Dictionary<string, string>
+                            {
+                                { "bookingId", bookingIdString }, // Add bookingId to metadata
+                                { "externalId", paymentData.ExternalId },
+                                { "paymentSessionId", paymentData.PaymentSessionId }
+                            }
+                        }
+                    };
+
+                    _logger.LogInformation("Created webhook payload with Event: {Event}, PaymentId: {PaymentId}", 
+                        webhookPayload.Event, webhookPayload.Data.PaymentId);
+
+                    // Process webhook using existing service
+                    var processed = await _saligpayService.ProcessWebhookAsync(webhookPayload);
+                    if (!processed)
+                    {
+                        _logger.LogWarning("Failed to process payment webhook through service. Webhook payload: {Payload}", 
+                            JsonSerializer.Serialize(webhookPayload, new JsonSerializerOptions { WriteIndented = true }));
+                    }
+                    else
+                    {
+                        _logger.LogInformation("Successfully processed payment webhook for booking: {BookingId}", bookingIdString);
+                    }
+                }
+                catch (Exception serviceEx)
+                {
+                    _logger.LogError(serviceEx, "Exception occurred while processing webhook through service. BookingIdString: {BookingIdString}, Status: {Status}", 
+                        bookingIdString, paymentData.Status);
+                }
             }
             else
             {
-                // Validate signature
-                if (!_saligpayService.ValidateWebhookSignature(rawBody, signature))
-                {
-                    _logger.LogWarning("Invalid webhook signature");
-                    return Unauthorized();
-                }
-            }
-
-            // Parse webhook payload
-            var options = new System.Text.Json.JsonSerializerOptions
-            {
-                PropertyNameCaseInsensitive = true
-            };
-            
-            var webhook = System.Text.Json.JsonSerializer.Deserialize<SaligpayWebhookPayload>(rawBody, options);
-            if (webhook == null)
-            {
-                _logger.LogError("Failed to parse webhook payload");
-                return BadRequest();
-            }
-
-            // Process webhook
-            var processed = await _saligpayService.ProcessWebhookAsync(webhook);
-            if (!processed)
-            {
-                return BadRequest();
+                _logger.LogWarning("No booking ID extracted, skipping webhook processing");
             }
 
             // Return success response
@@ -270,8 +316,9 @@ public class PaymentController : ControllerBase
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "Failed to process webhook");
-            // Return OK to avoid retries from Saligpay
+            _logger.LogError(ex, "Failed to process webhook. Full exception details: {ExceptionMessage}, StackTrace: {StackTrace}", 
+                ex.Message, ex.StackTrace);
+            // Return OK to avoid retries from payment provider
             return Ok(new { status = "error", message = "Internal error, will be processed later" });
         }
     }
