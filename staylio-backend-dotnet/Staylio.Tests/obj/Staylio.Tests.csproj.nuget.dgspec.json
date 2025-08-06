@@ -1,0 +1,366 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/Staylio.Tests.csproj": {}
+  },
+  "projects": {
+    "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Staylio.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Staylio.API.csproj",
+        "projectName": "Staylio.API",
+        "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Staylio.API.csproj",
+        "packagesPath": "/Users/sherwinalegre/.nuget/packages/",
+        "outputPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/sherwinalegre/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj": {
+                "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj"
+              },
+              "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj": {
+                "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.AspNetCore.Identity.UI": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj",
+        "projectName": "Staylio.Core",
+        "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj",
+        "packagesPath": "/Users/sherwinalegre/.nuget/packages/",
+        "outputPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/sherwinalegre/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Extensions.Identity.Stores": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj",
+        "projectName": "Staylio.Infrastructure",
+        "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj",
+        "packagesPath": "/Users/sherwinalegre/.nuget/packages/",
+        "outputPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/sherwinalegre/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj": {
+                "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.AspNetCore.SignalR.Core": {
+              "target": "Package",
+              "version": "[1.2.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.Extensions.Identity.Core": {
+              "target": "Package",
+              "version": "[9.0.7, )"
+            },
+            "Microsoft.IdentityModel.Tokens": {
+              "target": "Package",
+              "version": "[8.13.0, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[9.0.4, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.13.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/Staylio.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/Staylio.Tests.csproj",
+        "projectName": "Staylio.Tests",
+        "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/Staylio.Tests.csproj",
+        "packagesPath": "/Users/sherwinalegre/.nuget/packages/",
+        "outputPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/sherwinalegre/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Staylio.API.csproj": {
+                "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Staylio.API.csproj"
+              },
+              "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj": {
+                "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj"
+              },
+              "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj": {
+                "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Infrastructure/Staylio.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

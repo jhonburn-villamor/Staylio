@@ -1,0 +1,384 @@
+import { useEffect, useState } from "react";
+import { useSearchParams, useNavigate } from "react-router-dom";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { CheckCircleIcon, HomeIcon, FileTextIcon } from "lucide-react";
+import { Navigation } from "@/components/Navigation";
+import { bookingService } from "@/services/bookingService";
+import { paymentService } from "@/services/paymentService";
+import { useToast } from "@/hooks/use-toast";
+
+const PaymentSuccess = () => {
+  const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
+  const { toast } = useToast();
+  const [booking, setBooking] = useState<any>(null);
+  const [isLoading, setIsLoading] = useState(true);
+  const [isCheckingPayment, setIsCheckingPayment] = useState(true);
+  const [attemptCount, setAttemptCount] = useState(0);
+  const [canManualCheck, setCanManualCheck] = useState(false);
+
+  const bookingId = searchParams.get('bookingId');
+
+  useEffect(() => {
+    const fetchBooking = async () => {
+      console.log('[PaymentSuccess] Page loaded with bookingId:', bookingId);
+      console.log('[PaymentSuccess] URL params:', window.location.search);
+      
+      if (!bookingId) {
+        console.log('[PaymentSuccess] No booking ID found in URL');
+        setIsLoading(false);
+        return;
+      }
+
+      try {
+        // Wait a bit for webhook to process
+        console.log('[PaymentSuccess] Waiting 2 seconds for webhook to process...');
+        await new Promise(resolve => setTimeout(resolve, 2000));
+        
+        console.log('[PaymentSuccess] Fetching booking details for:', bookingId);
+        const bookingData = await bookingService.getBookingById(bookingId);
+        setBooking(bookingData);
+        console.log('[PaymentSuccess] Initial booking data:', bookingData);
+        console.log('[PaymentSuccess] Booking status:', bookingData.status, '(0=Pending, 1=Confirmed)');
+        console.log('[PaymentSuccess] Payment status:', bookingData.paymentStatus, '(0=Pending, 1=Paid, 2=Refunded, 3=Failed)');
+        
+        // Check if payment is actually successful
+        if (bookingData.paymentStatus === 0) { // 0 = Pending
+          console.log('[PaymentSuccess] Payment is pending, will attempt to sync with Saligpay');
+          
+          // First, try to sync payment status from Saligpay
+          try {
+            console.log('[PaymentSuccess] Attempting to sync payment status from Saligpay...');
+            const syncResult = await paymentService.syncPaymentStatus(bookingId);
+            console.log('[PaymentSuccess] Sync result:', syncResult);
+            
+            if (syncResult.paymentStatus !== 0) {
+              // Payment status has been updated, refetch booking
+              const updatedBooking = await bookingService.getBookingById(bookingId);
+              setBooking(updatedBooking);
+              
+              if (syncResult.paymentStatus === 1) {
+                console.log('[PaymentSuccess] Payment confirmed via sync!');
+                setIsCheckingPayment(false);
+                // Continue to store in localStorage below
+              } else if (syncResult.paymentStatus === 3) {
+                console.log('[PaymentSuccess] Payment failed via sync!');
+                navigate(`/booking/payment-cancelled?bookingId=${bookingId}`);
+                return;
+              }
+            } else {
+              console.log('[PaymentSuccess] Payment still pending after sync, will poll for updates');
+            }
+          } catch (syncError) {
+            console.error('[PaymentSuccess] Failed to sync payment status:', syncError);
+            // Continue with polling if sync fails
+          }
+          
+          // If still pending after sync, poll for updates
+          const currentBooking = booking || bookingData;
+          if (currentBooking?.paymentStatus === 0) {
+            let attempts = 0;
+            const maxAttempts = 5; // Reduced since we already tried sync
+            
+            const checkPaymentStatus = async () => {
+              if (attempts >= maxAttempts) {
+                // Max attempts reached, show pending status
+                setIsCheckingPayment(false);
+                setCanManualCheck(true);
+                return;
+              }
+              
+              attempts++;
+              setAttemptCount(attempts);
+              
+              try {
+                console.log('[PaymentSuccess] Checking payment status - Attempt:', attempts);
+                const updatedBooking = await bookingService.getBookingById(bookingId);
+                setBooking(updatedBooking);
+                console.log('[PaymentSuccess] Updated booking data:', updatedBooking);
+                console.log('[PaymentSuccess] Payment status:', updatedBooking.paymentStatus, '(0=Pending, 1=Paid, 2=Refunded, 3=Failed)');
+                console.log('[PaymentSuccess] Booking status:', updatedBooking.status, '(0=Pending, 1=Confirmed)');
+                
+                if (updatedBooking.paymentStatus === 1) { // Payment confirmed
+                console.log('[PaymentSuccess] Payment confirmed! Updating local storage...');
+                // Store as confirmed
+                const existingBookings = JSON.parse(localStorage.getItem('confirmedBookings') || '[]');
+                const bookingExists = existingBookings.some((b: any) => b.id === bookingId);
+                if (!bookingExists) {
+                  existingBookings.push(updatedBooking);
+                  localStorage.setItem('confirmedBookings', JSON.stringify(existingBookings));
+                }
+                
+                // Remove from pending bookings
+                const pendingBookings = JSON.parse(localStorage.getItem('pendingBookings') || '[]');
+                const updatedPending = pendingBookings.filter((b: any) => b.id !== bookingId);
+                localStorage.setItem('pendingBookings', JSON.stringify(updatedPending));
+                
+                setIsCheckingPayment(false);
+                toast({
+                  title: "Payment Confirmed!",
+                  description: "Your booking has been successfully confirmed.",
+                });
+              } else if (updatedBooking.paymentStatus === 3) { // Payment failed (3 = Failed)
+                console.log('[PaymentSuccess] Payment failed! Redirecting to cancelled page...');
+                // Redirect to payment cancelled page
+                navigate(`/booking/payment-cancelled?bookingId=${bookingId}`);
+              } else {
+                console.log('[PaymentSuccess] Payment still pending, checking again in 3 seconds...');
+                // Still pending, check again
+                setTimeout(checkPaymentStatus, 3000);
+              }
+            } catch (error) {
+              console.error('Error checking payment status:', error);
+              // Continue checking even if there's an error
+              if (attempts < maxAttempts) {
+                setTimeout(checkPaymentStatus, 3000);
+              } else {
+                setIsCheckingPayment(false);
+                setCanManualCheck(true);
+              }
+            }
+          };
+          
+            // Start checking
+            setTimeout(checkPaymentStatus, 3000);
+          }
+        } else if (bookingData.paymentStatus === 1) { // Already paid
+          // Store as confirmed
+          const existingBookings = JSON.parse(localStorage.getItem('confirmedBookings') || '[]');
+          const bookingExists = existingBookings.some((b: any) => b.id === bookingId);
+          if (!bookingExists) {
+            existingBookings.push(bookingData);
+            localStorage.setItem('confirmedBookings', JSON.stringify(existingBookings));
+          }
+          
+          // Remove from pending bookings
+          const pendingBookings = JSON.parse(localStorage.getItem('pendingBookings') || '[]');
+          const updatedPending = pendingBookings.filter((b: any) => b.id !== bookingId);
+          localStorage.setItem('pendingBookings', JSON.stringify(updatedPending));
+          
+          setIsCheckingPayment(false);
+        } else if (bookingData.paymentStatus === 3) { // Payment failed (3 = Failed)
+          // Redirect to payment cancelled page
+          navigate(`/booking/payment-cancelled?bookingId=${bookingId}`);
+        }
+      } catch (error) {
+        console.error('Failed to fetch booking:', error);
+        toast({
+          title: "Error",
+          description: "Failed to load booking details",
+          variant: "destructive"
+        });
+        setIsCheckingPayment(false);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    fetchBooking();
+  }, [bookingId, toast, navigate]);
+
+  if (isLoading) {
+    return (
+      <div className="min-h-screen bg-warm-gray">
+        <Navigation />
+        <div className="container mx-auto px-4 py-24 text-center">
+          <p className="text-xl">Loading booking details...</p>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="min-h-screen bg-warm-gray">
+      <Navigation />
+      
+      <div className="container mx-auto px-4 py-24">
+        <Card className="max-w-2xl mx-auto shadow-elegant">
+          <CardHeader className="text-center">
+            {isCheckingPayment ? (
+              <>
+                <div className="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4 animate-pulse">
+                  <div className="h-10 w-10 border-4 border-yellow-600 border-t-transparent rounded-full animate-spin" />
+                </div>
+                <CardTitle className="text-3xl">Processing Payment</CardTitle>
+                <p className="text-xl text-text-subtle mt-2">
+                  Please wait while we confirm your payment...
+                </p>
+              </>
+            ) : booking?.paymentStatus === 1 ? (
+              <>
+                <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <CheckCircleIcon className="h-10 w-10 text-green-600" />
+                </div>
+                <CardTitle className="text-3xl">Payment Successful!</CardTitle>
+                <p className="text-xl text-text-subtle mt-2">
+                  Thank you for your booking
+                </p>
+              </>
+            ) : (
+              <>
+                <div className="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <CheckCircleIcon className="h-10 w-10 text-yellow-600" />
+                </div>
+                <CardTitle className="text-3xl">Payment Pending</CardTitle>
+                <p className="text-xl text-text-subtle mt-2">
+                  Your booking is awaiting payment confirmation
+                </p>
+              </>
+            )}
+          </CardHeader>
+          
+          <CardContent className="space-y-6">
+            {booking ? (
+              <>
+                <div className="bg-background rounded-lg p-6 space-y-4">
+                  <h3 className="font-semibold text-lg mb-4">Booking Details</h3>
+                  
+                  <div className="grid grid-cols-2 gap-4 text-sm">
+                    <div>
+                      <p className="text-text-subtle">Booking Reference</p>
+                      <p className="font-medium">{booking.id.substring(0, 8).toUpperCase()}</p>
+                    </div>
+                    <div>
+                      <p className="text-text-subtle">Booking Status</p>
+                      <p className={`font-medium ${booking.status === 1 ? 'text-green-600' : 'text-yellow-600'}`}>
+                        {booking.status === 1 ? 'Confirmed' : 'Pending Payment'}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-text-subtle">Room</p>
+                      <p className="font-medium">{booking.room?.title || 'N/A'}</p>
+                    </div>
+                    <div>
+                      <p className="text-text-subtle">Check-in</p>
+                      <p className="font-medium">{new Date(booking.checkIn).toLocaleDateString()}</p>
+                    </div>
+                    <div>
+                      <p className="text-text-subtle">Check-out</p>
+                      <p className="font-medium">{new Date(booking.checkOut).toLocaleDateString()}</p>
+                    </div>
+                    <div>
+                      <p className="text-text-subtle">Total Amount</p>
+                      <p className="font-medium text-primary">₱{booking.totalPrice.toFixed(2)}</p>
+                    </div>
+                    <div>
+                      <p className="text-text-subtle">Payment Status</p>
+                      <p className={`font-medium ${booking.paymentStatus === 1 ? 'text-green-600' : 'text-yellow-600'}`}>
+                        {booking.paymentStatus === 1 ? 'Paid' : 'Processing'}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                {booking.paymentStatus === 1 ? (
+                  <div className="bg-luxury-gold/10 border border-luxury-gold/20 rounded-lg p-4">
+                    <p className="text-sm text-center">
+                      A confirmation email has been sent to your registered email address with all booking details.
+                    </p>
+                  </div>
+                ) : isCheckingPayment ? (
+                  <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
+                    <p className="text-sm text-center text-blue-800">
+                      We're verifying your payment. This usually takes just a moment...
+                    </p>
+                    {attemptCount > 3 && (
+                      <p className="text-xs text-center text-blue-600 mt-2">
+                        Still checking... (Attempt {attemptCount}/10)
+                      </p>
+                    )}
+                  </div>
+                ) : (
+                  <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+                    <p className="text-sm text-center text-yellow-800">
+                      Your payment is still being processed. You can check the status in "My Bookings".
+                    </p>
+                    {canManualCheck && (
+                      <div className="mt-3 text-center">
+                        <Button
+                          variant="outline"
+                          size="sm"
+                          onClick={async () => {
+                            setIsCheckingPayment(true);
+                            setCanManualCheck(false);
+                            try {
+                              const updatedBooking = await bookingService.getBookingById(bookingId);
+                              setBooking(updatedBooking);
+                              
+                              if (updatedBooking.paymentStatus === 1) {
+                                // Payment confirmed
+                                const existingBookings = JSON.parse(localStorage.getItem('confirmedBookings') || '[]');
+                                if (!existingBookings.some((b: any) => b.id === bookingId)) {
+                                  existingBookings.push(updatedBooking);
+                                  localStorage.setItem('confirmedBookings', JSON.stringify(existingBookings));
+                                }
+                                
+                                const pendingBookings = JSON.parse(localStorage.getItem('pendingBookings') || '[]');
+                                const updatedPending = pendingBookings.filter((b: any) => b.id !== bookingId);
+                                localStorage.setItem('pendingBookings', JSON.stringify(updatedPending));
+                                
+                                toast({
+                                  title: "Payment Confirmed!",
+                                  description: "Your booking has been successfully confirmed.",
+                                });
+                              } else if (updatedBooking.paymentStatus === 3) { // 3 = Failed
+                                navigate(`/booking/payment-cancelled?bookingId=${bookingId}`);
+                              } else {
+                                toast({
+                                  title: "Payment Still Processing",
+                                  description: "Your payment is still being processed. Please try again later.",
+                                  variant: "default"
+                                });
+                              }
+                            } catch (error) {
+                              toast({
+                                title: "Error",
+                                description: "Failed to check payment status",
+                                variant: "destructive"
+                              });
+                            } finally {
+                              setIsCheckingPayment(false);
+                              setCanManualCheck(true);
+                            }
+                          }}
+                        >
+                          Check Payment Status
+                        </Button>
+                      </div>
+                    )}
+                  </div>
+                )}
+              </>
+            ) : (
+              <div className="text-center py-8">
+                <p className="text-text-subtle">Booking details not available</p>
+              </div>
+            )}
+
+            <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+              <Button 
+                variant="default" 
+                onClick={() => navigate('/bookings')}
+                className="flex items-center gap-2"
+              >
+                <FileTextIcon className="h-4 w-4" />
+                View My Bookings
+              </Button>
+              <Button 
+                variant="outline" 
+                onClick={() => navigate('/')}
+                className="flex items-center gap-2"
+              >
+                <HomeIcon className="h-4 w-4" />
+                Back to Home
+              </Button>
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+    </div>
+  );
+};
+
+export default PaymentSuccess;

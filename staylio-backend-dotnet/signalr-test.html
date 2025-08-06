@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Staylio SignalR Test</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.7/signalr.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .notification {
+            background: #f0f8ff;
+            border: 1px solid #0066cc;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+        .error {
+            background: #ffebee;
+            border: 1px solid #f44336;
+            color: #d32f2f;
+        }
+        .success {
+            background: #e8f5e9;
+            border: 1px solid #4caf50;
+            color: #2e7d32;
+        }
+        input, button {
+            padding: 8px;
+            margin: 5px;
+        }
+        #messages {
+            height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Staylio SignalR Notification Test</h1>
+    
+    <div>
+        <label>JWT Token:</label>
+        <input type="text" id="token" placeholder="Paste your JWT token here" style="width: 400px;">
+        <button onclick="connect()">Connect</button>
+        <button onclick="disconnect()">Disconnect</button>
+    </div>
+    
+    <div>
+        <p>Status: <span id="status">Disconnected</span></p>
+    </div>
+    
+    <h2>Notifications</h2>
+    <div id="messages"></div>
+
+    <script>
+        let connection = null;
+
+        async function connect() {
+            const token = document.getElementById('token').value;
+            if (!token) {
+                alert('Please enter a JWT token');
+                return;
+            }
+
+            try {
+                connection = new signalR.HubConnectionBuilder()
+                    .withUrl("http://localhost:5222/hubs/notifications", {
+                        accessTokenFactory: () => token
+                    })
+                    .withAutomaticReconnect()
+                    .build();
+
+                // Register event handlers
+                connection.on("BookingConfirmed", (data) => {
+                    addMessage("Booking Confirmed", data, "success");
+                });
+
+                connection.on("BookingCancelled", (data) => {
+                    addMessage("Booking Cancelled", data, "error");
+                });
+
+                connection.on("PaymentConfirmed", (data) => {
+                    addMessage("Payment Confirmed", data, "success");
+                });
+
+                connection.on("RoomStatusUpdated", (data) => {
+                    addMessage("Room Status Updated", data, "notification");
+                });
+
+                connection.on("AdminNotification", (data) => {
+                    addMessage("Admin Notification", data, "notification");
+                });
+
+                // Connection event handlers
+                connection.onreconnecting(() => {
+                    document.getElementById('status').textContent = 'Reconnecting...';
+                });
+
+                connection.onreconnected(() => {
+                    document.getElementById('status').textContent = 'Connected';
+                    addMessage("System", { message: "Reconnected to server" }, "success");
+                });
+
+                connection.onclose(() => {
+                    document.getElementById('status').textContent = 'Disconnected';
+                    addMessage("System", { message: "Disconnected from server" }, "error");
+                });
+
+                await connection.start();
+                document.getElementById('status').textContent = 'Connected';
+                addMessage("System", { message: "Connected to SignalR hub" }, "success");
+
+            } catch (err) {
+                console.error(err);
+                addMessage("Error", { message: err.toString() }, "error");
+            }
+        }
+
+        async function disconnect() {
+            if (connection) {
+                await connection.stop();
+                connection = null;
+            }
+        }
+
+        function addMessage(type, data, cssClass) {
+            const messagesDiv = document.getElementById('messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'notification ' + cssClass;
+            
+            const time = new Date().toLocaleTimeString();
+            messageDiv.innerHTML = `
+                <strong>[${time}] ${type}:</strong><br>
+                <pre>${JSON.stringify(data, null, 2)}</pre>
+            `;
+            
+            messagesDiv.appendChild(messageDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        // Cleanup on page unload
+        window.addEventListener('beforeunload', () => {
+            if (connection) {
+                connection.stop();
+            }
+        });
+    </script>
+</body>
+</html>

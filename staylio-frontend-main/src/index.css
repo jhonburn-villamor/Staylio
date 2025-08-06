@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Minimalist color scheme matching Staylio logo */
+    --background: 28 25% 95%; /* Warm cream background */
+    --foreground: 210 20% 25%; /* Dark navy from logo */
+
+    --card: 28 25% 95%; /* Warm cream background */
+    --card-foreground: 210 20% 25%; /* Dark navy from logo */
+
+    --popover: 28 25% 95%; /* Warm cream background */
+    --popover-foreground: 210 20% 25%; /* Dark navy from logo */
+
+    --primary: 210 20% 25%; /* Dark navy from logo */
+    --primary-foreground: 28 25% 95%; /* Warm cream */
+
+    --secondary: 28 15% 88%; /* Lighter cream for secondary elements */
+    --secondary-foreground: 210 20% 25%; /* Dark navy */
+
+    --muted: 28 15% 88%; /* Lighter cream */
+    --muted-foreground: 210 15% 45%; /* Lighter navy */
+
+    --accent: 35 85% 55%; /* Golden accent from logo */
+    --accent-foreground: 210 20% 25%; /* Dark navy */
+
+    --destructive: 0 70% 58%;
+    --destructive-foreground: 28 25% 95%; /* Warm cream */
+
+    --border: 28 15% 88%; /* Lighter cream */
+    --input: 28 15% 88%; /* Lighter cream */
+    --ring: 35 85% 55%; /* Golden accent */
+
+    /* Staylio-specific design tokens */
+    --luxury-gold: 35 85% 55%; /* Golden accent from logo */
+    --luxury-gold-light: 35 85% 65%; /* Lighter golden accent */
+    --hotel-blue: 210 20% 25%; /* Dark navy from logo */
+    --hotel-blue-light: 210 20% 35%; /* Lighter navy */
+    --warm-gray: 28 15% 88%; /* Lighter cream */
+    --text-subtle: 210 15% 45%; /* Lighter navy */
+    --navy-deep: 210 20% 25%; /* Dark navy */
+    --ivory-soft: 28 25% 95%; /* Warm cream */
+    --teal-accent: 35 85% 55%; /* Golden accent */
+    --rose-blush: 28 15% 88%; /* Lighter cream */
+    
+    /* Shadows - Minimalist approach */
+    --shadow-elegant: 0 4px 12px -4px hsl(var(--hotel-blue) / 0.08);
+    --shadow-card: 0 2px 8px -2px hsl(var(--hotel-blue) / 0.04);
+    --shadow-accent: 0 4px 12px -4px hsl(var(--luxury-gold) / 0.15);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 28 25% 95%; /* Warm cream */
+    --sidebar-foreground: 210 20% 25%; /* Dark navy */
+    --sidebar-primary: 210 20% 25%; /* Dark navy */
+    --sidebar-primary-foreground: 28 25% 95%; /* Warm cream */
+    --sidebar-accent: 35 85% 55%; /* Golden accent */
+    --sidebar-accent-foreground: 210 20% 25%; /* Dark navy */
+    --sidebar-border: 28 15% 88%; /* Lighter cream */
+    --sidebar-ring: 35 85% 55%; /* Golden accent */
+  }
+
+  .dark {
+    --background: 210 20% 25%; /* Dark navy */
+    --foreground: 28 25% 95%; /* Warm cream */
+
+    --card: 210 20% 25%; /* Dark navy */
+    --card-foreground: 28 25% 95%; /* Warm cream */
+
+    --popover: 210 20% 25%; /* Dark navy */
+    --popover-foreground: 28 25% 95%; /* Warm cream */
+
+    --primary: 35 85% 55%; /* Golden accent */
+    --primary-foreground: 210 20% 25%; /* Dark navy */
+
+    --secondary: 210 15% 30%; /* Slightly lighter navy */
+    --secondary-foreground: 28 25% 95%; /* Warm cream */
+
+    --muted: 210 15% 30%; /* Slightly lighter navy */
+    --muted-foreground: 28 20% 85%; /* Lighter cream */
+
+    --accent: 35 85% 55%; /* Golden accent */
+    --accent-foreground: 210 20% 25%; /* Dark navy */
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 28 25% 95%; /* Warm cream */
+
+    --border: 210 15% 30%; /* Slightly lighter navy */
+    --input: 210 15% 30%; /* Slightly lighter navy */
+    --ring: 35 85% 55%; /* Golden accent */
+    
+    --sidebar-background: 210 20% 25%; /* Dark navy */
+    --sidebar-foreground: 28 25% 95%; /* Warm cream */
+    --sidebar-primary: 35 85% 55%; /* Golden accent */
+    --sidebar-primary-foreground: 210 20% 25%; /* Dark navy */
+    --sidebar-accent: 28 15% 88%; /* Lighter cream */
+    --sidebar-accent-foreground: 210 20% 25%; /* Dark navy */
+    --sidebar-border: 210 15% 30%; /* Slightly lighter navy */
+    --sidebar-ring: 35 85% 55%; /* Golden accent */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

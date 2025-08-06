@@ -1,0 +1,12 @@
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/bin/Debug/net9.0/Staylio.Core.deps.json
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/bin/Debug/net9.0/Staylio.Core.dll
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/bin/Debug/net9.0/Staylio.Core.pdb
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/Staylio.Core.csproj.AssemblyReference.cache
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/Staylio.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/Staylio.Core.AssemblyInfoInputs.cache
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/Staylio.Core.AssemblyInfo.cs
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/Staylio.Core.csproj.CoreCompileInputs.cache
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/Staylio.Core.dll
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/refint/Staylio.Core.dll
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/Staylio.Core.pdb
+/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/Debug/net9.0/ref/Staylio.Core.dll

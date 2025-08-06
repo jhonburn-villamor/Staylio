@@ -1,0 +1,1120 @@
+2025-07-25 00:28:51.876 +08:00 [INF] User logged in: admin@staylio.com
+2025-07-25 00:36:25.479 +08:00 [INF] User logged in: jwindom25@yahoo.co202025-07-25 00:41:48.142 +08:00 [INF] User logged in: admin@staylio.com
+2025-07-25 01:38:23.467 +08:00 [INF] Application is shutting down...
+m
+2025-07-25 01:38:23.467 +08:00 [INF] Application is shutting down...
+leForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:23:30.500 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:23:30.500 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:23:30.565 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:23:30.565 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in database then an object instance won't be created in the query. Add a required property to create instances with null values for other properties or mark the incoming navigation as required to always create an instance.
+2025-07-25 01:23:51.351 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:23:51.430 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:23:51.430 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:23:51.485 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:23:51.485 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in database then an object instance won't be created in the query. Add a required property to create instances with null values for other properties or mark the incoming navigation as required to always create an instance.
+2025-07-25 01:32:27.671 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:32:27.734 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:32:27.735 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:32:27.785 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:32:27.785 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in database then an object instance won't be created in the query. Add a required property to create instances with null values for other properties or mark the incoming navigation as required to always create an instance.
+2025-07-25 01:32:45.507 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:32:45.647 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:32:45.648 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:32:45.701 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:32:45.701 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in database then an object instance won't be created in the query. Add a required property to create instances with null values for other properties or mark the incoming navigation as required to always create an instance.
+2025-07-25 01:33:01.976 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:33:02.041 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:33:02.041 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:33:02.093 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:33:02.093 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:33:03.535 +08:00 [INF] Rooms already seeded
+2025-07-25 01:33:03.605 +08:00 [INF] Seeded 3 optional beds
+2025-07-25 01:33:03.670 +08:00 [INF] Seeded 44 amenities
+2025-07-25 01:33:03.896 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:33:03.988 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:33:04.064 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sock2025-07-25 01:33:04.064 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsyn2025-07-25 01:33:04.077 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.2025-07-25 01:33:04.077 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Program.cs:line 176
+2025-07-25 01:38:37.427 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:38:37.521 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:38:37.522 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:38:37.593 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:38:37.593 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:38:39.996 +08:00 [INF] Rooms already seeded
+2025-07-25 01:38:40.001 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:38:40.007 +08:00 [INF] Amenities already seeded
+2025-07-25 01:38:40.056 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:38:40.143 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:38:40.206 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 01:38:40.206 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:38:40.207 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:38:40.207 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 01:38:53.572 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-07-25 01:38:53.835 +08:00 [ERR] Failed executing DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id"::text AS "Id", a."Name", a."Description", a."Icon", a."Category"::int AS "Category", a."IsActive", a."DisplayOrder", a."2025-07-25 01:38:53.835 +08:00 [ERR] Failed executing DbCommand (6ms) [Par2025-07-25 01:38:53.856 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views2025-07-25 01:38:53.856 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 22P02
+    MessageText: invalid input syntax for type integer: "Views"
+    File: numutils.c
+    Line: 619
+    Routine: pg_strtoint32_safe
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.2025-07-25 01:38:53.869 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async,2025-07-25 01:38:53.869 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Staylio.API.Controllers.AmenitiesController.GetAmenities() in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Controllers/AmenitiesController.cs:line 25
+   at lambda_method344(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Dia2025-07-25 01:38:58.116 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:38:58.116 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method478(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method477(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:38:59.283 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:38:59.283 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method478(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method477(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:38:59.285 +08:00 [ERR] Failed executing DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT a."Id"::text AS "Id", a."Name", a."Description", a."Icon", a."Category"::int AS "Category", a."IsActive", a."DisplayOrder", a."2025-07-25 01:38:59.285 +08:00 [ERR] Failed executing DbCommand (2ms) [Par2025-07-25 01:38:59.288 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views2025-07-25 01:38:59.288 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+  Exception data:
+    Severity: ERROR
+    SqlState: 22P02
+    MessageText: invalid input syntax for type integer: "Views"
+    File: numutils.c
+    Line: 619
+    Routine: pg_strtoint32_safe
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.2025-07-25 01:38:59.297 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async,2025-07-25 01:38:59.297 +08:00 [ERR] An unhandled exception has occurred while executing the request.
+Npgsql.PostgresException (0x80004005): 22P02: invalid input syntax for type integer: "Views"
+   at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Staylio.API.Controllers.AmenitiesController.GetAmenities() in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Controllers/AmenitiesController.cs:line 25
+   at lambda_method344(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+  Exception data:
+    Severity: ERROR
+    SqlState: 22P02
+    MessageText: invalid input syntax for type integer: "Views"
+    File: numutils.c
+    Line: 619
+    Routine: pg_strtoint32_safe
+2025-07-25 01:41:14.122 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:41:14.173 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:41:14.173 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:41:14.207 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:41:14.207 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:41:15.347 +08:00 [INF] Rooms already seeded
+2025-07-25 01:41:15.352 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:41:15.358 +08:00 [INF] Amenities already seeded
+2025-07-25 01:41:15.412 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:41:15.496 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:41:15.555 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 01:41:15.555 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:41:15.556 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:41:15.556 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 01:41:18.506 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-07-25 01:41:25.089 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:41:25.089 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method392(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method391(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:41:53.451 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:41:53.451 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method392(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method391(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:41:58.901 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:41:58.901 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method392(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method391(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:43:41.377 +08:00 [INF] Application is shutting down...
+esolutionContext)
+   at Staylio.API.Controllers.RoomsController.GetAllRooms() in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Controllers/RoomsController.cs:line 32
+2025-07-25 01:43:41.377 +08:00 [INF] Application is shutting down...
+leForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:43:03.615 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:43:03.616 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:43:03.744 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:43:03.744 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:43:04.837 +08:00 [INF] Rooms already seeded
+2025-07-25 01:43:04.842 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:43:04.851 +08:00 [INF] Amenities already seeded
+2025-07-25 01:43:04.905 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:43:04.973 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:43:05.032 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sock2025-07-25 01:43:05.032 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsyn2025-07-25 01:43:05.044 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.2025-07-25 01:43:05.044 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Program.cs:line 176
+2025-07-25 01:43:54.097 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:43:54.170 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:43:54.170 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:43:54.215 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:43:54.215 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:43:55.566 +08:00 [INF] Rooms already seeded
+2025-07-25 01:43:55.571 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:43:55.578 +08:00 [INF] Amenities already seeded
+2025-07-25 01:43:55.641 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:43:55.727 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:43:55.791 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 01:43:55.791 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:43:55.791 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:43:55.792 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+1 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:43:55.791 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:43:55.792 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 01:44:00.763 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:44:00.821 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:44:00.822 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:44:00.859 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:44:00.859 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:44:01.897 +08:00 [INF] Rooms already seeded
+2025-07-25 01:44:01.902 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:44:01.909 +08:00 [INF] Amenities already seeded
+2025-07-25 01:44:01.956 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:44:02.022 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:44:02.068 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 01:44:02.069 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:44:02.069 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:44:02.069 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 01:49:10.629 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-07-25 01:49:10.967 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:49:10.967 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method380(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method379(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:49:17.918 +08:00 [ERR] Error occurred while fetching available rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Ver2025-07-25 01:49:17.918 +08:00 [ERR] Error occurred while fetching available rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method380(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method379(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method379(Closu2025-07-25 01:49:28.614 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:49:28.614 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method380(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method379(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:49:28.779 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:49:28.779 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method380(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method379(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:49:33.855 +08:00 [INF] User logged in: jwindom25@yahoo.com
+2025-07-25 01:49:33.885 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.02025-07-25 01:49:33.885 +08:00 [ERR] Error occurred while fetching rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method380(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method379(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception sta2025-07-25 01:49:41.555 +08:00 [ERR] Error occurred while fetching available rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Ver2025-07-25 01:49:41.555 +08:00 [ERR] Error occurred while fetching available rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method380(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method379(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method379(Closu2025-07-25 01:49:57.316 +08:00 [ERR] Error occurred while fetching available rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Ver2025-07-25 01:49:57.316 +08:00 [ERR] Error occurred while fetching available rooms
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[Staylio.Core.Entities.Room, Staylio.Core, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[Staylio.API.Controllers.RoomDto, Staylio.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> AutoMapper.AutoMapperMappingException: Missing type map configuration or unsupported mapping.
+
+Mapping types:
+Room -> RoomDto
+Staylio.Core.Entities.Room -> Staylio.API.Controllers.RoomDto
+   at lambda_method380(Closure, Room, RoomDto, ResolutionContext)
+   at lambda_method379(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method379(Closu2025-07-25 01:50:20.907 +08:00 [ERR] Failed executing DbCommand (4ms) [Parameters=[@__checkIn_0='?' (DbType = DateTime), @__checkOut_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT DISTINCT b."RoomId"
+FROM "Bookings" AS b
+WHERE b."St2025-07-25 01:50:20.907 +08:00 [ERR] Failed executing DbCommand (4ms) [Parameters=[@__checkIn_0='?' (DbType = DateTime), @__checkOut_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT DISTINCT b."2025-07-25 01:50:20.921 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 't2025-07-25 01:50:20.921 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.In2025-07-25 01:50:20.924 +08:00 [ERR] Error occurred while fetching available rooms
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateT2025-07-25 01:50:20.924 +08:00 [ERR] Error occurred while fetching available rooms
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Staylio.Infrastructure.Services.RoomService.GetAvailableRoomsAsync(DateTime checkIn, DateTime checkOut) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.I2025-07-25 01:51:50.514 +08:00 [INF] Application is shutting down...
+ollers.RoomsController.GetAvailableRooms(DateTime checkIn, DateTime checkOut) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Controllers/RoomsController.cs:line 54
+2025-07-25 01:51:50.514 +08:00 [INF] Application is shutting down...
+2025-07-25 01:52:07.025 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:52:07.079 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:52:07.079 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:52:07.116 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:52:07.116 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:52:08.193 +08:00 [INF] Rooms already seeded
+2025-07-25 01:52:08.198 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:52:08.204 +08:00 [INF] Amenities already seeded
+2025-07-25 01:52:08.246 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:52:08.310 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:52:08.356 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 01:52:08.356 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:52:08.356 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:52:08.357 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 01:52:17.318 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-07-25 01:52:17.584 +08:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[@__checkIn_0='?' (DbType = DateTime), @__checkOut_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT DISTINCT b."RoomId"
+FROM "Bookings" AS b
+WHERE b."St2025-07-25 01:52:17.584 +08:00 [ERR] Failed executing DbCommand (3ms) [Parameters=[@__checkIn_0='?' (DbType = DateTime), @__checkOut_1='?' (DbType = DateTime)], CommandType='"Text"', CommandTimeout='30']
+SELECT DISTINCT b."2025-07-25 01:52:17.597 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 't2025-07-25 01:52:17.597 +08:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Staylio.Infrastructure.Data.ApplicationDbContext'.
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.In2025-07-25 01:52:17.600 +08:00 [ERR] Error occurred while fetching available rooms
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateT2025-07-25 01:52:17.600 +08:00 [ERR] Error occurred while fetching available rooms
+System.ArgumentException: Cannot write DateTime with Kind=Unspecified to PostgreSQL type 'timestamp with time zone', only UTC is supported. Note that it's not possible to mix DateTimes with different Kinds in an array, range, or multirange. (Parameter 'value')
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(DateTime value, Nullable`1 expectedPgTypeId, Boolean validateOnly)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver.<>c.<CreateResolver>b__0_0(DateTimeConverterResolver`1 resolver, DateTime value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.Converters.DateTimeConverterResolver`1.Get(T value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgConverterResolver`1.GetAsObjectInternal(PgTypeInfo typeInfo, Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgResolverTypeInfo.GetResolutionAsObject(Object value, Nullable`1 expectedPgTypeId)
+   at Npgsql.Internal.PgTypeInfo.GetObjectResolution(Object value)
+   at Npgsql.NpgsqlParameter.ResolveConverter(PgTypeInfo typeInfo)
+   at Npgsql.NpgsqlParameter.ResolveTypeInfo(PgSerializerOptions options)
+   at Npgsql.NpgsqlParameterCollection.ProcessParameters(PgSerializerOptions options, Boolean validateValues, CommandType commandType)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)
+   at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.InitializeReaderAsync(AsyncEnumerator enumerator, CancellationToken cancellationToken)
+   at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.AsyncEnumerator.MoveNextAsync()
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ToListAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at Staylio.Infrastructure.Services.RoomService.GetAvailableRoomsAsync(DateTime checkIn, DateTime checkOut) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.I2025-07-25 01:52:51.098 +08:00 [INF] Application is shutting down...
+ollers.RoomsController.GetAvailableRooms(DateTime checkIn, DateTime checkOut) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Controllers/RoomsController.cs:line 54
+2025-07-25 01:52:51.098 +08:00 [INF] Application is shutting down...
+2025-07-25 01:53:14.285 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:53:14.347 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:53:14.348 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:53:14.437 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:53:14.437 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:53:15.935 +08:00 [INF] Rooms already seeded
+2025-07-25 01:53:15.941 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:53:15.948 +08:00 [INF] Amenities already seeded
+2025-07-25 01:53:15.996 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:53:16.152 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:53:16.212 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 01:53:16.212 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:53:16.212 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:53:16.212 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:53:16.212 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:53:16.212 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 01:53:46.700 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:53:46.762 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:53:46.763 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:53:46.799 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:53:46.799 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:53:47.908 +08:00 [INF] Rooms already seeded
+2025-07-25 01:53:47.913 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:53:47.919 +08:00 [INF] Amenities already seeded
+2025-07-25 01:53:47.961 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:53:48.020 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:53:48.072 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sock2025-07-25 01:53:48.072 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsyn2025-07-25 01:53:48.082 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.2025-07-25 01:53:48.082 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Program.cs:line 176
+2025-07-25 01:54:03.839 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:54:03.914 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:54:03.915 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:54:03.964 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:54:03.964 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:54:05.081 +08:00 [INF] Rooms already seeded
+2025-07-25 01:54:05.085 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:54:05.094 +08:00 [INF] Amenities already seeded
+2025-07-25 01:54:05.145 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:54:05.214 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:54:05.269 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sock2025-07-25 01:54:05.269 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsyn2025-07-25 01:54:05.279 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.2025-07-25 01:54:05.279 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Program.cs:line 176
+2025-07-25 01:56:49.225 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:56:49.287 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:56:49.287 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:56:49.326 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:56:49.326 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:56:50.411 +08:00 [INF] Rooms already seeded
+2025-07-25 01:56:50.416 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:56:50.424 +08:00 [INF] Amenities already seeded
+2025-07-25 01:56:50.477 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:56:50.545 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:56:50.601 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sock2025-07-25 01:56:50.601 +08:00 [ERR] Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsyn2025-07-25 01:56:50.610 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.2025-07-25 01:56:50.610 +08:00 [FTL] Application start-up failed
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5222: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Address already in use
+ ---> System.Net.Sockets.SocketException (48): Address already in use
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__14_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+   at Microsoft.Extensions.Hosting.Internal.Host.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.RunAsync(IHost host, CancellationToken token)
+   at Microsoft.Extensions.Hosting.HostingAbstractionsHostExtensions.Run(IHost host)
+   at Program.<Main>$(String[] args) in /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API/Program.cs:line 176
+2025-07-25 01:57:40.498 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:57:40.551 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:57:40.551 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 01:57:40.588 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 01:57:40.588 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 01:57:41.575 +08:00 [INF] Rooms already seeded
+2025-07-25 01:57:41.580 +08:00 [INF] Optional beds already seeded
+2025-07-25 01:57:41.587 +08:00 [INF] Amenities already seeded
+2025-07-25 01:57:41.637 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 01:57:41.702 +08:00 [INF] Starting Staylio API...
+2025-07-25 01:57:41.749 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 01:57:41.750 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 01:57:41.750 +08:00 [INF] Hosting environment: Development
+2025-07-25 01:57:41.750 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 01:57:57.317 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-07-25 01:58:55.936 +08:00 [INF] New booking created: "1cd16691-b0e4-471c-ad0a-f4a4097c60c8" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 01:58:55.936 +08:00 [INF] New booking created: "a4f5180a-3c01-4491-b0aa-98144743b01c" by user "01983b42-58ac2025-07-25 01:58:55.936 +2025-07-25 01:58:55.992 +08:00 [INF] Creating checkout for booking "1cd16691-b0e4-471c-ad0a-f4a4097c60c8": TotalPrice=149.99, Room=201, User=jwindom25@yahoo.com
+2025-07-25 01:58:56.004 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/authenticate
+2025-07-25 01:58:56.006 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/authenticate
+2025-07-25 01:58:57.693 +08:00 [INF] Received HTTP response headers after 1683.9156ms - 200
+2025-07-25 01:58:57.706 +08:00 [INF] End processing HTTP request after 1703.7518ms - 200
+2025-07-25 01:58:57.709 +08:00 [INF] Saligpay auth response: {"success":true,"message":"Merchant authenticated successfully.","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiNHBNQzRVV2hsbUhBNE01NHJvL3ptQVArU0s2YUozd25ydFhhQ1o3dThMVGc32025-07-25 01:58:57.709 +08:00 [INF] Saligpay auth response: {"success":true,"message":"Merchant authenticated successfully.","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiNHBNQzRVV2hsbUhBNE01NHJvL3ptQVArU0s2YUozd25ydFhhQ1o3dThMVGc3bjc2Zjd2cWU4ZWZPTm1LVytGV3ZISk5qK01nVzZpZ01PVE5VZFA1MWg2WEZwU3diTCtCaFNsOXpsWUp3cFBKUHNaN2Zyc0RhdHlONlZ0djdvYzd6THBDNlpkejZWWlVISXcwUklXN3YxZG16QzJyN2l0Y28ybmlFaGdlalAyNnB6NHVlcTd2ZStXV2VncjlNVWdTQnRTL0gxeTRpL0h1ZnZ5MkJhSVlZUTJyOTd2bFF0Y1F5WTNpR2FweGN1VnVNVVZBU1BteTJrRC93OFlUbWtRckM5L09tYmlQK0xqdGROcmQ5RVd3bWYvUVVsejdWM0N3TVZ3MUx3KzlMNEVSQjEvblZacnY2R0Y5d0RvRkdSb0dsVjRKN3FCTFVaVlJWUk5VRFM0RnJJT1NmNWhhbkFWNkN3aE5tZW5JOEF4Y1ZDdUtJUXpWZHlzVEpzM01UNEw1c1BVdkVUc2NvZHYxV2xWdTlVb3BrbjluNXZGWU9GVlBRUlBQOG5LQ0d5bEg5VGF3V0Q5NG5kbTk1VSszY1R5NUNCd2E2SmkyT0FhTjhVY2tDNWExL0JodTZ1R3Bpa0FQZ1pVSU00R2lyQ2xyb21CZGE0QXpQSVlpQjVoRy83REJsZVhEK2pjWTNPTU8vUjJFSm9wbXFWM1FuME1LY1hkQlF4SDRZc3ZyUkdtQ2doVzF5K0ZDeXdzNkZoWUhPbVIwVGYyenZZUTFMVzFFaERrVU0wVVhJK2s0UHhuRS9xcGNGWFV2QkNXZk9yZ3BxOGQ5U09aM2l6VEZjWUtEUy9jMlBtNzd5L0x6aHVOdFhJM29ZenBsNytDMlJvME9CVi8vaVhsTnI3eWpiUm8rUHlWSjN6dVdVMXN6Y2tTN0hGdVJialZXM2IzTmcvL1VKMmFyWE5jQVNkNjBYNzJraEQzSmhPQVhreFBRNzBWUVRpVlcyNlU2SThtZ2lIaVRDRU8xQm5uV0hqYkNJbk00djh4aC9XeUlYYk51VkQ4TVVHc0gzTmtFdStxbSthd1pzRGNianZGeW1QVGM4NWpZZWtIZlp2MGZ5R2Rrd0E5Z3drUEtNc0FCUTI2VTNCcnROeC9oT2NSWTZLWFN6WnE3QVZWYkgwSWpOeW1oL0pOQ0dGK2VsUXltQ0V4MHhTV2xVeVd2b01vPSIsIm5vbmNlIjoiODZlYWMzNmFkMTJmNmZmYTAxNDFhMGE4ZGU4NGVjYzQiLCJ0aW1lc3RhbXAiOiIxNzUzMzc5OTM3MzkwIiwidG9rZW5UeXBlIjoiYWNjZXNzIiwiZGV2aWNlSWQiOiI0MWJjYzAxZjE4NTM4MzlkIiwiaWF0IjoxNzUzMzc5OTM3LCJleHAiOjE3NTM0NjYzMzd9.5v99XrqckRxIkZFPSDCJA9vZQzAf6T3fYaLkMSrabKU","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiNHBNQzRVV2hsbUhBNE01NHJvL3ptQVArU0s2YUozd25ydFhhQ1o3dThMVGc3bjc2Zjd2cWU4ZWZPTm1LVytGV3ZISk5qK01nVzZpZ01PVE5VZFA1MWg2WEZwU3diTCtCaFNsOXpsWUp3cFBKUHNaN2Zyc0RhdHlONlZ0djdvYzd6THBDNlpkejZWWlVISXcwUklXN3YxZG16QzJyN2l0Y28ybmlFaGdlalAyNnB6NHVlcTd2ZStXV2VncjlNVWdTQnRTL0gxeTRpL0h1ZnZ5MkJhSVlZUTJyOTd2bFF0Y1F5WTNpR2FweGN1VnVNVVZBU1BteTJrRC93OFlUbWtRckM5L09tYmlQK0xqdGROcmQ5RVd3bWYvUVVsejdWM0N3TVZ3MUx3KzlMNEVSQjEvblZacnY2R0Y5d0RvRkdSb0dsVjRKN3FCTFVaVlJWUk5VRFM0RnJJT1NmNWhhbkFWNkN3aE5tZW5JOEF4Y1ZDdUtJUXpWZHlzVEpzM01UNEw1c1BVdkVUc2NvZHYxV2xWdTlVb3BrbjluNXZGWU9GVlBRUlBQOG5LQ0d5bEg5VGF3V0Q5NG5kbTk1VSszY1R5NUNCd2E2SmkyT0FhTjhVY2tDNWExL0JodTZ1R3Bpa0FQZ1pVSU00R2lyQ2xyb21CZGE0QXpQSVlpQjVoRy83REJsZVhEK2pjWTNPTU8vUjJFSm9wbXFWM1FuME1LY1hkQlF4SDRZc3ZyUkdtQ2doVzF5K0ZDeXdzNkZoWUhPbVIwVGYyenZZUTFMVzFFaERrVU0wVVhJK2s0UHhuRS9xcGNGWFV2QkNXZk9yZ3BxOGQ5U09aM2l6VEZjWUtEUy9jMlBtNzd5L0x6aHVOdFhJM29ZenBsNytDMlJvME9CVi8vaVhsTnI3eWpiUm8rUHlWSjN6dVdVMXN6Y2tTN0hGdVJialZXM2IzTmcvL1VKMmFyWE5jQVNkNjBYNzJraEQzSmhPQVhreFBRNzBWUVRpVlcyNlU2SThtZ2lIaVRDRU8xQm5uV0hqYkNJbk00djh4aC9XeUlYYk51VkQ4TVVHc0gzTmtFdStxbSthd1pzRGNianZGeW1QVGM4NWpZZWtIZlp2MGZ5R2Rrd0E5Z3drUEtNc0FCUTI2VTNCcnROeC9oT2NSWTZLWFN6WnE3QVZWYkgwSWpOeW1oL0pOQ0dGK2VsUXltQ0V4MHhTV2xVeVd2b01vPSIsIm5vbmNlIjoiODZlYWMzNmFkMTJmNmZmYTAxNDFhMGE4ZGU4NGVjYzQiLCJ0aW1lc3RhbXAiOiIxNzUzMzc5OTM3MzkwIiwidG9rZW5UeXBlIjoicmVmcmVzaCIsImp0aSI6IjZjNGE3MWY0LWVjMmItNGNhNC1iNzU5LTVhNzNlMzlkOGQ5Mi2025-07-25 01:58:57.713 +08:00 [INF] Successfully authenticated with Saligpay
+2025-07-25 01:58:57.716 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-1CD16691","amount":14999,"description":"Booking for Room 201 - Jul 30 to Jul 31","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 01:58:57.716 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-1CD16691","amount":14999,"description":"Booking for Room 201 - Jul 30 to Jul 31","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=1cd16691-b0e4-471c-ad0a-2025-07-25 01:58:57.717 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 01:58:57.717 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 01:58:59.649 +08:00 [INF] Received HTTP response headers after 1931.7765ms - 201
+2025-07-25 01:58:59.650 +08:00 [INF] End processing HTTP request after 1932.8737ms - 201
+2025-07-25 01:58:59.650 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"1d9dc0a4-57b2-4109-ba20-e9d9f85fbbee","sessionToken":"fb28b09dc8fb44a02a2dea37d209870d","amount":14999,"fee":30,"descri2025-07-25 01:58:59.650 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"1d9dc0a4-57b2-4109-ba20-e9d9f85fbbee","sessionToken":"fb28b09dc8fb44a02a2dea37d209870d","amount":14992025-07-25 01:58:59.654 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 01:58:59.654 +08:00 [INF] Created checkout session  for booking "1cd16691-b0e4-471c-ad0a-f4a4097c60c8", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/fb28b09dc8fb44a02a2dea37d209870d
+2025-07-25 01:59:34.853 +08:00 [INF] User logged in: admin@staylio.com
+59.654 +08:00 [INF] Created checkout session  for booking "1cd16691-b0e4-471c-ad0a-f4a4097c60c8", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/fb28b09dc8fb44a02a2dea37d209870d
+2025-07-25 01:59:34.853 +08:00 [INF] User logged in: admin@staylio.com
+2025-07-25 10:46:06.567 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 10:46:06.685 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 10:46:06.686 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-07-25 10:46:06.753 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in datab2025-07-25 10:46:06.753 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all n2025-07-25 10:46:08.677 +08:00 [INF] Rooms already seeded
+2025-07-25 10:46:08.793 +08:00 [INF] Optional beds already seeded
+2025-07-25 10:46:08.816 +08:00 [INF] Amenities already seeded
+2025-07-25 10:46:08.891 +08:00 [INF] Database initialized and seeded successfully
+2025-07-25 10:46:08.982 +08:00 [INF] Starting Staylio API...
+2025-07-25 10:46:09.046 +08:00 [INF] Now listening on: http://localhost:5222
+2025-07-25 10:46:09.046 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-07-25 10:46:09.046 +08:00 [INF] Hosting environment: Development
+2025-07-25 10:46:09.046 +08:00 [INF] Content root path: /Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.API
+2025-07-25 10:47:44.483 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-07-25 11:00:33.141 +08:00 [INF] User logged in: jwindom25@yahoo.com
+2025-07-25 11:00:38.045 +08:00 [INF] User logged in: jwindom25@yahoo.com
+2025-07-25 11:00:38.889 +08:00 [INF] New booking created: "d5518f87-4eca-40f5-a198-1f5639412308" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:00:38.889 +08:00 [INF] New booking created: "8344baa8-446e-4a2a-b1cb-928e9768e5ec" by user "01983b42-58ac2025-07-25 11:00:38.889 +2025-07-25 11:00:38.939 +08:00 [INF] Creating checkout for booking "8344baa8-446e-4a2a-b1cb-928e9768e5ec": TotalPrice=149.99, Room=201, User=jwindom25@yahoo.com
+2025-07-25 11:00:38.951 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/authenticate
+2025-07-25 11:00:38.952 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/authenticate
+2025-07-25 11:00:41.104 +08:00 [INF] Received HTTP response headers after 2148.4937ms - 200
+2025-07-25 11:00:41.108 +08:00 [INF] End processing HTTP request after 2158.3836ms - 200
+2025-07-25 11:00:41.111 +08:00 [INF] Saligpay auth response: {"success":true,"message":"Merchant authenticated successfully.","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiTjBxODNYbTY0UDZRRVZQMnBtZzN3M2IvcGR4NUpUUys0eGo2RHNkc3lxcGVT2025-07-25 11:00:41.111 +08:00 [INF] Saligpay auth response: {"success":true,"message":"Merchant authenticated successfully.","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiTjBxODNYbTY0UDZRRVZQMnBtZzN3M2IvcGR4NUpUUys0eGo2RHNkc3lxcGVTandjU1BiUTdmbXRIWmMwRXEvLzUwMzZlaStLT1NGVDlQWkVONnY5TGd5N0Q5RnJjdzYwYkFlc2VPNzZ4MlNHaUdWTkRsMVNhdDArZGZwOGlrdk1iVDJUdDh0RlZ0Z1NGYitTaGJNbyswQWttbnd5U2dnTzI2eEF5YkNnL1dzd1AxdkpES2FiRlkvZGVrYWlMTGdDMk1UZUNhSkF3OVI0YnZSUThiQVdWVzkyd1lGNUY2QjV0OVRnczhWcU4yaGJ0b1Q1NTRMcDd6RlMyZUdVbHZZRnVoNEVPNHVGTUsyb1lWOWRoMTNoRkFkbWdUVWNKQjdHRWNXQ0YxdStvRVBqaE4yY3BLYnZGWldNZkQ3NmpZeldpOFJQRStBTnJGbUFvMTlsYjZOanRLRnA3VnFJUEN2SXpqS3hxak5kNVRucGh4SVZCVVMzQlBtVHNWUHI2REVSRU14ZSs1SUFKTDBQY0lJYVd0dmdtNXpOWlVGbmhKNzhBNGFsUmVmU3dpYTcwNDcvZzBOZXE1RW9hK1MrYmlNakwra1d6bjNRN2JKbS9yT1IzOEV4OHU0YUp4NkM0OWJBTkcxbHRpTCtJMlhTeEM4NXVIZWVRdG0zZVo3Z3hIbDRIQTRHTEM4Mk85WURKdnRZR1YrZXM3MTVXSVZZbGMxM0ZoMGNlZEl3N2NRcnQrV2xhVVRaNlZsOVBIMHpMWFhVRkZ6WGFxQ2NRYktQN1J0VytZWVJFUVJNOWxDbmNtbTF0U3hIdWJNQ3VRWjVFaDlGbTZDdDJMSEk1NmNpOFNFSDA3YVhDT2gyWGhsRGZxQlkyYVN4TXBQajlwNHA4WUkxVjhHbEZYeTFXM3YvS0NwRFplRWJqVUdBNml0VDRNU2FmMkZBMjRZWGVaS2g2ejFoN1oyWHpsLzRnNUZQbkE0aVFjU3F3RkJNQ0crRlJqdjdMdFlINGJKY1BrcEZva09JZWVoQzhsY0pNQVZNaEZrTUt4bHhvOWE1QWZpa1dmMjFacG5rRHNna2tiVXhkYUU1dEN0VXJEOUVSc25vcStvVWlmclV4WE1jMmFSZm9BNHRWMFNaemk0cSsyR2pyZGZJZ01yUlZLRzhBYXlBUGdUWThYN0JCOWNIcjhUVmVmVzdPeWNaVExKSmZqYnJoT0N4RVNnPSIsIm5vbmNlIjoiNGQwNzM3MGE3NzI2MzdjOTc5OWFhZjU2NjllNWMyNDIiLCJ0aW1lc3RhbXAiOiIxNzUzNDEyNDQwNDczIiwidG9rZW5UeXBlIjoiYWNjZXNzIiwiZGV2aWNlSWQiOiIzYzllNzIzMDZlOGEwOTk4IiwiaWF0IjoxNzUzNDEyNDQwLCJleHAiOjE3NTM0OTg4NDB9.iL6iuXDOOOV9oO2bdBuk8H8qjgiI0TIh8_CV4xj2fVw","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiTjBxODNYbTY0UDZRRVZQMnBtZzN3M2IvcGR4NUpUUys0eGo2RHNkc3lxcGVTandjU1BiUTdmbXRIWmMwRXEvLzUwMzZlaStLT1NGVDlQWkVONnY5TGd5N0Q5RnJjdzYwYkFlc2VPNzZ4MlNHaUdWTkRsMVNhdDArZGZwOGlrdk1iVDJUdDh0RlZ0Z1NGYitTaGJNbyswQWttbnd5U2dnTzI2eEF5YkNnL1dzd1AxdkpES2FiRlkvZGVrYWlMTGdDMk1UZUNhSkF3OVI0YnZSUThiQVdWVzkyd1lGNUY2QjV0OVRnczhWcU4yaGJ0b1Q1NTRMcDd6RlMyZUdVbHZZRnVoNEVPNHVGTUsyb1lWOWRoMTNoRkFkbWdUVWNKQjdHRWNXQ0YxdStvRVBqaE4yY3BLYnZGWldNZkQ3NmpZeldpOFJQRStBTnJGbUFvMTlsYjZOanRLRnA3VnFJUEN2SXpqS3hxak5kNVRucGh4SVZCVVMzQlBtVHNWUHI2REVSRU14ZSs1SUFKTDBQY0lJYVd0dmdtNXpOWlVGbmhKNzhBNGFsUmVmU3dpYTcwNDcvZzBOZXE1RW9hK1MrYmlNakwra1d6bjNRN2JKbS9yT1IzOEV4OHU0YUp4NkM0OWJBTkcxbHRpTCtJMlhTeEM4NXVIZWVRdG0zZVo3Z3hIbDRIQTRHTEM4Mk85WURKdnRZR1YrZXM3MTVXSVZZbGMxM0ZoMGNlZEl3N2NRcnQrV2xhVVRaNlZsOVBIMHpMWFhVRkZ6WGFxQ2NRYktQN1J0VytZWVJFUVJNOWxDbmNtbTF0U3hIdWJNQ3VRWjVFaDlGbTZDdDJMSEk1NmNpOFNFSDA3YVhDT2gyWGhsRGZxQlkyYVN4TXBQajlwNHA4WUkxVjhHbEZYeTFXM3YvS0NwRFplRWJqVUdBNml0VDRNU2FmMkZBMjRZWGVaS2g2ejFoN1oyWHpsLzRnNUZQbkE0aVFjU3F3RkJNQ0crRlJqdjdMdFlINGJKY1BrcEZva09JZWVoQzhsY0pNQVZNaEZrTUt4bHhvOWE1QWZpa1dmMjFacG5rRHNna2tiVXhkYUU1dEN0VXJEOUVSc25vcStvVWlmclV4WE1jMmFSZm9BNHRWMFNaemk0cSsyR2pyZGZJZ01yUlZLRzhBYXlBUGdUWThYN0JCOWNIcjhUVmVmVzdPeWNaVExKSmZqYnJoT0N4RVNnPSIsIm5vbmNlIjoiNGQwNzM3MGE3NzI2MzdjOTc5OWFhZjU2NjllNWMyNDIiLCJ0aW1lc3RhbXAiOiIxNzUzNDEyNDQwNDczIiwidG9rZW5UeXBlIjoicmVmcmVzaCIsImp0aSI6ImNkOTY0NTNhLTI0YWItNGUzYi1iOGYyLWNiYTk2MGNjYzI5MC2025-07-25 11:00:41.115 +08:00 [INF] Successfully authenticated with Saligpay
+2025-07-25 11:00:41.118 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-8344BAA8","amount":14999,"description":"Booking for Room 201 - Aug 01 to Aug 02","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 11:00:41.118 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-8344BAA8","amount":14999,"description":"Booking for Room 201 - Aug 01 to Aug 02","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=8344baa8-446e-4a2a-b1cb-2025-07-25 11:00:41.119 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:00:41.119 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:00:42.722 +08:00 [INF] Received HTTP response headers after 1602.9737ms - 201
+2025-07-25 11:00:42.723 +08:00 [INF] End processing HTTP request after 1603.9645ms - 201
+2025-07-25 11:00:42.723 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"0ee3533e-b5f2-413a-b273-6e651a3a8428","sessionToken":"3cfee26e8b21e5e073a24bc8c2317c1c","amount":14999,"fee":30,"descri2025-07-25 11:00:42.723 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"0ee3533e-b5f2-413a-b273-6e651a3a8428","sessionToken":"3cfee26e8b21e5e073a24bc8c2317c1c","amount":14992025-07-25 11:00:42.726 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:00:42.727 +08:00 [INF] Created checkout session  for booking "8344baa8-446e-4a2a-b1cb-928e9768e5ec", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/3cfee26e8b21e5e073a24bc8c2317c1c
+2025-07-25 11:11:00.867 +08:00 [INF] New booking created: "6def4ac6-8e99-4544-b7ee-7e9f7165a577" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:11:00.880 +08:00 [INF] Creating checkout for booking "6def4ac6-8e99-4544-b7ee-7e9f7165a577": TotalPrice=99.99, Room=101, User=jwindom25@yahoo.com
+2025-07-25 11:11:00.882 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:11:00.883 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:11:02.210 +08:00 [INF] Received HTTP response headers after 1326.5742ms - 200
+2025-07-25 11:11:02.210 +08:00 [INF] End processing HTTP request after 1327.7766ms - 200
+2025-07-25 11:11:02.211 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-6DEF4AC6","amount":9999,"description":"Booking for Room 101 - Jul 30 to Jul 31","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:51732025-07-25 11:11:02.211 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-6DEF4AC6","amount":9999,"description":"Booking for Room 101 - Jul 30 to Jul 31","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=6def4ac6-8e99-4544-b7ee-2025-07-25 11:11:02.211 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:11:02.212 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:11:04.357 +08:00 [INF] Received HTTP response headers after 2145.3018ms - 201
+2025-07-25 11:11:04.358 +08:00 [INF] End processing HTTP request after 2146.7211ms - 201
+2025-07-25 11:11:04.359 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"f14b021a-d279-4452-901d-6f094a6fe3e5","sessionToken":"42deda153d3e64c49835318b8160c61b","amount":9999,"fee":30,"descrip2025-07-25 11:11:04.359 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"f14b021a-d279-4452-901d-6f094a6fe3e5","sessionToken":"42deda153d3e64c49835318b8160c61b","amount":9992025-07-25 11:11:04.359 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:11:04.359 +08:00 [INF] Created checkout session  for booking "6def4ac6-8e99-4544-b7ee-7e9f7165a577", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/42deda153d3e64c49835318b8160c61b
+2025-07-25 11:18:13.075 +08:00 [INF] New booking created: "3e230fad-2e07-41f3-ac8a-8d6d265ce98f" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:18:13.085 +08:00 [INF] Creating checkout for booking "3e230fad-2e07-41f3-ac8a-8d6d265ce98f": TotalPrice=249.99, Room=301, User=jwindom25@yahoo.com
+2025-07-25 11:18:13.086 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:18:13.086 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:18:13.963 +08:00 [INF] Received HTTP response headers after 876.4349ms - 200
+2025-07-25 11:18:13.963 +08:00 [INF] End processing HTTP request after 877.4601ms - 200
+2025-07-25 11:18:13.963 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-3E230FAD","amount":24999,"description":"Booking for Room 301 - Aug 29 to Aug 30","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 11:18:13.963 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-3E230FAD","amount":24999,"description":"Booking for Room 301 - Aug 29 to Aug 30","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=3e230fad-2e07-41f3-ac8a-2025-07-25 11:18:13.964 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:18:13.964 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:18:15.744 +08:00 [INF] Received HTTP response headers after 1779.6851ms - 201
+2025-07-25 11:18:15.744 +08:00 [INF] End processing HTTP request after 1780.7531ms - 201
+2025-07-25 11:18:15.745 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"d2f844d2-9ec8-4c12-b62d-46c0b43f67c9","sessionToken":"d3d1ed533050d9a8c636db5e108e8e74","amount":24999,"fee":30,"descri2025-07-25 11:18:15.745 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"d2f844d2-9ec8-4c12-b62d-46c0b43f67c9","sessionToken":"d3d1ed533050d9a8c636db5e108e8e74","amount":24992025-07-25 11:18:15.745 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:18:15.745 +08:00 [INF] Created checkout session  for booking "3e230fad-2e07-41f3-ac8a-8d6d265ce98f", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/d3d1ed533050d9a8c636db5e108e8e74
+2025-07-25 11:21:22.041 +08:00 [INF] New booking created: "b6afbbd4-c357-4d22-8192-e64c72faf5be" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:21:22.070 +08:00 [INF] Creating checkout for booking "b6afbbd4-c357-4d22-8192-e64c72faf5be": TotalPrice=99.99, Room=101, User=jwindom25@yahoo.com
+2025-07-25 11:21:22.071 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:21:22.071 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:21:22.372 +08:00 [INF] Received HTTP response headers after 301.1059ms - 200
+2025-07-25 11:21:22.372 +08:00 [INF] End processing HTTP request after 301.7477ms - 200
+2025-07-25 11:21:22.372 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-B6AFBBD4","amount":9999,"description":"Booking for Room 101 - Aug 28 to Aug 29","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:51732025-07-25 11:21:22.372 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-B6AFBBD4","amount":9999,"description":"Booking for Room 101 - Aug 28 to Aug 29","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=b6afbbd4-c357-4d22-8192-2025-07-25 11:21:22.373 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:21:22.373 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:21:22.855 +08:00 [INF] Received HTTP response headers after 482.3332ms - 201
+2025-07-25 11:21:22.856 +08:00 [INF] End processing HTTP request after 483.1921ms - 201
+2025-07-25 11:21:22.856 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"24b0dbaa-5efc-48be-aa25-d595ddd336e6","sessionToken":"660fe6bf154d9a3c5473f55f7b246d2e","amount":9999,"fee":30,"descrip2025-07-25 11:21:22.856 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"24b0dbaa-5efc-48be-aa25-d595ddd336e6","sessionToken":"660fe6bf154d9a3c5473f55f7b246d2e","amount":9992025-07-25 11:21:22.857 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:21:22.857 +08:00 [INF] Created checkout session  for booking "b6afbbd4-c357-4d22-8192-e64c72faf5be", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/660fe6bf154d9a3c5473f55f7b246d2e
+2025-07-25 11:37:01.757 +08:00 [INF] New booking created: "402d7ece-fcf8-4421-8432-c880f0ac4993" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:37:01.767 +08:00 [INF] Creating checkout for booking "402d7ece-fcf8-4421-8432-c880f0ac4993": TotalPrice=249.99, Room=301, User=jwindom25@yahoo.com
+2025-07-25 11:37:01.767 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:37:01.768 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:37:02.542 +08:00 [INF] Received HTTP response headers after 774.2077ms - 200
+2025-07-25 11:37:02.543 +08:00 [INF] End processing HTTP request after 775.8159ms - 200
+2025-07-25 11:37:02.544 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-402D7ECE","amount":24999,"description":"Booking for Room 301 - Aug 12 to Aug 13","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 11:37:02.544 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-402D7ECE","amount":24999,"description":"Booking for Room 301 - Aug 12 to Aug 13","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=402d7ece-fcf8-4421-8432-2025-07-25 11:37:02.544 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:37:02.544 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:37:04.193 +08:00 [INF] Received HTTP response headers after 1648.7353ms - 201
+2025-07-25 11:37:04.194 +08:00 [INF] End processing HTTP request after 1650.0119ms - 201
+2025-07-25 11:37:04.194 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"ee5f6425-9698-4a97-ab34-0b965f904d29","sessionToken":"3aa51c0ecc83dda296c095a7b87de615","amount":24999,"fee":30,"descri2025-07-25 11:37:04.194 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"ee5f6425-9698-4a97-ab34-0b965f904d29","sessionToken":"3aa51c0ecc83dda296c095a7b87de615","amount":24992025-07-25 11:37:04.195 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:37:04.195 +08:00 [INF] Created checkout session  for booking "402d7ece-fcf8-4421-8432-c880f0ac4993", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/3aa51c0ecc83dda296c095a7b87de615
+2025-07-25 11:43:17.698 +08:00 [INF] New booking created: "fb89b2b8-2e9e-4bf4-8fff-857194e86b3e" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:43:17.709 +08:00 [INF] Creating checkout for booking "fb89b2b8-2e9e-4bf4-8fff-857194e86b3e": TotalPrice=149.99, Room=201, User=jwindom25@yahoo.com
+2025-07-25 11:43:17.710 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:43:17.710 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:43:18.350 +08:00 [INF] Received HTTP response headers after 639.6571ms - 200
+2025-07-25 11:43:18.351 +08:00 [INF] End processing HTTP request after 640.8111ms - 200
+2025-07-25 11:43:18.351 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-FB89B2B8","amount":14999,"description":"Booking for Room 201 - Aug 30 to Aug 31","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 11:43:18.351 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-FB89B2B8","amount":14999,"description":"Booking for Room 201 - Aug 30 to Aug 31","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=fb89b2b8-2e9e-4bf4-8fff-2025-07-25 11:43:18.351 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:43:18.352 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:43:20.091 +08:00 [INF] Received HTTP response headers after 1739.0865ms - 201
+2025-07-25 11:43:20.091 +08:00 [INF] End processing HTTP request after 1739.9805ms - 201
+2025-07-25 11:43:20.092 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"6ffd7d71-6f48-4188-89d1-0a17bc640dee","sessionToken":"1c3c085aa219245ea4bca90abce9232d","amount":14999,"fee":30,"descri2025-07-25 11:43:20.092 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"6ffd7d71-6f48-4188-89d1-0a17bc640dee","sessionToken":"1c3c085aa219245ea4bca90abce9232d","amount":14992025-07-25 11:43:20.092 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:43:20.092 +08:00 [INF] Created checkout session  for booking "fb89b2b8-2e9e-4bf4-8fff-857194e86b3e", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/1c3c085aa219245ea4bca90abce9232d
+2025-07-25 11:46:28.020 +08:00 [INF] User logged in: admin@staylio.com
+2025-07-25 11:47:12.485 +08:00 [INF] Booking status updated: "fb89b2b8-2e9e-4bf4-8fff-857194e86b3e" to "CheckedIn"
+2025-07-25 11:49:31.857 +08:00 [INF] New booking created: "200075af-6811-4c9d-bcb1-2933002f2481" by user "01983b09-0719-7ab8-b1ad-4bbcb2d72ee2"
+2025-07-25 11:49:31.857 +08:00 [INF] New booking created: "85d4d663-844d-4ba5-8615-cef5a5c3c83c" by user "01983b09-07192025-07-25 11:49:31.857 +2025-07-25 11:49:31.868 +08:00 [INF] Creating checkout for booking "85d4d663-844d-4ba5-8615-cef5a5c3c83c": TotalPrice=99.99, Room=101, User=admin@staylio.com
+2025-07-25 11:49:31.869 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:49:31.870 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:49:32.559 +08:00 [INF] Received HTTP response headers after 689.143ms - 200
+2025-07-25 11:49:32.559 +08:00 [INF] End processing HTTP request after 690.0848ms - 200
+2025-07-25 11:49:32.560 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-85D4D663","amount":9999,"description":"Booking for Room 101 - Sep 25 to Sep 26","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:51732025-07-25 11:49:32.560 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-85D4D663","amount":9999,"description":"Booking for Room 101 - Sep 25 to Sep 26","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=85d4d663-844d-4ba5-82025-07-25 11:49:32.560 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:49:32.560 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:49:33.996 +08:00 [INF] Received HTTP response headers after 1435.2596ms - 201
+2025-07-25 11:49:33.996 +08:00 [INF] End processing HTTP request after 1436.2119ms - 201
+2025-07-25 11:49:33.996 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"142aade6-1c94-42dc-ae81-70351f87f149","sessionToken":"8a4967a1c01bb3c9231261edc544f946","amount":9999,"fee":30,"descrip2025-07-25 11:49:33.996 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"142aade6-1c94-42dc-ae81-70351f87f149","sessionToken":"8a4967a1c01bb3c9231261edc544f946","amount":9992025-07-25 11:49:33.997 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:49:33.997 +08:00 [INF] Created checkout session  for booking "85d4d663-844d-4ba5-8615-cef5a5c3c83c", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/8a4967a1c01bb3c9231261edc544f946
+2025-07-25 11:54:54.057 +08:00 [INF] User logged in: jwindom25@yahoo.com
+2025-07-25 11:55:34.378 +08:00 [INF] New booking created: "88418873-0659-4f69-a628-eb9358b0580a" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:55:34.396 +08:00 [INF] Creating checkout for booking "88418873-0659-4f69-a628-eb9358b0580a": TotalPrice=249.99, Room=301, User=jwindom25@yahoo.com
+2025-07-25 11:55:34.397 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:55:34.397 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:55:35.314 +08:00 [INF] Received HTTP response headers after 916.7194ms - 200
+2025-07-25 11:55:35.315 +08:00 [INF] End processing HTTP request after 918.1364ms - 200
+2025-07-25 11:55:35.315 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-88418873","amount":24999,"description":"Booking for Room 301 - Sep 11 to Sep 12","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 11:55:35.315 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-88418873","amount":24999,"description":"Booking for Room 301 - Sep 11 to Sep 12","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=88418873-0659-4f69-a628-2025-07-25 11:55:35.315 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:55:35.316 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:55:37.062 +08:00 [INF] Received HTTP response headers after 1746.3193ms - 201
+2025-07-25 11:55:37.063 +08:00 [INF] End processing HTTP request after 1747.2399ms - 201
+2025-07-25 11:55:37.063 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"dd8f4048-45b6-4f73-8260-65ae714dfa37","sessionToken":"96f3b14cb5b5639fd7da857ad7e4c149","amount":24999,"fee":30,"descri2025-07-25 11:55:37.063 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"dd8f4048-45b6-4f73-8260-65ae714dfa37","sessionToken":"96f3b14cb5b5639fd7da857ad7e4c149","amount":24992025-07-25 11:55:37.065 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:55:37.066 +08:00 [INF] Created checkout session  for booking "88418873-0659-4f69-a628-eb9358b0580a", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/96f3b14cb5b5639fd7da857ad7e4c149
+2025-07-25 11:59:53.908 +08:00 [INF] New booking created: "79977e52-c2d5-4de7-8ac6-d2c1395c05c3" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 11:59:53.919 +08:00 [INF] Creating checkout for booking "79977e52-c2d5-4de7-8ac6-d2c1395c05c3": TotalPrice=249.99, Room=301, User=jwindom25@yahoo.com
+2025-07-25 11:59:53.921 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:59:53.922 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 11:59:54.266 +08:00 [INF] Received HTTP response headers after 344.2575ms - 200
+2025-07-25 11:59:54.267 +08:00 [INF] End processing HTTP request after 345.591ms - 200
+2025-07-25 11:59:54.267 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-79977E52","amount":24999,"description":"Booking for Room 301 - Oct 03 to Oct 04","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 11:59:54.267 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-79977E52","amount":24999,"description":"Booking for Room 301 - Oct 03 to Oct 04","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=79977e52-c2d5-4de7-8ac6-2025-07-25 11:59:54.267 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:59:54.268 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 11:59:54.454 +08:00 [INF] Received HTTP response headers after 185.7458ms - 201
+2025-07-25 11:59:54.454 +08:00 [INF] End processing HTTP request after 186.696ms - 201
+2025-07-25 11:59:54.455 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"d64c7a1f-6791-4724-8164-fc24abfc93bb","sessionToken":"04df3df2e8c7e3ea2c6e4a6085bfa2ad","amount":24999,"fee":30,"descri2025-07-25 11:59:54.455 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"d64c7a1f-6791-4724-8164-fc24abfc93bb","sessionToken":"04df3df2e8c7e3ea2c6e4a6085bfa2ad","amount":24992025-07-25 11:59:54.455 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 11:59:54.455 +08:00 [INF] Created checkout session  for booking "79977e52-c2d5-4de7-8ac6-d2c1395c05c3", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/04df3df2e8c7e3ea2c6e4a6085bfa2ad
+2025-07-25 12:07:15.911 +08:00 [INF] New booking created: "5e2765a5-d1d7-4341-8afa-ea6f576b2d2b" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 12:07:15.922 +08:00 [INF] Creating checkout for booking "5e2765a5-d1d7-4341-8afa-ea6f576b2d2b": TotalPrice=249.99, Room=301, User=jwindom25@yahoo.com
+2025-07-25 12:07:15.922 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 12:07:15.923 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 12:07:16.681 +08:00 [INF] Received HTTP response headers after 757.5396ms - 200
+2025-07-25 12:07:16.682 +08:00 [INF] End processing HTTP request after 759.6027ms - 200
+2025-07-25 12:07:16.682 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-5E2765A5","amount":24999,"description":"Booking for Room 301 - Oct 18 to Oct 19","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 12:07:16.682 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-5E2765A5","amount":24999,"description":"Booking for Room 301 - Oct 18 to Oct 19","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=5e2765a5-d1d7-4341-8afa-2025-07-25 12:07:16.683 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 12:07:16.683 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 12:07:18.619 +08:00 [INF] Received HTTP response headers after 1935.751ms - 201
+2025-07-25 12:07:18.620 +08:00 [INF] End processing HTTP request after 1936.6184ms - 201
+2025-07-25 12:07:18.620 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"96b54373-5588-45db-90e2-c8f0fa143be7","sessionToken":"a8346603b6e96e8bb369bad1b9ecf855","amount":24999,"fee":30,"descri2025-07-25 12:07:18.620 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"96b54373-5588-45db-90e2-c8f0fa143be7","sessionToken":"a8346603b6e96e8bb369bad1b9ecf855","amount":24992025-07-25 12:07:18.620 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 12:07:18.620 +08:00 [INF] Created checkout session  for booking "5e2765a5-d1d7-4341-8afa-ea6f576b2d2b", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/a8346603b6e96e8bb369bad1b9ecf855
+2025-07-25 12:08:55.558 +08:00 [INF] New booking created: "cdb8b915-4a4e-4ca8-ad17-3a6e75aef5b9" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 12:08:55.567 +08:00 [INF] Creating checkout for booking "cdb8b915-4a4e-4ca8-ad17-3a6e75aef5b9": TotalPrice=249.99, Room=301, User=jwindom25@yahoo.com
+2025-07-25 12:08:55.568 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 12:08:55.568 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 12:08:55.850 +08:00 [INF] Received HTTP response headers after 281.4093ms - 200
+2025-07-25 12:08:55.851 +08:00 [INF] End processing HTTP request after 283.1254ms - 200
+2025-07-25 12:08:55.851 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-CDB8B915","amount":24999,"description":"Booking for Room 301 - Sep 26 to Sep 27","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 12:08:55.851 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-CDB8B915","amount":24999,"description":"Booking for Room 301 - Sep 26 to Sep 27","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=cdb8b915-4a4e-4ca8-ad17-2025-07-25 12:08:55.852 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 12:08:55.852 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 12:08:55.982 +08:00 [INF] Received HTTP response headers after 129.5999ms - 201
+2025-07-25 12:08:55.982 +08:00 [INF] End processing HTTP request after 130.5416ms - 201
+2025-07-25 12:08:55.982 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"f8fe4851-ce06-4a66-afd9-241ddbe04a9c","sessionToken":"805d001b557b6724bae94a044cecb47f","amount":24999,"fee":30,"descri2025-07-25 12:08:55.982 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"f8fe4851-ce06-4a66-afd9-241ddbe04a9c","sessionToken":"805d001b557b6724bae94a044cecb47f","amount":24992025-07-25 12:08:55.983 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 12:08:55.983 +08:00 [INF] Created checkout session  for booking "cdb8b915-4a4e-4ca8-ad17-3a6e75aef5b9", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/805d001b557b6724bae94a044cecb47f
+2025-07-25 12:15:59.091 +08:00 [INF] New booking created: "9ae59652-b993-4df5-933f-6d8006a54156" by user "01983b42-58ac-716d-bf47-a8af80605197"
+2025-07-25 12:15:59.103 +08:00 [INF] Creating checkout for booking "9ae59652-b993-4df5-933f-6d8006a54156": TotalPrice=249.99, Room=301, User=jwindom25@yahoo.com
+2025-07-25 12:15:59.103 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 12:15:59.103 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-07-25 12:15:59.830 +08:00 [INF] Received HTTP response headers after 726.1276ms - 200
+2025-07-25 12:15:59.830 +08:00 [INF] End processing HTTP request after 726.8238ms - 200
+2025-07-25 12:15:59.830 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-9AE59652","amount":24999,"description":"Booking for Room 301 - Nov 01 to Nov 02","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5172025-07-25 12:15:59.830 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"STAY-9AE59652","amount":24999,"description":"Booking for Room 301 - Nov 01 to Nov 02","webhookUrl":"http://localhost:5222/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=9ae59652-b993-4df5-933f-2025-07-25 12:15:59.831 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 12:15:59.831 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-07-25 12:16:01.573 +08:00 [INF] Received HTTP response headers after 1741.7304ms - 201
+2025-07-25 12:16:01.573 +08:00 [INF] End processing HTTP request after 1742.6768ms - 201
+2025-07-25 12:16:01.574 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"206a55db-76f5-486d-9ef8-0b74661c1664","sessionToken":"2af987025b56c67f0a908e2b6abcd2d9","amount":24999,"fee":30,"descri2025-07-25 12:16:01.574 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"206a55db-76f5-486d-9ef8-0b74661c1664","sessionToken":"2af987025b56c67f0a908e2b6abcd2d9","amount":24992025-07-25 12:16:01.574 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 12:16:01.574 +08:00 [INF] Created checkout session  for booking "9ae59652-b993-4df5-933f-6d8006a54156", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/2af987025b56c67f0a908e2b6abcd2d9
+.574 +08:00 [INF] Created Saligpay checkout session: 
+2025-07-25 12:16:01.574 +08:00 [INF] Created checkout session  for booking "9ae59652-b993-4df5-933f-6d8006a54156", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/2af987025b56c67f0a908e2b6abcd2d9

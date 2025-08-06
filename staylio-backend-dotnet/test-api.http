@@ -1,0 +1,79 @@
+### Test API Endpoints
+@baseUrl = http://localhost:5222/api
+@contentType = application/json
+
+### Register a new user
+POST {{baseUrl}}/auth/register
+Content-Type: {{contentType}}
+
+{
+  "name": "Test User",
+  "email": "test@example.com",
+  "password": "Test123!",
+  "phone": "+1234567890"
+}
+
+### Login
+# @name login
+POST {{baseUrl}}/auth/login
+Content-Type: {{contentType}}
+
+{
+  "email": "test@example.com",
+  "password": "Test123!"
+}
+
+### Get all rooms
+GET {{baseUrl}}/rooms
+Authorization: Bearer {{login.response.body.token}}
+
+### Create a room (Admin only)
+POST {{baseUrl}}/rooms
+Content-Type: {{contentType}}
+Authorization: Bearer {{login.response.body.token}}
+
+{
+  "roomNumber": "101",
+  "type": 0,
+  "title": "Standard Room",
+  "description": "Comfortable standard room with all basic amenities",
+  "price": 100.00,
+  "capacity": {
+    "adults": 2,
+    "children": 1
+  },
+  "amenities": [0, 1, 3],
+  "images": [
+    {
+      "url": "https://example.com/room101.jpg",
+      "caption": "Room view"
+    }
+  ],
+  "size": 25,
+  "bedType": 2,
+  "floor": 1
+}
+
+### Get available rooms
+GET {{baseUrl}}/rooms/available?checkIn=2024-08-01&checkOut=2024-08-03
+
+### Create a booking
+POST {{baseUrl}}/bookings
+Content-Type: {{contentType}}
+Authorization: Bearer {{login.response.body.token}}
+
+{
+  "roomId": "00000000-0000-0000-0000-000000000000",
+  "checkIn": "2024-08-01T14:00:00Z",
+  "checkOut": "2024-08-03T11:00:00Z",
+  "guests": {
+    "adults": 2,
+    "children": 0
+  },
+  "paymentMethod": 0,
+  "specialRequests": "Late check-in please"
+}
+
+### Get my bookings
+GET {{baseUrl}}/bookings/my-bookings
+Authorization: Bearer {{login.response.body.token}}
