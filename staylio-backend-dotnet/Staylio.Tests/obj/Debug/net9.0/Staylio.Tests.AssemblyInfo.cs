@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Staylio.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8421f0c4ea1a8012770aafe96a021aaca02a5fc")]
 [assembly: System.Reflection.AssemblyProductAttribute("Staylio.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Staylio.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
