@@ -1,0 +1,27 @@
+### Test Availability Endpoints
+@baseUrl = https://localhost:7019/api
+@token = YOUR_AUTH_TOKEN_HERE
+
+### Get Calendar Availability for current month
+GET {{baseUrl}}/availability/calendar/2025/1
+Authorization: Bearer {{token}}
+
+### Get Blocked Periods
+GET {{baseUrl}}/availability/blocked-periods
+Authorization: Bearer {{token}}
+
+### Block a Room (replace roomId with actual room ID)
+POST {{baseUrl}}/availability/block
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "roomId": "00000000-0000-0000-0000-000000000001",
+  "startDate": "2025-01-15T00:00:00Z",
+  "endDate": "2025-01-17T00:00:00Z",
+  "reason": "Maintenance"
+}
+
+### Unblock a Room (replace id with actual blocked period ID)
+DELETE {{baseUrl}}/availability/unblock/00000000-0000-0000-0000-000000000001
+Authorization: Bearer {{token}}

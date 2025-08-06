@@ -9,11 +9,17 @@ import { authService } from "@/services/authService";
 import { paymentService } from "@/services/paymentService";
 import { LoginModal } from "@/components/LoginModal";
 import { useAuth } from "@/contexts/AuthContext";
+import { Price } from "@/components/ui/price";
+import standardRoom from "@/assets/standard-room.jpg";
+import deluxeRoom from "@/assets/deluxe-room.jpg";
+import suiteRoom from "@/assets/suite-room.jpg";
 
 interface BookingConfirmationProps {
   bookingData: any;
   onBack: () => void;
 }
+
+const roomImages = [standardRoom, deluxeRoom, suiteRoom];
 
 export function BookingConfirmation({ bookingData, onBack }: BookingConfirmationProps) {
   const [isProcessing, setIsProcessing] = useState(false);
@@ -342,9 +348,13 @@ export function BookingConfirmation({ bookingData, onBack }: BookingConfirmation
                   bookingData.selectedRooms.map((item, index) => (
                     <div key={index} className="flex items-center gap-4 pb-3 border-b last:border-0">
                       <img 
-                        src={item.room.image} 
+                        src={item.room.image || roomImages[index % roomImages.length]} 
                         alt={item.room.name}
                         className="w-20 h-20 object-cover rounded-lg"
+                        onError={(e) => {
+                          const target = e.target as HTMLImageElement;
+                          target.src = roomImages[index % roomImages.length];
+                        }}
                       />
                       <div className="flex-1">
                         <h3 className="font-semibold">{item.room.name}</h3>
@@ -376,9 +386,13 @@ export function BookingConfirmation({ bookingData, onBack }: BookingConfirmation
                 ) : (
                   <div className="flex items-center gap-4">
                     <img 
-                      src={bookingData.selectedRoom?.image} 
+                      src={bookingData.selectedRoom?.image || roomImages[0]} 
                       alt={bookingData.selectedRoom?.name}
                       className="w-20 h-20 object-cover rounded-lg"
+                      onError={(e) => {
+                        const target = e.target as HTMLImageElement;
+                        target.src = roomImages[0];
+                      }}
                     />
                     <div className="flex-1">
                       <h3 className="font-semibold">{bookingData.selectedRoom?.name}</h3>
@@ -413,24 +427,28 @@ export function BookingConfirmation({ bookingData, onBack }: BookingConfirmation
                 <>
                   {bookingData.selectedRooms.map((item, index) => (
                     <div key={index} className="flex justify-between text-sm">
-                      <span>{item.room.name} - ${item.room.price.toFixed(2)} × {numberOfNights} night{numberOfNights > 1 ? 's' : ''} × {item.quantity}</span>
-                      <span>${(item.room.price * numberOfNights * item.quantity).toFixed(2)}</span>
+                      <span className="flex items-center gap-1">
+                        {item.room.name} - <Price amount={item.room.price} /> × {numberOfNights} night{numberOfNights > 1 ? 's' : ''} × {item.quantity}
+                      </span>
+                      <Price amount={item.room.price * numberOfNights * item.quantity} />
                     </div>
                   ))}
                 </>
               ) : (
                 <div className="flex justify-between">
-                  <span>${bookingData.selectedRoom?.price.toFixed(2)} × {numberOfNights} night{numberOfNights > 1 ? 's' : ''} × {bookingData.rooms} room{bookingData.rooms > 1 ? 's' : ''}</span>
-                  <span>${totalAmount.toFixed(2)}</span>
+                  <span className="flex items-center gap-1">
+                    <Price amount={bookingData.selectedRoom?.price || 0} /> × {numberOfNights} night{numberOfNights > 1 ? 's' : ''} × {bookingData.rooms} room{bookingData.rooms > 1 ? 's' : ''}
+                  </span>
+                  <Price amount={totalAmount} />
                 </div>
               )}
               <div className="flex justify-between">
                 <span>Taxes & Fees</span>
-                <span>${taxAmount.toFixed(2)}</span>
+                <Price amount={taxAmount} />
               </div>
               <div className="border-t pt-3 flex justify-between font-semibold text-lg">
                 <span>Total Amount</span>
-                <span className="text-primary">${finalTotal.toFixed(2)}</span>
+                <Price amount={finalTotal} className="text-primary" />
               </div>
               <div className="text-xs text-text-subtle">
                 * Payment will be processed upon confirmation

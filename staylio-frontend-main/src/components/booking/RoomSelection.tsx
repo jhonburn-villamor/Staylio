@@ -5,6 +5,8 @@ import { Badge } from "@/components/ui/badge";
 import { WifiIcon, TvIcon, CoffeeIcon, ShieldCheckIcon, Users, Maximize, BedDouble, Minus, Plus, Check, Info, Calendar, ChevronLeft, ChevronDown, ChevronUp, Baby } from "lucide-react";
 import { roomService, Room, getRoomTypeName, getAmenityName } from "@/services/roomService";
 import { useToast } from "@/hooks/use-toast";
+import { Price } from "@/components/ui/price";
+import { usePriceCalculation } from "@/hooks/use-currency";
 import standardRoom from "@/assets/standard-room.jpg";
 import deluxeRoom from "@/assets/deluxe-room.jpg";
 import suiteRoom from "@/assets/suite-room.jpg";
@@ -239,6 +241,11 @@ export function RoomSelection({ bookingData, updateBookingData, onNext, onBack }
                           src={room.image} 
                           alt={room.name}
                           className="w-full h-full object-cover"
+                          onError={(e) => {
+                            const target = e.target as HTMLImageElement;
+                            const roomIndex = rooms.findIndex(r => r.id === room.id);
+                            target.src = fallbackImages[roomIndex % fallbackImages.length];
+                          }}
                         />
                         {room.popular && (
                           <Badge className="absolute top-4 left-4 bg-luxury-gold text-accent-foreground">
@@ -284,8 +291,8 @@ export function RoomSelection({ bookingData, updateBookingData, onNext, onBack }
                           {/* Amenities */}
                           <div className="mb-4">
                             <div className="flex flex-wrap gap-2">
-                              {room.amenities.slice(0, 6).map((amenity) => (
-                                <span key={amenity} className="text-xs text-text-subtle bg-muted px-2 py-1 rounded">
+                              {room.amenities.slice(0, 6).map((amenity, index) => (
+                                <span key={`${room.id}-amenity-${index}`} className="text-xs text-text-subtle bg-muted px-2 py-1 rounded">
                                   {amenity}
                                 </span>
                               ))}
@@ -303,12 +310,12 @@ export function RoomSelection({ bookingData, updateBookingData, onNext, onBack }
                             <div className="flex items-end justify-between">
                               <div>
                                 <div className="flex items-baseline gap-2">
-                                  <span className="text-3xl font-bold">${room.price.toFixed(2)}</span>
+                                  <Price amount={room.price} className="text-3xl font-bold" />
                                   <span className="text-sm text-text-subtle">per night</span>
                                 </div>
                                 {numberOfNights > 0 && (
                                   <p className="text-sm text-text-subtle mt-1">
-                                    ${roomTotalPrice.toFixed(2)} for {numberOfNights} night{numberOfNights > 1 ? 's' : ''}
+                                    <Price amount={roomTotalPrice} /> for {numberOfNights} night{numberOfNights > 1 ? 's' : ''}
                                   </p>
                                 )}
                               </div>
@@ -505,9 +512,9 @@ export function RoomSelection({ bookingData, updateBookingData, onNext, onBack }
                             </div>
                             <div className="flex justify-between items-baseline">
                               <span className="text-xs text-text-subtle">
-                                ${room.price.toFixed(2)} × {quantity} × {numberOfNights}
+                                <Price amount={room.price} /> × {quantity} × {numberOfNights}
                               </span>
-                              <span className="font-semibold">${roomTotal.toFixed(2)}</span>
+                              <Price amount={roomTotal} className="font-semibold" />
                             </div>
                           </div>
                         );
@@ -518,16 +525,16 @@ export function RoomSelection({ bookingData, updateBookingData, onNext, onBack }
                     <div className="space-y-2 pt-4 border-t">
                       <div className="flex justify-between text-sm">
                         <span>Subtotal</span>
-                        <span>${totalPrice.toFixed(2)}</span>
+                        <Price amount={totalPrice} />
                       </div>
                       <div className="flex justify-between text-sm">
                         <span>Taxes & Fees</span>
-                        <span>${(totalPrice * 0.12).toFixed(2)}</span>
+                        <Price amount={totalPrice * 0.12} />
                       </div>
                       <div className="flex justify-between items-baseline pt-2 border-t">
                         <span className="font-semibold">Total</span>
                         <div className="text-right">
-                          <p className="text-2xl font-bold text-primary">${(totalPrice + totalPrice * 0.12).toFixed(2)}</p>
+                          <Price amount={totalPrice + totalPrice * 0.12} className="text-2xl font-bold text-primary" />
                           <p className="text-xs text-text-subtle">Includes taxes and fees</p>
                         </div>
                       </div>

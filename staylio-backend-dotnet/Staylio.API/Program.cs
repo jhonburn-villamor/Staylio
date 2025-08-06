@@ -86,6 +86,9 @@ builder.Services.AddMemoryCache();
 // Configure SignalR
 builder.Services.AddSignalR();
 
+// Add HttpClient for external API calls
+builder.Services.AddHttpClient();
+
 // Configure CORS
 builder.Services.AddCors(options =>
 {

@@ -31,6 +31,23 @@ import {
   CheckCircle,
   XCircle
 } from "lucide-react";
+import { Price } from "@/components/ui/price";
+
+// Fallback images for different room types
+const getRoomTypeImage = (roomType: number): string => {
+  switch (roomType) {
+    case 0: // Standard
+      return '/images/rooms/standard-room.jpg';
+    case 1: // Deluxe
+      return '/images/rooms/deluxe-room.jpg';
+    case 2: // Suite
+    case 3: // Presidential
+    case 4: // Penthouse
+      return '/images/rooms/suite-room.jpg';
+    default:
+      return '/images/rooms/standard-room.jpg';
+  }
+};
 
 export function SuiteManagement() {
   const [rooms, setRooms] = useState<Room[]>([]);
@@ -53,7 +70,8 @@ export function SuiteManagement() {
     capacityAdults: 2,
     capacityChildren: 0,
     amenities: [] as string[],
-    images: [] as { url: string; isMain: boolean }[]
+    images: [] as { url: string; isMain: boolean }[],
+    imageUrl: "" // For new image input
   });
 
   useEffect(() => {
@@ -129,7 +147,8 @@ export function SuiteManagement() {
       capacityAdults: 2,
       capacityChildren: 0,
       amenities: [],
-      images: []
+      images: [],
+      imageUrl: ""
     });
     setIsDialogOpen(true);
   };
@@ -248,17 +267,15 @@ export function SuiteManagement() {
           {rooms.map((room) => (
             <Card key={room.id} className="overflow-hidden">
               <div className="relative h-48 bg-muted">
-                {room.images && room.images.length > 0 ? (
-                  <img 
-                    src={room.images[0].url} 
-                    alt={room.title || room.roomNumber}
-                    className="w-full h-full object-cover"
-                  />
-                ) : (
-                  <div className="w-full h-full flex items-center justify-center">
-                    <ImageIcon className="h-12 w-12 text-muted-foreground" />
-                  </div>
-                )}
+                <img 
+                  src={room.images && room.images.length > 0 ? room.images[0].url : getRoomTypeImage(room.type)} 
+                  alt={room.title || room.roomNumber}
+                  className="w-full h-full object-cover"
+                  onError={(e) => {
+                    const target = e.target as HTMLImageElement;
+                    target.src = getRoomTypeImage(room.type);
+                  }}
+                />
                 <Badge className={`absolute top-4 right-4 ${getStatusColor(room.status)}`}>
                   {getRoomStatusName(room.status)}
                 </Badge>
@@ -303,7 +320,8 @@ export function SuiteManagement() {
                 <div className="grid grid-cols-2 gap-4 text-sm">
                   <div className="flex items-center gap-2">
                     <DollarSign className="h-4 w-4 text-muted-foreground" />
-                    <span className="font-semibold">${room.price.toFixed(2)}</span>/night
+                    <Price amount={room.price} className="font-semibold" />
+                    <span>/night</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <Maximize className="h-4 w-4 text-muted-foreground" />
@@ -511,6 +529,90 @@ export function SuiteManagement() {
                   </Button>
                 </div>
               )}
+            </div>
+          </div>
+
+          {/* Images Section */}
+          <div className="space-y-4 mt-6">
+            <div>
+              <Label className="text-base font-semibold mb-2 block">Room Images</Label>
+              <p className="text-sm text-muted-foreground mb-4">
+                Add image URLs for this room. The first image will be the main image.
+              </p>
+            </div>
+
+            {/* Current Images */}
+            {formData.images.length > 0 && (
+              <div className="space-y-2">
+                <Label className="text-sm">Current Images</Label>
+                <div className="grid grid-cols-2 gap-4">
+                  {formData.images.map((image, index) => (
+                    <div key={index} className="relative group">
+                      <img
+                        src={image.url}
+                        alt={`Room image ${index + 1}`}
+                        className="w-full h-32 object-cover rounded-lg border"
+                        onError={(e) => {
+                          const target = e.target as HTMLImageElement;
+                          target.src = getRoomTypeImage(formData.type);
+                        }}
+                      />
+                      <Button
+                        variant="destructive"
+                        size="sm"
+                        className="absolute top-2 right-2 opacity-0 group-hover:opacity-100 transition-opacity"
+                        onClick={() => {
+                          setFormData(prev => ({
+                            ...prev,
+                            images: prev.images.filter((_, i) => i !== index)
+                          }));
+                        }}
+                      >
+                        <Trash2 className="h-3 w-3" />
+                      </Button>
+                      {index === 0 && (
+                        <Badge className="absolute bottom-2 left-2 bg-primary">
+                          Main Image
+                        </Badge>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Add New Image */}
+            <div className="space-y-2">
+              <Label htmlFor="imageUrl">Add Image URL</Label>
+              <div className="flex gap-2">
+                <Input
+                  id="imageUrl"
+                  type="url"
+                  value={formData.imageUrl}
+                  onChange={(e) => setFormData(prev => ({ ...prev, imageUrl: e.target.value }))}
+                  placeholder="https://example.com/image.jpg or /images/rooms/room.jpg"
+                />
+                <Button
+                  type="button"
+                  variant="secondary"
+                  onClick={() => {
+                    if (formData.imageUrl.trim()) {
+                      setFormData(prev => ({
+                        ...prev,
+                        images: [...prev.images, { url: prev.imageUrl.trim(), isMain: prev.images.length === 0 }],
+                        imageUrl: ""
+                      }));
+                    }
+                  }}
+                  disabled={!formData.imageUrl.trim()}
+                >
+                  <Plus className="h-4 w-4 mr-1" />
+                  Add
+                </Button>
+              </div>
+              <p className="text-xs text-muted-foreground">
+                Use relative paths like "/images/rooms/room-name.jpg" for local images
+              </p>
             </div>
           </div>
 

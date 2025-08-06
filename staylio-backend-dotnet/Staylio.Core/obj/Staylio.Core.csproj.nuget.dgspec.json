@@ -1,25 +1,27 @@
 {
   "format": 1,
   "restore": {
-    "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj": {}
+    "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj": {}
   },
   "projects": {
-    "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj": {
+    "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj",
+        "projectUniqueName": "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj",
         "projectName": "Staylio.Core",
-        "projectPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/Staylio.Core.csproj",
-        "packagesPath": "/Users/sherwinalegre/.nuget/packages/",
-        "outputPath": "/Users/sherwinalegre/Documents/staylio/staylio-backend-dotnet/Staylio.Core/obj/",
+        "projectPath": "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\Staylio.Core.csproj",
+        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+        "outputPath": "D:\\Staylio\\Staylio\\staylio-backend-dotnet\\Staylio.Core\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "/Users/sherwinalegre/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -65,7 +67,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.303/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

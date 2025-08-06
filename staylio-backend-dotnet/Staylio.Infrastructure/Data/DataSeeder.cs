@@ -99,7 +99,7 @@ public static class DataSeeder
                 Amenities = new List<RoomAmenity> { RoomAmenity.Wifi, RoomAmenity.Tv, RoomAmenity.AirConditioning, RoomAmenity.Safe },
                 Images = new List<RoomImage> 
                 { 
-                    new RoomImage { Url = "/images/standard-room.jpg", Caption = "Standard Room" }
+                    new RoomImage { Url = "/images/rooms/standard-room.jpg", Caption = "Standard Room" }
                 },
                 CreatedAt = DateTime.UtcNow,
                 UpdatedAt = DateTime.UtcNow
@@ -124,7 +124,7 @@ public static class DataSeeder
                 },
                 Images = new List<RoomImage> 
                 { 
-                    new RoomImage { Url = "/images/deluxe-room.jpg", Caption = "Deluxe Room" }
+                    new RoomImage { Url = "/images/rooms/deluxe-room.jpg", Caption = "Deluxe Room" }
                 },
                 Rating = 4.8m,
                 CreatedAt = DateTime.UtcNow,
@@ -151,7 +151,7 @@ public static class DataSeeder
                 },
                 Images = new List<RoomImage> 
                 { 
-                    new RoomImage { Url = "/images/suite-room.jpg", Caption = "Executive Suite" }
+                    new RoomImage { Url = "/images/rooms/suite-room.jpg", Caption = "Executive Suite" }
                 },
                 Rating = 4.9m,
                 CreatedAt = DateTime.UtcNow,
@@ -173,7 +173,7 @@ public static class DataSeeder
                 Amenities = new List<RoomAmenity> { RoomAmenity.Wifi, RoomAmenity.Tv, RoomAmenity.AirConditioning, RoomAmenity.Safe },
                 Images = new List<RoomImage> 
                 { 
-                    new RoomImage { Url = "/images/twin-room.jpg", Caption = "Twin Room" }
+                    new RoomImage { Url = "/images/rooms/standard-room.jpg", Caption = "Twin Room" }
                 },
                 CreatedAt = DateTime.UtcNow,
                 UpdatedAt = DateTime.UtcNow
@@ -200,7 +200,7 @@ public static class DataSeeder
                 },
                 Images = new List<RoomImage> 
                 { 
-                    new RoomImage { Url = "/images/presidential-suite.jpg", Caption = "Presidential Suite" }
+                    new RoomImage { Url = "/images/rooms/suite-room.jpg", Caption = "Presidential Suite" }
                 },
                 Rating = 5.0m,
                 CreatedAt = DateTime.UtcNow,

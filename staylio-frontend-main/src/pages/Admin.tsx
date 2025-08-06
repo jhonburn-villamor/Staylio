@@ -8,6 +8,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { CalendarIcon, UserIcon, BedIcon, SearchIcon, FilterIcon } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { bookingService, Booking, getBookingStatusName, getPaymentStatusName } from "@/services/bookingService";
+import { Price } from "@/components/ui/price";
 import { roomService } from "@/services/roomService";
 
 interface BookingWithDetails extends Booking {
@@ -265,7 +266,7 @@ const Admin = () => {
                         <p><strong>Room:</strong> {booking.room?.title || booking.room?.roomNumber || 'N/A'}</p>
                         <p><strong>Room Number:</strong> {booking.room?.roomNumber || 'N/A'}</p>
                         <p><strong>Room Type:</strong> {booking.room?.type !== undefined ? ['Standard', 'Deluxe', 'Suite', 'Executive', 'Presidential'][booking.room.type] : 'N/A'}</p>
-                        <p><strong>Total Amount:</strong> <span className="text-primary font-semibold">${booking.totalPrice.toFixed(2)}</span></p>
+                        <p><strong>Total Amount:</strong> <Price amount={booking.totalPrice} className="text-primary font-semibold" /></p>
                       </div>
                     </div>
                   </CardContent>

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { HotelIcon, MenuIcon, UserIcon, LogOutIcon } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "@/contexts/AuthContext";
+import { CurrencySelector } from "./CurrencySelector";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -100,6 +101,7 @@ export function Navigation() {
           
           {/* Action Buttons */}
           <div className="flex items-center gap-4">
+            <CurrencySelector />
             {user ? (
               <DropdownMenu>
                 <DropdownMenuTrigger asChild>

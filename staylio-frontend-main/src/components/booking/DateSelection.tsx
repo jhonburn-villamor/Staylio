@@ -7,6 +7,9 @@ import { Input } from "@/components/ui/input";
 import { Calendar } from "@/components/ui/calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { cn } from "@/lib/utils";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Price } from "@/components/ui/price";
 
 interface DateSelectionProps {
   bookingData: any;
@@ -17,6 +20,8 @@ interface DateSelectionProps {
 export function DateSelection({ bookingData, updateBookingData, onNext }: DateSelectionProps) {
   const [showCheckInCalendar, setShowCheckInCalendar] = useState(false);
   const [showCheckOutCalendar, setShowCheckOutCalendar] = useState(false);
+  
+  const hasPreselectedRoom = !!bookingData.selectedRoom;
 
   const handleCheckInSelect = (date: Date | undefined) => {
     updateBookingData({ 
@@ -47,6 +52,34 @@ export function DateSelection({ bookingData, updateBookingData, onNext }: DateSe
           Choose your check-in and check-out dates
         </p>
       </div>
+      
+      {/* Pre-selected Room Display */}
+      {hasPreselectedRoom && (
+        <Card className="max-w-4xl mx-auto mb-8">
+          <CardContent className="p-6">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-4">
+                <img 
+                  src={bookingData.selectedRoom.image} 
+                  alt={bookingData.selectedRoom.name}
+                  className="w-24 h-24 object-cover rounded-lg"
+                />
+                <div>
+                  <h3 className="text-lg font-semibold">{bookingData.selectedRoom.name}</h3>
+                  <p className="text-sm text-text-subtle">{bookingData.selectedRoom.size} • Up to {bookingData.selectedRoom.capacity} guests</p>
+                  <div className="flex items-center gap-2 mt-2">
+                    <Price amount={bookingData.selectedRoom.price} className="text-lg font-bold text-primary" />
+                    <span className="text-sm text-text-subtle">/night</span>
+                  </div>
+                </div>
+              </div>
+              <Badge variant="secondary" className="text-sm">
+                Room Selected
+              </Badge>
+            </div>
+          </CardContent>
+        </Card>
+      )}
 
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
         {/* Check-in Date */}
@@ -212,7 +245,7 @@ export function DateSelection({ bookingData, updateBookingData, onNext }: DateSe
           onClick={onNext}
           className="px-8"
         >
-          Continue to Room Selection
+          {hasPreselectedRoom ? 'Continue to Guest Information' : 'Continue to Room Selection'}
         </Button>
       </div>
     </div>

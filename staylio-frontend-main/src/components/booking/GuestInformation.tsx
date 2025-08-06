@@ -6,6 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Users, UserPlus, BedDouble } from "lucide-react";
+import { Price } from "@/components/ui/price";
 
 interface GuestInformationProps {
   bookingData: any;
@@ -89,9 +90,6 @@ export function GuestInformation({ bookingData, updateBookingData, onNext, onBac
     ? Math.ceil((bookingData.checkOut - bookingData.checkIn) / (1000 * 60 * 60 * 24))
     : 0;
 
-  const formatPrice = (price: number) => {
-    return price.toFixed(2);
-  };
 
   return (
     <div className="space-y-8">
@@ -302,8 +300,10 @@ export function GuestInformation({ bookingData, updateBookingData, onNext, onBac
                               </span>
                             </div>
                             <div className="flex justify-between text-xs text-muted-foreground pl-2">
-                              <span>${formatPrice(item.room.price)} × {item.quantity} × {numberOfNights}</span>
-                              <span>${formatPrice(roomTotal)}</span>
+                              <span className="flex items-center gap-1">
+                                <Price amount={item.room.price} /> × {item.quantity} × {numberOfNights}
+                              </span>
+                              <Price amount={roomTotal} />
                             </div>
                           </div>
                         );
@@ -313,20 +313,21 @@ export function GuestInformation({ bookingData, updateBookingData, onNext, onBac
                     <div className="space-y-2 pt-3 border-t">
                       <div className="flex justify-between">
                         <span>Subtotal:</span>
-                        <span>${formatPrice(bookingData.selectedRooms.reduce((total: number, item: any) => 
-                          total + (item.room.price * item.quantity * numberOfNights), 0))}</span>
+                        <Price amount={bookingData.selectedRooms.reduce((total: number, item: any) => 
+                          total + (item.room.price * item.quantity * numberOfNights), 0)} />
                       </div>
                       <div className="flex justify-between">
                         <span>Taxes & Fees (12%):</span>
-                        <span>${formatPrice(bookingData.selectedRooms.reduce((total: number, item: any) => 
-                          total + (item.room.price * item.quantity * numberOfNights), 0) * 0.12)}</span>
+                        <Price amount={bookingData.selectedRooms.reduce((total: number, item: any) => 
+                          total + (item.room.price * item.quantity * numberOfNights), 0) * 0.12} />
                       </div>
                       <div className="flex justify-between font-semibold text-lg pt-2 border-t">
                         <span>Total:</span>
-                        <span className="text-primary">
-                          ${formatPrice(bookingData.selectedRooms.reduce((total: number, item: any) => 
-                            total + (item.room.price * item.quantity * numberOfNights), 0) * 1.12)}
-                        </span>
+                        <Price 
+                          amount={bookingData.selectedRooms.reduce((total: number, item: any) => 
+                            total + (item.room.price * item.quantity * numberOfNights), 0) * 1.12} 
+                          className="text-primary"
+                        />
                       </div>
                     </div>
                   </>
@@ -346,17 +347,18 @@ export function GuestInformation({ bookingData, updateBookingData, onNext, onBac
                     <div className="space-y-2 pt-3 border-t">
                       <div className="flex justify-between">
                         <span>Subtotal:</span>
-                        <span>${formatPrice(bookingData.selectedRoom.price * numberOfNights * bookingData.rooms)}</span>
+                        <Price amount={bookingData.selectedRoom.price * numberOfNights * bookingData.rooms} />
                       </div>
                       <div className="flex justify-between">
                         <span>Taxes & Fees (12%):</span>
-                        <span>${formatPrice(bookingData.selectedRoom.price * numberOfNights * bookingData.rooms * 0.12)}</span>
+                        <Price amount={bookingData.selectedRoom.price * numberOfNights * bookingData.rooms * 0.12} />
                       </div>
                       <div className="flex justify-between font-semibold text-lg pt-2 border-t">
                         <span>Total:</span>
-                        <span className="text-primary">
-                          ${formatPrice(bookingData.selectedRoom.price * numberOfNights * bookingData.rooms * 1.12)}
-                        </span>
+                        <Price 
+                          amount={bookingData.selectedRoom.price * numberOfNights * bookingData.rooms * 1.12}
+                          className="text-primary"
+                        />
                       </div>
                     </div>
                   </>

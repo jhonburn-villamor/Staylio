@@ -1,0 +1,31 @@
+2025-08-06 11:52:16.427 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-06 11:52:16.938 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-06 11:52:16.940 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-06 11:52:16.961 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in database then an object instance won't be created in the query. Add a required property to create instances with null values for other properties or mark the incoming navigation as required to always create an instance.
+2025-08-06 11:52:17.689 +08:00 [INF] Rooms already seeded
+2025-08-06 11:52:17.693 +08:00 [INF] Optional beds already seeded
+2025-08-06 11:52:17.697 +08:00 [INF] Amenities already seeded
+2025-08-06 11:52:17.721 +08:00 [INF] Database initialized and seeded successfully
+2025-08-06 11:52:17.768 +08:00 [INF] Starting Staylio API...
+2025-08-06 11:52:17.805 +08:00 [INF] Now listening on: http://localhost:5222
+2025-08-06 11:52:17.807 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-06 11:52:17.807 +08:00 [INF] Hosting environment: Development
+2025-08-06 11:52:17.808 +08:00 [INF] Content root path: D:\Staylio\Staylio\staylio-backend-dotnet\Staylio.API
+2025-08-06 13:03:13.965 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-06 13:04:22.278 +08:00 [INF] User logged in: admin@staylio.com
+2025-08-06 13:09:44.210 +08:00 [INF] Application is shutting down...
+2025-08-06 13:09:56.776 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-06 13:09:56.807 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-06 13:09:56.809 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-06 13:09:56.830 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in database then an object instance won't be created in the query. Add a required property to create instances with null values for other properties or mark the incoming navigation as required to always create an instance.
+2025-08-06 13:09:57.569 +08:00 [INF] Rooms already seeded
+2025-08-06 13:09:57.572 +08:00 [INF] Optional beds already seeded
+2025-08-06 13:09:57.576 +08:00 [INF] Amenities already seeded
+2025-08-06 13:09:57.601 +08:00 [INF] Database initialized and seeded successfully
+2025-08-06 13:09:57.644 +08:00 [INF] Starting Staylio API...
+2025-08-06 13:09:57.678 +08:00 [INF] Now listening on: http://localhost:5222
+2025-08-06 13:09:57.679 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-06 13:09:57.680 +08:00 [INF] Hosting environment: Development
+2025-08-06 13:09:57.681 +08:00 [INF] Content root path: D:\Staylio\Staylio\staylio-backend-dotnet\Staylio.API
+2025-08-06 13:10:01.172 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-06 15:00:39.512 +08:00 [INF] Application is shutting down...

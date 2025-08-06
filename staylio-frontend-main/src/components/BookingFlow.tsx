@@ -36,8 +36,16 @@ export function BookingFlow() {
   const location = useLocation();
   const locationState = location.state as any;
   
-  // Check if we have data from the landing page
-  const initialStep = locationState?.skipToRooms ? 'rooms' : 'dates';
+  // Debug logging
+  console.log('BookingFlow received state:', locationState);
+  
+  // Check if we have data from the landing page or pre-selected room
+  const hasPreselectedRoom = locationState?.selectedRoom;
+  const initialStep = hasPreselectedRoom ? 'dates' : (locationState?.skipToRooms ? 'rooms' : 'dates');
+  
+  console.log('Has pre-selected room:', hasPreselectedRoom);
+  console.log('Initial step:', initialStep);
+  
   const initialData: BookingData = {
     checkIn: locationState?.checkIn || undefined,
     checkOut: locationState?.checkOut || undefined,
@@ -45,8 +53,12 @@ export function BookingFlow() {
     adults: locationState?.adults || 2,
     children: locationState?.children || 0,
     rooms: 1,
-    selectedRoom: null,
-    selectedRooms: [],
+    selectedRoom: locationState?.selectedRoom || null,
+    selectedRooms: locationState?.selectedRoom ? [{
+      room: locationState.selectedRoom,
+      quantity: 1,
+      guests: [{ adults: 2, children: 0 }]
+    }] : [],
     guestInfo: {
       firstName: '',
       lastName: '',
@@ -78,14 +90,28 @@ export function BookingFlow() {
   const handleNext = () => {
     const currentIndex = getCurrentStepIndex();
     if (currentIndex < steps.length - 1) {
-      setCurrentStep(steps[currentIndex + 1].id as BookingStep);
+      let nextStep = steps[currentIndex + 1].id;
+      
+      // Skip room selection if we have a pre-selected room and we're on dates step
+      if (currentStep === 'dates' && hasPreselectedRoom && nextStep === 'rooms') {
+        nextStep = 'guest';
+      }
+      
+      setCurrentStep(nextStep as BookingStep);
     }
   };
 
   const handleBack = () => {
     const currentIndex = getCurrentStepIndex();
     if (currentIndex > 0) {
-      setCurrentStep(steps[currentIndex - 1].id as BookingStep);
+      let prevStep = steps[currentIndex - 1].id;
+      
+      // Skip room selection if we have a pre-selected room and we're on guest step
+      if (currentStep === 'guest' && hasPreselectedRoom && prevStep === 'rooms') {
+        prevStep = 'dates';
+      }
+      
+      setCurrentStep(prevStep as BookingStep);
     }
   };
 
@@ -102,7 +128,9 @@ export function BookingFlow() {
             <div className="flex items-center justify-between">
               {steps.map((step, index) => {
                 const isActive = step.id === currentStep;
-                const isCompleted = getCurrentStepIndex() > index;
+                // Mark rooms step as completed if we have a pre-selected room
+                const isCompleted = getCurrentStepIndex() > index || 
+                  (step.id === 'rooms' && hasPreselectedRoom && currentStep !== 'rooms');
                 const StepIcon = step.icon;
                 
                 return (

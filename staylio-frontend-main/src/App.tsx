@@ -9,6 +9,8 @@ import Admin from "./pages/Admin";
 import About from "./pages/About";
 import NotFound from "./pages/NotFound";
 import Test from "./pages/Test";
+import TestImages from "./pages/TestImages";
+import TestBookingFlow from "./pages/TestBookingFlow";
 import Login from "./pages/Login";
 import MyBookings from "./pages/MyBookings";
 import Profile from "./pages/Profile";
@@ -16,6 +18,7 @@ import PaymentSuccess from "./pages/PaymentSuccess";
 import PaymentCancelled from "./pages/PaymentCancelled";
 import { ProtectedRoute } from "./components/ProtectedRoute";
 import { AuthProvider } from "./contexts/AuthContext";
+import { CurrencyProvider } from "./contexts/CurrencyContext";
 import { AdminLayout } from "./components/admin/AdminLayout";
 import { Dashboard } from "./components/admin/Dashboard";
 import { SuiteManagement } from "./components/admin/SuiteManagement";
@@ -29,15 +32,18 @@ const queryClient = new QueryClient();
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <AuthProvider>
-      <TooltipProvider>
-        <Toaster />
-        <Sonner />
-        <BrowserRouter>
+      <CurrencyProvider>
+        <TooltipProvider>
+          <Toaster />
+          <Sonner />
+          <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/login" element={<Login />} />
           <Route path="/about" element={<About />} />
           <Route path="/test" element={<Test />} />
+          <Route path="/test-images" element={<TestImages />} />
+          <Route path="/test-booking-flow" element={<TestBookingFlow />} />
           <Route path="/booking" element={<Booking />} />
           <Route path="/bookings" element={
             <ProtectedRoute>
@@ -79,6 +85,7 @@ const App = () => (
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
+      </CurrencyProvider>
     </AuthProvider>
   </QueryClientProvider>
 );

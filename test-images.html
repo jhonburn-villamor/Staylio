@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Room Images</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .test-section { margin: 20px 0; padding: 20px; border: 1px solid #ccc; }
+        img { max-width: 200px; margin: 10px; border: 1px solid #ddd; }
+        .error { color: red; }
+        .success { color: green; }
+    </style>
+</head>
+<body>
+    <h1>Room Images Test</h1>
+    
+    <div class="test-section">
+        <h2>Testing Frontend Public Images</h2>
+        <p>These should work when served from http://localhost:5173</p>
+        <div>
+            <h3>Public folder paths:</h3>
+            <img src="/images/rooms/standard-room.jpg" alt="Standard Room" onerror="this.style.border='2px solid red'" onload="this.style.border='2px solid green'">
+            <img src="/images/rooms/deluxe-room.jpg" alt="Deluxe Room" onerror="this.style.border='2px solid red'" onload="this.style.border='2px solid green'">
+            <img src="/images/rooms/suite-room.jpg" alt="Suite Room" onerror="this.style.border='2px solid red'" onload="this.style.border='2px solid green'">
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>Testing API Response</h2>
+        <button onclick="testAPI()">Test API Rooms</button>
+        <div id="api-results"></div>
+    </div>
+
+    <script>
+        async function testAPI() {
+            const resultsDiv = document.getElementById('api-results');
+            resultsDiv.innerHTML = '<p>Loading...</p>';
+            
+            try {
+                const response = await fetch('http://localhost:5222/api/rooms');
+                const rooms = await response.json();
+                
+                let html = '<h3>Rooms from API:</h3>';
+                rooms.forEach(room => {
+                    html += `<div style="margin: 10px 0; padding: 10px; border: 1px solid #eee;">`;
+                    html += `<h4>${room.title}</h4>`;
+                    html += `<p>Images: ${room.images ? room.images.length : 0}</p>`;
+                    if (room.images && room.images.length > 0) {
+                        room.images.forEach(img => {
+                            html += `<p>URL: ${img.url}</p>`;
+                            html += `<img src="${img.url}" alt="${img.caption || 'Room'}" onerror="this.style.border='2px solid red'" onload="this.style.border='2px solid green'">`;
+                        });
+                    }
+                    html += `</div>`;
+                });
+                resultsDiv.innerHTML = html;
+            } catch (error) {
+                resultsDiv.innerHTML = `<p class="error">Error: ${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>

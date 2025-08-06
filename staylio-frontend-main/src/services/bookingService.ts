@@ -18,6 +18,16 @@ export interface Booking {
   cancellationReason?: string;
   createdAt: string;
   updatedAt: string;
+  user?: {
+    id: string;
+    name: string;
+    email: string;
+  };
+  room?: {
+    id: string;
+    roomNumber: string;
+    title: string;
+  };
 }
 
 export interface CreateBookingRequest {
@@ -45,6 +55,15 @@ export const bookingService = {
 
   async getAllBookings(): Promise<Booking[]> {
     const response = await api.get<Booking[]>('/bookings');
+    return response.data;
+  },
+  
+  async getBookingsByDateRange(startDate: Date, endDate: Date): Promise<Booking[]> {
+    const params = {
+      startDate: startDate.toISOString(),
+      endDate: endDate.toISOString()
+    };
+    const response = await api.get<Booking[]>('/bookings', { params });
     return response.data;
   },
 

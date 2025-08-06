@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(dotnet build)",
+      "Bash(npm run dev:*)",
+      "Bash(npm ci:*)",
+      "Bash(dir:*)",
+      "Bash(copy:*)",
+      "Bash(cp:*)",
+      "Bash(dotnet run:*)"
+    ],
+    "deny": []
+  }
+}
