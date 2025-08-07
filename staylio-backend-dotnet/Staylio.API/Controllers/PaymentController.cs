@@ -66,15 +66,23 @@ public class PaymentController : ControllerBase
             }
 
             // Log booking details for debugging
-            _logger.LogInformation("Creating checkout for booking {BookingId}: TotalPrice={TotalPrice}, Room={RoomNumber}, User={UserEmail}", 
+            _logger.LogInformation("Creating checkout for booking {BookingId}: TotalPrice={TotalPrice}, Room={RoomNumber}, User={UserEmail}",
                 bookingId, booking.TotalPrice, booking.Room?.RoomNumber, booking.User?.Email);
-            
+
+            // Convert USD price to PHP for Saligpay
+            // Saligpay expects amounts in PHP (Philippine Peso)
+            var usdToPhpRate = _configuration.GetValue<decimal>("CurrencySettings:UsdToPhpExchangeRate", 56.50m);
+            var amountInPhp = booking.TotalPrice * usdToPhpRate;
+
+            _logger.LogInformation("Currency conversion: USD {UsdAmount} × {ExchangeRate} = PHP {PhpAmount}",
+                booking.TotalPrice, usdToPhpRate, amountInPhp);
+
             // Create checkout session
             var apiBaseUrl = _configuration["ApiBaseUrl"] ?? $"{Request.Scheme}://{Request.Host}";
             var checkoutRequest = new SaligpayCheckoutRequest
             {
                 ExternalId = booking.Id.ToString(), // Use full booking ID as external ID
-                Amount = (int)(booking.TotalPrice * 100), // Convert to minor units (cents)
+                Amount = (int)(amountInPhp), // Convert PHP to minor units (centavos)
                 Description = $"Booking for Room {booking.Room?.RoomNumber} - {booking.CheckIn:MMM dd} to {booking.CheckOut:MMM dd}",
                 WebhookUrl = $"{apiBaseUrl}/api/payment/webhook",
                 ReturnUrl = $"{_saligpaySettings.ReturnUrl}?bookingId={bookingId}",
@@ -93,8 +101,8 @@ public class PaymentController : ControllerBase
             };
 
             var checkoutResponse = await _saligpayService.CreateCheckoutSessionAsync(checkoutRequest);
-            
-            _logger.LogInformation("Created checkout session {SessionId} for booking {BookingId}, CheckoutURL: {CheckoutUrl}, CheckoutId: {CheckoutId}", 
+
+            _logger.LogInformation("Created checkout session {SessionId} for booking {BookingId}, CheckoutURL: {CheckoutUrl}, CheckoutId: {CheckoutId}",
                 checkoutResponse.SessionId, bookingId, checkoutResponse.CheckoutUrl, checkoutResponse.CheckoutId);
 
             return Ok(checkoutResponse);
@@ -102,7 +110,8 @@ public class PaymentController : ControllerBase
         catch (Exception ex)
         {
             _logger.LogError(ex, "Failed to create checkout session for booking {BookingId}", bookingId);
-            return StatusCode(500, new { 
+            return StatusCode(500, new
+            {
                 message = "Failed to create payment session",
                 error = ex.Message,
                 innerError = ex.InnerException?.Message
@@ -132,9 +141,9 @@ public class PaymentController : ControllerBase
     {
         try
         {
-            _logger.LogInformation("Manually syncing payment status for booking {BookingId} with session {SessionId}", 
+            _logger.LogInformation("Manually syncing payment status for booking {BookingId} with session {SessionId}",
                 bookingId, request?.SessionId);
-            
+
             // Get booking details
             var booking = await _bookingService.GetBookingByIdAsync(bookingId);
             if (booking == null)
@@ -153,16 +162,16 @@ public class PaymentController : ControllerBase
             {
                 return BadRequest(new { message = "Session ID is required" });
             }
-            
+
             // Get payment status from Saligpay
             var paymentStatus = await _saligpayService.GetPaymentStatusAsync(request.SessionId);
-            
-            _logger.LogInformation("Saligpay payment status for booking {BookingId}: Status={Status}, PaymentId={PaymentId}, Amount={Amount}, Currency={Currency}, PaymentMethod={PaymentMethod}", 
+
+            _logger.LogInformation("Saligpay payment status for booking {BookingId}: Status={Status}, PaymentId={PaymentId}, Amount={Amount}, Currency={Currency}, PaymentMethod={PaymentMethod}",
                 bookingId, paymentStatus.Status, paymentStatus.PaymentId, paymentStatus.Amount, paymentStatus.Currency, paymentStatus.PaymentMethod);
-            
+
             // Update booking based on payment status
             var statusLower = paymentStatus.Status?.ToLower() ?? "";
-            
+
             if (statusLower == "paid" || statusLower == "success" || statusLower == "completed")
             {
                 await _bookingService.UpdatePaymentStatusAsync(bookingId, PaymentStatus.Paid);
@@ -195,8 +204,9 @@ public class PaymentController : ControllerBase
         try
         {
             var token = await _saligpayService.GetValidAccessTokenAsync();
-            return Ok(new { 
-                success = true, 
+            return Ok(new
+            {
+                success = true,
                 message = "Successfully authenticated with Saligpay",
                 tokenLength = token.Length
             });
@@ -204,8 +214,9 @@ public class PaymentController : ControllerBase
         catch (Exception ex)
         {
             _logger.LogError(ex, "Failed to authenticate with Saligpay");
-            return Ok(new { 
-                success = false, 
+            return Ok(new
+            {
+                success = false,
                 message = ex.Message,
                 innerException = ex.InnerException?.Message
             });
@@ -234,7 +245,7 @@ public class PaymentController : ControllerBase
 
             // Log payment details
             _logger.LogInformation("Payment webhook details - ID: {Id}, ExternalId: {ExternalId}, Amount: {Amount}, Status: {Status}, PaymentMethod: {PaymentMethod}, PaymentSessionId: {SessionId}",
-                paymentData.Id, paymentData.ExternalId, paymentData.Amount, paymentData.Status, 
+                paymentData.Id, paymentData.ExternalId, paymentData.Amount, paymentData.Status,
                 paymentData.PaymentMethod?.Type, paymentData.PaymentSessionId);
 
             // Process payment based on status
@@ -244,9 +255,9 @@ public class PaymentController : ControllerBase
                 {
                     // Try to find the booking and update its status
                     var statusLower = paymentData.Status?.ToLower() ?? "";
-                    _logger.LogInformation("Processing payment with status: {Status} (lowercase: {StatusLower})", 
+                    _logger.LogInformation("Processing payment with status: {Status} (lowercase: {StatusLower})",
                         paymentData.Status, statusLower);
-                    
+
                     // Determine the event based on status
                     string eventType = "payment.pending";
                     if (statusLower == "success" || statusLower == "paid" || statusLower == "completed")
@@ -257,7 +268,7 @@ public class PaymentController : ControllerBase
                     {
                         eventType = "payment.failed";
                     }
-                    
+
                     // Parse the booking ID to get the full GUID
                     Guid fullBookingId = Guid.Empty;
                     if (bookingIdString.Length >= 8)
@@ -266,7 +277,7 @@ public class PaymentController : ControllerBase
                         // For now, we'll store it as-is and let the service handle it
                         _logger.LogInformation("Attempting to parse booking ID from string: {BookingIdString}", bookingIdString);
                     }
-                    
+
                     // Convert the webhook into a format the service expects
                     var webhookPayload = new SaligpayWebhookPayload
                     {
@@ -285,14 +296,14 @@ public class PaymentController : ControllerBase
                         }
                     };
 
-                    _logger.LogInformation("Created webhook payload with Event: {Event}, PaymentId: {PaymentId}", 
+                    _logger.LogInformation("Created webhook payload with Event: {Event}, PaymentId: {PaymentId}",
                         webhookPayload.Event, webhookPayload.Data.PaymentId);
 
                     // Process webhook using existing service
                     var processed = await _saligpayService.ProcessWebhookAsync(webhookPayload);
                     if (!processed)
                     {
-                        _logger.LogWarning("Failed to process payment webhook through service. Webhook payload: {Payload}", 
+                        _logger.LogWarning("Failed to process payment webhook through service. Webhook payload: {Payload}",
                             JsonSerializer.Serialize(webhookPayload, new JsonSerializerOptions { WriteIndented = true }));
                     }
                     else
@@ -302,7 +313,7 @@ public class PaymentController : ControllerBase
                 }
                 catch (Exception serviceEx)
                 {
-                    _logger.LogError(serviceEx, "Exception occurred while processing webhook through service. BookingIdString: {BookingIdString}, Status: {Status}", 
+                    _logger.LogError(serviceEx, "Exception occurred while processing webhook through service. BookingIdString: {BookingIdString}, Status: {Status}",
                         bookingIdString, paymentData.Status);
                 }
             }
@@ -316,7 +327,7 @@ public class PaymentController : ControllerBase
         }
         catch (Exception ex)
         {
-            _logger.LogError(ex, "Failed to process webhook. Full exception details: {ExceptionMessage}, StackTrace: {StackTrace}", 
+            _logger.LogError(ex, "Failed to process webhook. Full exception details: {ExceptionMessage}, StackTrace: {StackTrace}",
                 ex.Message, ex.StackTrace);
             // Return OK to avoid retries from payment provider
             return Ok(new { status = "error", message = "Internal error, will be processed later" });

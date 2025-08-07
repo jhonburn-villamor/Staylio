@@ -75,12 +75,12 @@ const Admin = () => {
     }
 
     if (statusFilter !== "all") {
-      const statusMap: { [key: string]: number } = {
-        'pending': 0,
-        'confirmed': 1,
-        'checked-in': 2,
-        'checked-out': 3,
-        'cancelled': 4
+      const statusMap: { [key: string]: string } = {
+        'pending': 'Pending',
+        'confirmed': 'Confirmed',
+        'checked-in': 'CheckedIn',
+        'checked-out': 'CheckedOut',
+        'cancelled': 'Cancelled'
       };
       filtered = filtered.filter(booking => booking.status === statusMap[statusFilter]);
     }
@@ -90,12 +90,12 @@ const Admin = () => {
 
   const updateBookingStatus = async (bookingId: string, newStatus: string) => {
     try {
-      const statusMap: { [key: string]: number } = {
-        'pending': 0,
-        'confirmed': 1,
-        'checked-in': 2,
-        'checked-out': 3,
-        'cancelled': 4
+      const statusMap: { [key: string]: string } = {
+        'pending': 'Pending',
+        'confirmed': 'Confirmed',
+        'checked-in': 'CheckedIn',
+        'checked-out': 'CheckedOut',
+        'cancelled': 'Cancelled'
       };
       
       await bookingService.updateBookingStatus(bookingId, statusMap[newStatus]);
@@ -117,13 +117,13 @@ const Admin = () => {
     }
   };
 
-  const getStatusColor = (status: number) => {
+  const getStatusColor = (status: string) => {
     switch (status) {
-      case 0: return 'bg-yellow-100 text-yellow-800'; // Pending
-      case 1: return 'bg-green-100 text-green-800'; // Confirmed
-      case 2: return 'bg-blue-100 text-blue-800'; // CheckedIn
-      case 3: return 'bg-gray-100 text-gray-800'; // CheckedOut
-      case 4: return 'bg-red-100 text-red-800'; // Cancelled
+      case 'Pending': return 'bg-yellow-100 text-yellow-800';
+      case 'Confirmed': return 'bg-green-100 text-green-800';
+      case 'CheckedIn': return 'bg-blue-100 text-blue-800';
+      case 'CheckedOut': return 'bg-gray-100 text-gray-800';
+      case 'Cancelled': return 'bg-red-100 text-red-800';
       default: return 'bg-gray-100 text-gray-800';
     }
   };
@@ -206,7 +206,13 @@ const Admin = () => {
                       </div>
                       <div className="flex gap-2">
                         <Select
-                          value={['pending', 'confirmed', 'checked-in', 'checked-out', 'cancelled'][booking.status]}
+                          value={{
+                            'Pending': 'pending',
+                            'Confirmed': 'confirmed',
+                            'CheckedIn': 'checked-in',
+                            'CheckedOut': 'checked-out',
+                            'Cancelled': 'cancelled'
+                          }[booking.status] || 'pending'}
                           onValueChange={(value) => updateBookingStatus(booking.id, value)}
                         >
                           <SelectTrigger className="w-32">
@@ -265,7 +271,7 @@ const Admin = () => {
                       <div className="space-y-1 text-sm">
                         <p><strong>Room:</strong> {booking.room?.title || booking.room?.roomNumber || 'N/A'}</p>
                         <p><strong>Room Number:</strong> {booking.room?.roomNumber || 'N/A'}</p>
-                        <p><strong>Room Type:</strong> {booking.room?.type !== undefined ? ['Standard', 'Deluxe', 'Suite', 'Executive', 'Presidential'][booking.room.type] : 'N/A'}</p>
+                        <p><strong>Room Type:</strong> {booking.room?.type || 'N/A'}</p>
                         <p><strong>Total Amount:</strong> <Price amount={booking.totalPrice} className="text-primary font-semibold" /></p>
                       </div>
                     </div>

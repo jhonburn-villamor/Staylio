@@ -77,7 +77,7 @@ public class BookingService : IBookingService
             return (false, null, "Room not found");
         }
 
-        if (booking.Guests.Adults > room.Capacity.Adults || 
+        if (booking.Guests.Adults > room.Capacity.Adults ||
             booking.Guests.Children > room.Capacity.Children)
         {
             return (false, null, "Number of guests exceeds room capacity");
@@ -85,7 +85,7 @@ public class BookingService : IBookingService
 
         // Calculate total price
         booking.TotalPrice = await CalculateTotalPriceAsync(booking.RoomId, booking.CheckIn, booking.CheckOut);
-        
+
         // Set default values
         booking.Id = Guid.NewGuid();
         booking.Status = BookingStatus.Pending;
@@ -98,7 +98,7 @@ public class BookingService : IBookingService
 
         // Reload with navigation properties
         booking = await GetBookingByIdAsync(booking.Id);
-        
+
         // Send notification
         try
         {
@@ -110,7 +110,7 @@ public class BookingService : IBookingService
             // Log but don't fail the booking if notification fails
             _logger.LogError(ex, "Failed to send booking notification");
         }
-        
+
         return (true, booking, "Booking created successfully");
     }
 
@@ -147,13 +147,13 @@ public class BookingService : IBookingService
         }
 
         await _context.SaveChangesAsync();
-        
+
         // Send notification if payment confirmed
         if (status == PaymentStatus.Paid)
         {
             await _notificationService.SendPaymentConfirmationAsync(booking.UserId, booking.Id, booking.TotalPrice);
         }
-        
+
         return (true, "Payment status updated successfully");
     }
 
@@ -187,11 +187,11 @@ public class BookingService : IBookingService
         }
 
         await _context.SaveChangesAsync();
-        
+
         // Send cancellation notification
         var room = await _roomService.GetRoomByIdAsync(booking.RoomId);
         await _notificationService.SendBookingCancellationAsync(booking.UserId, booking.Id, room?.RoomNumber ?? "");
-        
+
         return (true, "Booking cancelled successfully");
     }
 
@@ -204,6 +204,9 @@ public class BookingService : IBookingService
         }
 
         var nights = (checkOut.Date - checkIn.Date).Days;
-        return room.Price * nights;
+        var subtotal = room.Price * nights;
+        var taxRate = 0.12m; // 12% tax
+        var taxAmount = subtotal * taxRate;
+        return subtotal + taxAmount;
     }
 }

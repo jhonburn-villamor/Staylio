@@ -85,7 +85,14 @@ export function BookingConfirmation({ bookingData, onBack }: BookingConfirmation
                 children: guestAssignment.children
               },
               paymentMethod: 0, // CreditCard
-              specialRequests: bookingData.guestInfo.specialRequests || ""
+              specialRequests: bookingData.guestInfo.specialRequests || "",
+              // Include guest information from the form
+              guestInfo: {
+                firstName: bookingData.guestInfo.firstName || "",
+                lastName: bookingData.guestInfo.lastName || "",
+                email: bookingData.guestInfo.email || "",
+                phone: bookingData.guestInfo.phone || ""
+              }
             };
             bookingPromises.push(bookingService.createBooking(bookingRequest));
           }
@@ -153,7 +160,14 @@ export function BookingConfirmation({ bookingData, onBack }: BookingConfirmation
             children: bookingData.children || 0
           },
           paymentMethod: 0, // CreditCard
-          specialRequests: bookingData.guestInfo.specialRequests || ""
+          specialRequests: bookingData.guestInfo.specialRequests || "",
+          // Include guest information from the form
+          guestInfo: {
+            firstName: bookingData.guestInfo.firstName || "",
+            lastName: bookingData.guestInfo.lastName || "",
+            email: bookingData.guestInfo.email || "",
+            phone: bookingData.guestInfo.phone || ""
+          }
         };
       
         console.log('[BookingConfirmation] Single room booking request:', bookingRequest);

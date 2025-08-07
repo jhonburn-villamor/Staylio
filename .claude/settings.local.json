@@ -8,7 +8,8 @@
       "Bash(dir:*)",
       "Bash(copy:*)",
       "Bash(cp:*)",
-      "Bash(dotnet run:*)"
+      "Bash(dotnet run:*)",
+      "Bash(powershell:*)"
     ],
     "deny": []
   }

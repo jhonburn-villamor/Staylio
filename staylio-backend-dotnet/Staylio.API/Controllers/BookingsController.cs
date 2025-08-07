@@ -1,5 +1,6 @@
 using AutoMapper;
 using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Staylio.API.DTOs.Booking;
 using Staylio.Core.Entities;
@@ -17,12 +18,18 @@ public class BookingsController : ControllerBase
     private readonly IBookingService _bookingService;
     private readonly IMapper _mapper;
     private readonly ILogger<BookingsController> _logger;
+    private readonly UserManager<ApplicationUser> _userManager;
 
-    public BookingsController(IBookingService bookingService, IMapper mapper, ILogger<BookingsController> logger)
+    public BookingsController(
+        IBookingService bookingService,
+        IMapper mapper,
+        ILogger<BookingsController> logger,
+        UserManager<ApplicationUser> userManager)
     {
         _bookingService = bookingService;
         _mapper = mapper;
         _logger = logger;
+        _userManager = userManager;
     }
 
     [HttpGet]
@@ -116,7 +123,7 @@ public class BookingsController : ControllerBase
 
             var bookingDto = _mapper.Map<BookingDto>(result.Booking);
             _logger.LogInformation("New booking created: {BookingId} by user {UserId}", bookingDto.Id, userId);
-            
+
             return CreatedAtAction(nameof(GetBooking), new { id = bookingDto.Id }, bookingDto);
         }
         catch (Exception ex)

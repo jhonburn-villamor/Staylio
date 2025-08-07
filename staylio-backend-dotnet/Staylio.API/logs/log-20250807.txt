@@ -1,0 +1,321 @@
+2025-08-07 13:52:00.978 +08:00 [WRN] The property 'OptionalBed.SuitableForRoomTypes' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-07 13:52:01.040 +08:00 [WRN] The property 'Room.Amenities' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-07 13:52:01.046 +08:00 [WRN] The property 'Room.Images' is a collection or enumeration type with a value converter but with no value comparer. Set a value comparer to ensure the collection/enumeration elements are compared correctly.
+2025-08-07 13:52:01.105 +08:00 [WRN] The entity type 'Address' is an optional dependent using table sharing without any required non shared property that could be used to identify whether the entity exists. If all nullable properties contain a null value in database then an object instance won't be created in the query. Add a required property to create instances with null values for other properties or mark the incoming navigation as required to always create an instance.
+2025-08-07 13:52:03.045 +08:00 [INF] Rooms already seeded
+2025-08-07 13:52:03.057 +08:00 [INF] Optional beds already seeded
+2025-08-07 13:52:03.071 +08:00 [INF] Amenities already seeded
+2025-08-07 13:52:03.140 +08:00 [INF] Database initialized and seeded successfully
+2025-08-07 13:52:03.313 +08:00 [INF] Starting Staylio API...
+2025-08-07 13:52:03.424 +08:00 [INF] Now listening on: http://localhost:5222
+2025-08-07 13:52:03.427 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-08-07 13:52:03.429 +08:00 [INF] Hosting environment: Development
+2025-08-07 13:52:03.432 +08:00 [INF] Content root path: C:\Users\Win11\Desktop\Repositories\Staylio\staylio-backend-dotnet\Staylio.API
+2025-08-07 14:29:12.200 +08:00 [WRN] Failed to determine the https port for redirect.
+2025-08-07 14:30:25.045 +08:00 [INF] User logged in: admin@staylio.com
+2025-08-07 16:47:08.300 +08:00 [INF] New booking created: "f3ea5e30-086e-4bb5-a91c-22220e3003f3" by user "01983b09-0719-7ab8-b1ad-4bbcb2d72ee2"
+2025-08-07 16:47:08.772 +08:00 [INF] Creating checkout for booking "f3ea5e30-086e-4bb5-a91c-22220e3003f3": TotalPrice=149.99, Room=201, User=admin@staylio.com
+2025-08-07 16:47:08.793 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/authenticate
+2025-08-07 16:47:08.798 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/authenticate
+2025-08-07 16:47:16.169 +08:00 [INF] Received HTTP response headers after 7365.0215ms - 200
+2025-08-07 16:47:16.176 +08:00 [INF] End processing HTTP request after 7383.9448ms - 200
+2025-08-07 16:47:16.184 +08:00 [INF] Saligpay auth response: {"success":true,"message":"Merchant authenticated successfully.","data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiKzlZcTY5Nk1QV0FoTG1ET2R2RjRaS1RzMHFKLzB6OC9ic213YWVJNlgzeWdETlJmVUxtQUM1Q1d0czkxbmovNzNsR1VydktVM1ppVkJobWdaQW90alk3cGJKWnRBano4bWxqY1dqL1BDWkJEd292SzZlcjd3cStyN1VXVUV2TDZhdDExK1U0R09Td3NKVXdLMzBaL1pXZDc1Q1NINmJwV1p1RERQRmw3K21Tc01xcDk4bkw4ZFJuWkQ1ZVZIOEpmbTMxelM5VGlxdk1XRUxvVTQ3cjdyT0UwL1RhOHZUOWg1T1U3S2NGVVR5Z2tvTnE3S1VKYzl0ekl3ZVE0eU5VN1F6YmJ2dVUva1UrVTNKWWYyWWtsdWJjSFkyY1NVS1krUWhVaWVYVWMrTEFkVHNwbytWd05DOE1PSnBMZm1xZ1JIVWpDTVBiNU9Bcm5rRzQ4TDh0cVZ6RzFlTGdaejByR0Q2Mkl6cXNiVWNvbm91TWpUUC9QbStVNW5lRTd5cWtjT1A0YjQ1eGFUblFvRmhFT3Fkc0V6UTRzd2MrOUt2T0liM2laTHV3WmhoVHltWnc4ZStIdkI3NXVrT0dYaHpMRGQ4bERhMGFYdG1OUy9QeDdTK3ZrRS9mMjhRWmhOVngwTnZScGlETFFzUVVtQTJxaXNqTFJMVXVTZEFSeFYxYkF3bTdjL1JHU2FiVFZUOUtJMHo2bGhpYTl2a2JQVHBRRHVKMGRqc05HbXBDbGlkRzRUa1BvbHpnN0pER3FrSS9QSzFBQVJhOEVTYnZ3UTBrKzFwTXRpRHZqd1BPKytrQ3VQRkZLQUhKTVBZd21vcm9tUkM1Q0k2T1RsaE1RQjlCOXZjRTlRVnQrVXRHcGNUOC9HcVZXZis3NzR2emwyNWtIbGRBTm9TdTB6NVRORWZIUnF2dEorbG9ianIxSlcwaTF1b1ltU0IwUEdqMUQyVVBZOTlwQ0ZqTGd5SWRvRDBBUXpEdUlrUk5UMVJ4Zm80NUYxWm9KSGMzYUhrc01WYjB2bzJZSGU3WXIxTEpmUEVPM0tjdmthWGM2SllJajA5VzhTVVJMcnpWUlpGQVhOWmlSWVNJK2w1Mk5mTmNlclBWWmRuVlVGZmtLRTNIaWkyQ3pWR2FORVV3VkJCUFd0VlVySG8yeHJ4VmFpRWFzSSswSjhWNUNlTkMrYTdhVGNRaVFZUFlHOXhQMFFnT3RTRXBJM3QwPSIsIm5vbmNlIjoiNGE2ZDUyODMxNjljYzBiODFlMTMzOTg5M2QzZDNjMDAiLCJ0aW1lc3RhbXAiOiIxNzU0NTU2NDM1MDcyIiwidG9rZW5UeXBlIjoiYWNjZXNzIiwiZGV2aWNlSWQiOiJiMmQyZmRjOTRmMTVkZDZhIiwiaWF0IjoxNzU0NTU2NDM1LCJleHAiOjE3NTQ2NDI4MzV9.NLnCwUZklPCm6QLSsmuD4ZSV-gCTx2Jbrx3d3k1D_Ig","refresh_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXlsb2FkIjoiKzlZcTY5Nk1QV0FoTG1ET2R2RjRaS1RzMHFKLzB6OC9ic213YWVJNlgzeWdETlJmVUxtQUM1Q1d0czkxbmovNzNsR1VydktVM1ppVkJobWdaQW90alk3cGJKWnRBano4bWxqY1dqL1BDWkJEd292SzZlcjd3cStyN1VXVUV2TDZhdDExK1U0R09Td3NKVXdLMzBaL1pXZDc1Q1NINmJwV1p1RERQRmw3K21Tc01xcDk4bkw4ZFJuWkQ1ZVZIOEpmbTMxelM5VGlxdk1XRUxvVTQ3cjdyT0UwL1RhOHZUOWg1T1U3S2NGVVR5Z2tvTnE3S1VKYzl0ekl3ZVE0eU5VN1F6YmJ2dVUva1UrVTNKWWYyWWtsdWJjSFkyY1NVS1krUWhVaWVYVWMrTEFkVHNwbytWd05DOE1PSnBMZm1xZ1JIVWpDTVBiNU9Bcm5rRzQ4TDh0cVZ6RzFlTGdaejByR0Q2Mkl6cXNiVWNvbm91TWpUUC9QbStVNW5lRTd5cWtjT1A0YjQ1eGFUblFvRmhFT3Fkc0V6UTRzd2MrOUt2T0liM2laTHV3WmhoVHltWnc4ZStIdkI3NXVrT0dYaHpMRGQ4bERhMGFYdG1OUy9QeDdTK3ZrRS9mMjhRWmhOVngwTnZScGlETFFzUVVtQTJxaXNqTFJMVXVTZEFSeFYxYkF3bTdjL1JHU2FiVFZUOUtJMHo2bGhpYTl2a2JQVHBRRHVKMGRqc05HbXBDbGlkRzRUa1BvbHpnN0pER3FrSS9QSzFBQVJhOEVTYnZ3UTBrKzFwTXRpRHZqd1BPKytrQ3VQRkZLQUhKTVBZd21vcm9tUkM1Q0k2T1RsaE1RQjlCOXZjRTlRVnQrVXRHcGNUOC9HcVZXZis3NzR2emwyNWtIbGRBTm9TdTB6NVRORWZIUnF2dEorbG9ianIxSlcwaTF1b1ltU0IwUEdqMUQyVVBZOTlwQ0ZqTGd5SWRvRDBBUXpEdUlrUk5UMVJ4Zm80NUYxWm9KSGMzYUhrc01WYjB2bzJZSGU3WXIxTEpmUEVPM0tjdmthWGM2SllJajA5VzhTVVJMcnpWUlpGQVhOWmlSWVNJK2w1Mk5mTmNlclBWWmRuVlVGZmtLRTNIaWkyQ3pWR2FORVV3VkJCUFd0VlVySG8yeHJ4VmFpRWFzSSswSjhWNUNlTkMrYTdhVGNRaVFZUFlHOXhQMFFnT3RTRXBJM3QwPSIsIm5vbmNlIjoiNGE2ZDUyODMxNjljYzBiODFlMTMzOTg5M2QzZDNjMDAiLCJ0aW1lc3RhbXAiOiIxNzU0NTU2NDM1MDcyIiwidG9rZW5UeXBlIjoicmVmcmVzaCIsImp0aSI6IjM4NGRmYzMwLTlmZDktNGZjMi05ZmU1LTU5MWMyMzNiZDE5YiIsImNyZWF0ZWRBdCI6IjIwMjUtMDgtMDdUMDg6NDc6MTUuMTI5WiIsImlhdCI6MTc1NDU1NjQzNSwiZXhwIjoxNzg2MDkyNDM1fQ.R27i4ToNWSBHtWqp3d-2GddCeUEmsxgN_0w3F3GoT5c","token_type":"Bearer","expires_in":86400,"metadata":{"clientId":"client_b3JnX0g1ckh4eWRhUjc0M3lXSlBUZVpuU3MxSw=="}}}
+2025-08-07 16:47:16.195 +08:00 [INF] Successfully authenticated with Saligpay
+2025-08-07 16:47:16.202 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"f3ea5e30-086e-4bb5-a91c-22220e3003f3","amount":14999,"description":"Booking for Room 201 - Aug 08 to Aug 09","webhookUrl":"https://h0zf5p8d-5222.asse.devtunnels.ms/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=f3ea5e30-086e-4bb5-a91c-22220e3003f3","isThirdParty":true,"contact":{"name":"System Admin","email":"admin@staylio.com","contact":"\u002B639000000000"},"metadata":{"bookingId":"f3ea5e30-086e-4bb5-a91c-22220e3003f3","userId":"01983b09-0719-7ab8-b1ad-4bbcb2d72ee2","roomNumber":"201"}}
+2025-08-07 16:47:16.205 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 16:47:16.209 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 16:47:22.059 +08:00 [INF] Received HTTP response headers after 5846.802ms - 201
+2025-08-07 16:47:22.064 +08:00 [INF] End processing HTTP request after 5858.4334ms - 201
+2025-08-07 16:47:22.068 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"7722744c-0834-4d88-992d-f6c505be7298","sessionToken":"75fd2485b66b6dee7bf42f72862bbd3c","amount":14999,"fee":30,"description":"Booking for Room 201 - Aug 08 to Aug 09","checkoutUrl":"https://apisaligpay.microsource.com.ph/checkout/75fd2485b66b6dee7bf42f72862bbd3c","expiresAt":"2025-08-07T09:47:20.184Z","status":"created","createdAt":"2025-08-07T08:47:21.198Z"}}
+2025-08-07 16:47:22.092 +08:00 [INF] Created Saligpay checkout session: SessionId=, CheckoutUrl=https://apisaligpay.microsource.com.ph/checkout/75fd2485b66b6dee7bf42f72862bbd3c, SessionToken=75fd2485b66b6dee7bf42f72862bbd3c, Status=created
+2025-08-07 16:47:22.097 +08:00 [INF] Created checkout session  for booking "f3ea5e30-086e-4bb5-a91c-22220e3003f3", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/75fd2485b66b6dee7bf42f72862bbd3c, CheckoutId: 
+2025-08-07 16:47:48.090 +08:00 [INF] Received webhook payload: {
+  "id": "ac64f098-6fde-4268-8e8f-30618bb08a0f",
+  "externalId": "f3ea5e30-086e-4bb5-a91c-22220e3003f3",
+  "amount": 14999,
+  "description": "Booking for Room 201 - Aug 08 to Aug 09",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "7722744c-0834-4d88-992d-f6c505be7298",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 16:47:48.094 +08:00 [INF] Using ExternalId as booking ID: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 16:47:48.096 +08:00 [INF] Payment webhook details - ID: ac64f098-6fde-4268-8e8f-30618bb08a0f, ExternalId: f3ea5e30-086e-4bb5-a91c-22220e3003f3, Amount: 14999, Status: paid, PaymentMethod: , PaymentSessionId: 7722744c-0834-4d88-992d-f6c505be7298
+2025-08-07 16:47:48.104 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 16:47:48.109 +08:00 [INF] Attempting to parse booking ID from string: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 16:47:48.113 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: ac64f098-6fde-4268-8e8f-30618bb08a0f
+2025-08-07 16:47:48.119 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: ac64f098-6fde-4268-8e8f-30618bb08a0f
+2025-08-07 16:47:48.122 +08:00 [INF] Using externalId as booking ID: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 16:47:48.125 +08:00 [INF] Successfully parsed booking ID: "f3ea5e30-086e-4bb5-a91c-22220e3003f3"
+2025-08-07 16:47:48.129 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "f3ea5e30-086e-4bb5-a91c-22220e3003f3"
+2025-08-07 16:47:48.136 +08:00 [INF] Mapping status PAID to Paid for booking: "f3ea5e30-086e-4bb5-a91c-22220e3003f3"
+2025-08-07 16:47:48.174 +08:00 [INF] Updated booking "f3ea5e30-086e-4bb5-a91c-22220e3003f3" payment status to "Paid"
+2025-08-07 16:47:48.179 +08:00 [INF] Successfully processed payment webhook for booking: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 16:47:48.390 +08:00 [INF] Received webhook payload: {
+  "id": "ac64f098-6fde-4268-8e8f-30618bb08a0f",
+  "externalId": "f3ea5e30-086e-4bb5-a91c-22220e3003f3",
+  "amount": 14999,
+  "description": "Booking for Room 201 - Aug 08 to Aug 09",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "7722744c-0834-4d88-992d-f6c505be7298",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 16:47:48.398 +08:00 [INF] Using ExternalId as booking ID: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 16:47:48.405 +08:00 [INF] Payment webhook details - ID: ac64f098-6fde-4268-8e8f-30618bb08a0f, ExternalId: f3ea5e30-086e-4bb5-a91c-22220e3003f3, Amount: 14999, Status: paid, PaymentMethod: , PaymentSessionId: 7722744c-0834-4d88-992d-f6c505be7298
+2025-08-07 16:47:48.416 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 16:47:48.421 +08:00 [INF] Attempting to parse booking ID from string: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 16:47:48.424 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: ac64f098-6fde-4268-8e8f-30618bb08a0f
+2025-08-07 16:47:48.429 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: ac64f098-6fde-4268-8e8f-30618bb08a0f
+2025-08-07 16:47:48.433 +08:00 [INF] Using externalId as booking ID: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 16:47:48.435 +08:00 [INF] Successfully parsed booking ID: "f3ea5e30-086e-4bb5-a91c-22220e3003f3"
+2025-08-07 16:47:48.439 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "f3ea5e30-086e-4bb5-a91c-22220e3003f3"
+2025-08-07 16:47:48.443 +08:00 [INF] Mapping status PAID to Paid for booking: "f3ea5e30-086e-4bb5-a91c-22220e3003f3"
+2025-08-07 16:47:48.468 +08:00 [INF] Updated booking "f3ea5e30-086e-4bb5-a91c-22220e3003f3" payment status to "Paid"
+2025-08-07 16:47:48.474 +08:00 [INF] Successfully processed payment webhook for booking: f3ea5e30-086e-4bb5-a91c-22220e3003f3
+2025-08-07 17:28:03.038 +08:00 [INF] New booking created: "8e0df1aa-fea7-419a-8cc5-c1aeb0e38054" by user "01983b09-0719-7ab8-b1ad-4bbcb2d72ee2"
+2025-08-07 17:28:24.399 +08:00 [INF] New booking created: "21006e78-1dae-4490-811b-9a66f5ccdb1a" by user "01983b09-0719-7ab8-b1ad-4bbcb2d72ee2"
+2025-08-07 17:28:24.796 +08:00 [INF] Creating checkout for booking "21006e78-1dae-4490-811b-9a66f5ccdb1a": TotalPrice=99.99, Room=101, User=admin@staylio.com
+2025-08-07 17:28:24.806 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 17:28:24.809 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 17:28:26.243 +08:00 [INF] Received HTTP response headers after 1430.9637ms - 200
+2025-08-07 17:28:26.257 +08:00 [INF] End processing HTTP request after 1450.357ms - 200
+2025-08-07 17:28:26.265 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"21006e78-1dae-4490-811b-9a66f5ccdb1a","amount":9999,"description":"Booking for Room 101 - Aug 12 to Aug 13","webhookUrl":"https://h0zf5p8d-5222.asse.devtunnels.ms/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=21006e78-1dae-4490-811b-9a66f5ccdb1a","isThirdParty":true,"contact":{"name":"System Admin","email":"admin@staylio.com","contact":"\u002B639000000000"},"metadata":{"bookingId":"21006e78-1dae-4490-811b-9a66f5ccdb1a","userId":"01983b09-0719-7ab8-b1ad-4bbcb2d72ee2","roomNumber":"101"}}
+2025-08-07 17:28:26.268 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 17:28:26.272 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 17:28:27.585 +08:00 [INF] Received HTTP response headers after 1310.1488ms - 201
+2025-08-07 17:28:27.589 +08:00 [INF] End processing HTTP request after 1320.542ms - 201
+2025-08-07 17:28:27.593 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"0fe40d20-8c22-4f4a-8429-cec218ac77ae","sessionToken":"e6a33269f010c271a7f5a596f65f5850","amount":9999,"fee":30,"description":"Booking for Room 101 - Aug 12 to Aug 13","checkoutUrl":"https://apisaligpay.microsource.com.ph/checkout/e6a33269f010c271a7f5a596f65f5850","expiresAt":"2025-08-07T10:28:26.989Z","status":"created","createdAt":"2025-08-07T09:28:27.295Z"}}
+2025-08-07 17:28:27.599 +08:00 [INF] Created Saligpay checkout session: SessionId=, CheckoutUrl=https://apisaligpay.microsource.com.ph/checkout/e6a33269f010c271a7f5a596f65f5850, SessionToken=e6a33269f010c271a7f5a596f65f5850, Status=created
+2025-08-07 17:28:27.605 +08:00 [INF] Created checkout session  for booking "21006e78-1dae-4490-811b-9a66f5ccdb1a", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/e6a33269f010c271a7f5a596f65f5850, CheckoutId: 
+2025-08-07 17:28:41.553 +08:00 [INF] Received webhook payload: {
+  "id": "25697a57-d4d7-48ef-b7ea-24a29f070aa0",
+  "externalId": "21006e78-1dae-4490-811b-9a66f5ccdb1a",
+  "amount": 9999,
+  "description": "Booking for Room 101 - Aug 12 to Aug 13",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "0fe40d20-8c22-4f4a-8429-cec218ac77ae",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 17:28:41.557 +08:00 [INF] Using ExternalId as booking ID: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 17:28:41.559 +08:00 [INF] Payment webhook details - ID: 25697a57-d4d7-48ef-b7ea-24a29f070aa0, ExternalId: 21006e78-1dae-4490-811b-9a66f5ccdb1a, Amount: 9999, Status: paid, PaymentMethod: , PaymentSessionId: 0fe40d20-8c22-4f4a-8429-cec218ac77ae
+2025-08-07 17:28:41.566 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 17:28:41.569 +08:00 [INF] Attempting to parse booking ID from string: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 17:28:41.571 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: 25697a57-d4d7-48ef-b7ea-24a29f070aa0
+2025-08-07 17:28:41.573 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: 25697a57-d4d7-48ef-b7ea-24a29f070aa0
+2025-08-07 17:28:41.576 +08:00 [INF] Using externalId as booking ID: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 17:28:41.578 +08:00 [INF] Successfully parsed booking ID: "21006e78-1dae-4490-811b-9a66f5ccdb1a"
+2025-08-07 17:28:41.579 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "21006e78-1dae-4490-811b-9a66f5ccdb1a"
+2025-08-07 17:28:41.582 +08:00 [INF] Mapping status PAID to Paid for booking: "21006e78-1dae-4490-811b-9a66f5ccdb1a"
+2025-08-07 17:28:41.603 +08:00 [INF] Updated booking "21006e78-1dae-4490-811b-9a66f5ccdb1a" payment status to "Paid"
+2025-08-07 17:28:41.609 +08:00 [INF] Successfully processed payment webhook for booking: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 17:28:41.820 +08:00 [INF] Received webhook payload: {
+  "id": "25697a57-d4d7-48ef-b7ea-24a29f070aa0",
+  "externalId": "21006e78-1dae-4490-811b-9a66f5ccdb1a",
+  "amount": 9999,
+  "description": "Booking for Room 101 - Aug 12 to Aug 13",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "0fe40d20-8c22-4f4a-8429-cec218ac77ae",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 17:28:41.827 +08:00 [INF] Using ExternalId as booking ID: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 17:28:41.830 +08:00 [INF] Payment webhook details - ID: 25697a57-d4d7-48ef-b7ea-24a29f070aa0, ExternalId: 21006e78-1dae-4490-811b-9a66f5ccdb1a, Amount: 9999, Status: paid, PaymentMethod: , PaymentSessionId: 0fe40d20-8c22-4f4a-8429-cec218ac77ae
+2025-08-07 17:28:41.837 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 17:28:41.840 +08:00 [INF] Attempting to parse booking ID from string: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 17:28:41.843 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: 25697a57-d4d7-48ef-b7ea-24a29f070aa0
+2025-08-07 17:28:41.847 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: 25697a57-d4d7-48ef-b7ea-24a29f070aa0
+2025-08-07 17:28:41.850 +08:00 [INF] Using externalId as booking ID: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 17:28:41.852 +08:00 [INF] Successfully parsed booking ID: "21006e78-1dae-4490-811b-9a66f5ccdb1a"
+2025-08-07 17:28:41.854 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "21006e78-1dae-4490-811b-9a66f5ccdb1a"
+2025-08-07 17:28:41.857 +08:00 [INF] Mapping status PAID to Paid for booking: "21006e78-1dae-4490-811b-9a66f5ccdb1a"
+2025-08-07 17:28:41.861 +08:00 [INF] Updated booking "21006e78-1dae-4490-811b-9a66f5ccdb1a" payment status to "Paid"
+2025-08-07 17:28:41.864 +08:00 [INF] Successfully processed payment webhook for booking: 21006e78-1dae-4490-811b-9a66f5ccdb1a
+2025-08-07 19:36:53.149 +08:00 [INF] New booking created: "8c71aa93-c3df-40be-a60c-39a57a245f7b" by user "01983b09-0719-7ab8-b1ad-4bbcb2d72ee2"
+2025-08-07 19:36:54.169 +08:00 [INF] Creating checkout for booking "8c71aa93-c3df-40be-a60c-39a57a245f7b": TotalPrice=249.99, Room=301, User=admin@staylio.com
+2025-08-07 19:36:54.174 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 19:36:54.178 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 19:36:55.033 +08:00 [INF] Received HTTP response headers after 852.1421ms - 200
+2025-08-07 19:36:55.035 +08:00 [INF] End processing HTTP request after 861.278ms - 200
+2025-08-07 19:36:55.038 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"8c71aa93-c3df-40be-a60c-39a57a245f7b","amount":24999,"description":"Booking for Room 301 - Aug 13 to Aug 14","webhookUrl":"https://h0zf5p8d-5222.asse.devtunnels.ms/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=8c71aa93-c3df-40be-a60c-39a57a245f7b","isThirdParty":true,"contact":{"name":"System Admin","email":"admin@staylio.com","contact":"\u002B639000000000"},"metadata":{"bookingId":"8c71aa93-c3df-40be-a60c-39a57a245f7b","userId":"01983b09-0719-7ab8-b1ad-4bbcb2d72ee2","roomNumber":"301"}}
+2025-08-07 19:36:55.041 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 19:36:55.044 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 19:36:57.120 +08:00 [INF] Received HTTP response headers after 2072.8793ms - 201
+2025-08-07 19:36:57.123 +08:00 [INF] End processing HTTP request after 2081.677ms - 201
+2025-08-07 19:36:57.126 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"f43ce41d-c456-4022-9d60-da8d347ea494","sessionToken":"3b0f974cf9b60e248e05e1c41c425ac8","amount":24999,"fee":30,"description":"Booking for Room 301 - Aug 13 to Aug 14","checkoutUrl":"https://apisaligpay.microsource.com.ph/checkout/3b0f974cf9b60e248e05e1c41c425ac8","expiresAt":"2025-08-07T12:36:56.122Z","status":"created","createdAt":"2025-08-07T11:36:56.489Z"}}
+2025-08-07 19:36:57.135 +08:00 [INF] Created Saligpay checkout session: SessionId=, CheckoutUrl=https://apisaligpay.microsource.com.ph/checkout/3b0f974cf9b60e248e05e1c41c425ac8, SessionToken=3b0f974cf9b60e248e05e1c41c425ac8, Status=created
+2025-08-07 19:36:57.139 +08:00 [INF] Created checkout session  for booking "8c71aa93-c3df-40be-a60c-39a57a245f7b", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/3b0f974cf9b60e248e05e1c41c425ac8, CheckoutId: 
+2025-08-07 19:38:25.669 +08:00 [INF] Received webhook payload: {
+  "id": "cc7a4f34-d898-4522-8ab3-ac7d0522581c",
+  "externalId": "8c71aa93-c3df-40be-a60c-39a57a245f7b",
+  "amount": 24999,
+  "description": "Booking for Room 301 - Aug 13 to Aug 14",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "f43ce41d-c456-4022-9d60-da8d347ea494",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 19:38:25.674 +08:00 [INF] Using ExternalId as booking ID: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 19:38:25.676 +08:00 [INF] Payment webhook details - ID: cc7a4f34-d898-4522-8ab3-ac7d0522581c, ExternalId: 8c71aa93-c3df-40be-a60c-39a57a245f7b, Amount: 24999, Status: paid, PaymentMethod: , PaymentSessionId: f43ce41d-c456-4022-9d60-da8d347ea494
+2025-08-07 19:38:25.682 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 19:38:25.685 +08:00 [INF] Attempting to parse booking ID from string: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 19:38:25.687 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: cc7a4f34-d898-4522-8ab3-ac7d0522581c
+2025-08-07 19:38:25.690 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: cc7a4f34-d898-4522-8ab3-ac7d0522581c
+2025-08-07 19:38:25.692 +08:00 [INF] Using externalId as booking ID: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 19:38:25.694 +08:00 [INF] Successfully parsed booking ID: "8c71aa93-c3df-40be-a60c-39a57a245f7b"
+2025-08-07 19:38:25.696 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "8c71aa93-c3df-40be-a60c-39a57a245f7b"
+2025-08-07 19:38:25.699 +08:00 [INF] Mapping status PAID to Paid for booking: "8c71aa93-c3df-40be-a60c-39a57a245f7b"
+2025-08-07 19:38:25.712 +08:00 [INF] Updated booking "8c71aa93-c3df-40be-a60c-39a57a245f7b" payment status to "Paid"
+2025-08-07 19:38:25.715 +08:00 [INF] Successfully processed payment webhook for booking: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 19:38:26.853 +08:00 [INF] Received webhook payload: {
+  "id": "cc7a4f34-d898-4522-8ab3-ac7d0522581c",
+  "externalId": "8c71aa93-c3df-40be-a60c-39a57a245f7b",
+  "amount": 24999,
+  "description": "Booking for Room 301 - Aug 13 to Aug 14",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "f43ce41d-c456-4022-9d60-da8d347ea494",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 19:38:26.856 +08:00 [INF] Using ExternalId as booking ID: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 19:38:26.858 +08:00 [INF] Payment webhook details - ID: cc7a4f34-d898-4522-8ab3-ac7d0522581c, ExternalId: 8c71aa93-c3df-40be-a60c-39a57a245f7b, Amount: 24999, Status: paid, PaymentMethod: , PaymentSessionId: f43ce41d-c456-4022-9d60-da8d347ea494
+2025-08-07 19:38:26.862 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 19:38:26.865 +08:00 [INF] Attempting to parse booking ID from string: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 19:38:26.868 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: cc7a4f34-d898-4522-8ab3-ac7d0522581c
+2025-08-07 19:38:26.870 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: cc7a4f34-d898-4522-8ab3-ac7d0522581c
+2025-08-07 19:38:26.873 +08:00 [INF] Using externalId as booking ID: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 19:38:26.874 +08:00 [INF] Successfully parsed booking ID: "8c71aa93-c3df-40be-a60c-39a57a245f7b"
+2025-08-07 19:38:26.876 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "8c71aa93-c3df-40be-a60c-39a57a245f7b"
+2025-08-07 19:38:26.879 +08:00 [INF] Mapping status PAID to Paid for booking: "8c71aa93-c3df-40be-a60c-39a57a245f7b"
+2025-08-07 19:38:26.886 +08:00 [INF] Updated booking "8c71aa93-c3df-40be-a60c-39a57a245f7b" payment status to "Paid"
+2025-08-07 19:38:26.889 +08:00 [INF] Successfully processed payment webhook for booking: 8c71aa93-c3df-40be-a60c-39a57a245f7b
+2025-08-07 20:20:12.173 +08:00 [INF] New booking created: "93a964a0-5d51-4113-943b-dbc77e3c653a" by user "01983b09-0719-7ab8-b1ad-4bbcb2d72ee2"
+2025-08-07 20:20:12.549 +08:00 [INF] Creating checkout for booking "93a964a0-5d51-4113-943b-dbc77e3c653a": TotalPrice=249.99, Room=301, User=admin@staylio.com
+2025-08-07 20:20:12.562 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 20:20:12.565 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 20:20:13.790 +08:00 [INF] Received HTTP response headers after 1220.3568ms - 200
+2025-08-07 20:20:13.801 +08:00 [INF] End processing HTTP request after 1239.2693ms - 200
+2025-08-07 20:20:13.805 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"93a964a0-5d51-4113-943b-dbc77e3c653a","amount":24999,"description":"Booking for Room 301 - Aug 27 to Aug 28","webhookUrl":"https://h0zf5p8d-5222.asse.devtunnels.ms/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=93a964a0-5d51-4113-943b-dbc77e3c653a","isThirdParty":true,"contact":{"name":"System Admin","email":"admin@staylio.com","contact":"\u002B639000000000"},"metadata":{"bookingId":"93a964a0-5d51-4113-943b-dbc77e3c653a","userId":"01983b09-0719-7ab8-b1ad-4bbcb2d72ee2","roomNumber":"301"}}
+2025-08-07 20:20:13.809 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 20:20:13.811 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 20:20:15.089 +08:00 [INF] Received HTTP response headers after 1274.3532ms - 201
+2025-08-07 20:20:15.096 +08:00 [INF] End processing HTTP request after 1286.8938ms - 201
+2025-08-07 20:20:15.104 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"4f510b2d-4c15-4af0-8a52-95cd470bd107","sessionToken":"c436abd37ffb947cdc4514f26643ede0","amount":24999,"fee":30,"description":"Booking for Room 301 - Aug 27 to Aug 28","checkoutUrl":"https://apisaligpay.microsource.com.ph/checkout/c436abd37ffb947cdc4514f26643ede0","expiresAt":"2025-08-07T13:20:14.303Z","status":"created","createdAt":"2025-08-07T12:20:14.764Z"}}
+2025-08-07 20:20:15.115 +08:00 [INF] Created Saligpay checkout session: SessionId=, CheckoutUrl=https://apisaligpay.microsource.com.ph/checkout/c436abd37ffb947cdc4514f26643ede0, SessionToken=c436abd37ffb947cdc4514f26643ede0, Status=created
+2025-08-07 20:20:15.125 +08:00 [INF] Created checkout session  for booking "93a964a0-5d51-4113-943b-dbc77e3c653a", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/c436abd37ffb947cdc4514f26643ede0, CheckoutId: 
+2025-08-07 20:20:53.868 +08:00 [INF] Received webhook payload: {
+  "id": "b5f8c2ae-cab5-4725-b4f3-aa7250eafce3",
+  "externalId": "93a964a0-5d51-4113-943b-dbc77e3c653a",
+  "amount": 24999,
+  "description": "Booking for Room 301 - Aug 27 to Aug 28",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "4f510b2d-4c15-4af0-8a52-95cd470bd107",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 20:20:53.874 +08:00 [INF] Using ExternalId as booking ID: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:20:53.877 +08:00 [INF] Payment webhook details - ID: b5f8c2ae-cab5-4725-b4f3-aa7250eafce3, ExternalId: 93a964a0-5d51-4113-943b-dbc77e3c653a, Amount: 24999, Status: paid, PaymentMethod: , PaymentSessionId: 4f510b2d-4c15-4af0-8a52-95cd470bd107
+2025-08-07 20:20:53.882 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 20:20:53.885 +08:00 [INF] Attempting to parse booking ID from string: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:20:53.888 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: b5f8c2ae-cab5-4725-b4f3-aa7250eafce3
+2025-08-07 20:20:53.890 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: b5f8c2ae-cab5-4725-b4f3-aa7250eafce3
+2025-08-07 20:20:53.893 +08:00 [INF] Using externalId as booking ID: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:20:53.895 +08:00 [INF] Successfully parsed booking ID: "93a964a0-5d51-4113-943b-dbc77e3c653a"
+2025-08-07 20:20:53.898 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "93a964a0-5d51-4113-943b-dbc77e3c653a"
+2025-08-07 20:20:53.902 +08:00 [INF] Mapping status PAID to Paid for booking: "93a964a0-5d51-4113-943b-dbc77e3c653a"
+2025-08-07 20:20:53.908 +08:00 [INF] Updated booking "93a964a0-5d51-4113-943b-dbc77e3c653a" payment status to "Paid"
+2025-08-07 20:20:53.911 +08:00 [INF] Successfully processed payment webhook for booking: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:20:54.699 +08:00 [INF] Received webhook payload: {
+  "id": "b5f8c2ae-cab5-4725-b4f3-aa7250eafce3",
+  "externalId": "93a964a0-5d51-4113-943b-dbc77e3c653a",
+  "amount": 24999,
+  "description": "Booking for Room 301 - Aug 27 to Aug 28",
+  "paymentMethod": {
+    "type": ""
+  },
+  "paymentSessionId": "4f510b2d-4c15-4af0-8a52-95cd470bd107",
+  "status": "paid",
+  "contact": {
+    "email": "",
+    "phoneNumber": "",
+    "name": ""
+  },
+  "creditCardDetails": null
+}
+2025-08-07 20:20:54.703 +08:00 [INF] Using ExternalId as booking ID: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:20:54.705 +08:00 [INF] Payment webhook details - ID: b5f8c2ae-cab5-4725-b4f3-aa7250eafce3, ExternalId: 93a964a0-5d51-4113-943b-dbc77e3c653a, Amount: 24999, Status: paid, PaymentMethod: , PaymentSessionId: 4f510b2d-4c15-4af0-8a52-95cd470bd107
+2025-08-07 20:20:54.709 +08:00 [INF] Processing payment with status: paid (lowercase: paid)
+2025-08-07 20:20:54.712 +08:00 [INF] Attempting to parse booking ID from string: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:20:54.714 +08:00 [INF] Created webhook payload with Event: payment.success, PaymentId: b5f8c2ae-cab5-4725-b4f3-aa7250eafce3
+2025-08-07 20:20:54.717 +08:00 [INF] Processing Saligpay webhook: payment.success for payment: b5f8c2ae-cab5-4725-b4f3-aa7250eafce3
+2025-08-07 20:20:54.719 +08:00 [INF] Using externalId as booking ID: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:20:54.721 +08:00 [INF] Successfully parsed booking ID: "93a964a0-5d51-4113-943b-dbc77e3c653a"
+2025-08-07 20:20:54.724 +08:00 [INF] Processing payment status: paid (uppercase: PAID) for booking: "93a964a0-5d51-4113-943b-dbc77e3c653a"
+2025-08-07 20:20:54.727 +08:00 [INF] Mapping status PAID to Paid for booking: "93a964a0-5d51-4113-943b-dbc77e3c653a"
+2025-08-07 20:20:54.733 +08:00 [INF] Updated booking "93a964a0-5d51-4113-943b-dbc77e3c653a" payment status to "Paid"
+2025-08-07 20:20:54.738 +08:00 [INF] Successfully processed payment webhook for booking: 93a964a0-5d51-4113-943b-dbc77e3c653a
+2025-08-07 20:38:59.035 +08:00 [INF] New booking created: "5186e5a8-d6f8-4140-8e96-c74f51d90efe" by user "01983b09-0719-7ab8-b1ad-4bbcb2d72ee2"
+2025-08-07 20:38:59.417 +08:00 [INF] Creating checkout for booking "5186e5a8-d6f8-4140-8e96-c74f51d90efe": TotalPrice=99.99, Room=101, User=admin@staylio.com
+2025-08-07 20:38:59.429 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 20:38:59.439 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/oauth/jwt/validate/access
+2025-08-07 20:39:00.166 +08:00 [INF] Received HTTP response headers after 721.3748ms - 200
+2025-08-07 20:39:00.170 +08:00 [INF] End processing HTTP request after 741.0978ms - 200
+2025-08-07 20:39:00.173 +08:00 [INF] Sending Saligpay checkout request: {"externalId":"5186e5a8-d6f8-4140-8e96-c74f51d90efe","amount":9999,"description":"Booking for Room 101 - Aug 07 to Aug 08","webhookUrl":"https://h0zf5p8d-5222.asse.devtunnels.ms/api/payment/webhook","returnUrl":"http://localhost:5173/booking/payment-success?bookingId=5186e5a8-d6f8-4140-8e96-c74f51d90efe","isThirdParty":true,"contact":{"name":"System Admin","email":"admin@staylio.com","contact":"\u002B639000000000"},"metadata":{"bookingId":"5186e5a8-d6f8-4140-8e96-c74f51d90efe","userId":"01983b09-0719-7ab8-b1ad-4bbcb2d72ee2","roomNumber":"101"}}
+2025-08-07 20:39:00.177 +08:00 [INF] Start processing HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 20:39:00.180 +08:00 [INF] Sending HTTP request POST https://apisaligpay.microsource.com.ph/api/checkout
+2025-08-07 20:39:02.512 +08:00 [INF] Received HTTP response headers after 2329.1693ms - 201
+2025-08-07 20:39:02.518 +08:00 [INF] End processing HTTP request after 2341.1623ms - 201
+2025-08-07 20:39:02.524 +08:00 [INF] Saligpay checkout response: {"success":true,"message":"Payment session created successfully","data":{"id":"7464f9d7-c936-4ecc-aab2-02123f46fddc","sessionToken":"8d782e0ccf07a334da4d19102d123ddb","amount":9999,"fee":30,"description":"Booking for Room 101 - Aug 07 to Aug 08","checkoutUrl":"https://apisaligpay.microsource.com.ph/checkout/8d782e0ccf07a334da4d19102d123ddb","expiresAt":"2025-08-07T13:39:01.507Z","status":"created","createdAt":"2025-08-07T12:39:02.040Z"}}
+2025-08-07 20:39:02.532 +08:00 [INF] Created Saligpay checkout session: SessionId=, CheckoutUrl=https://apisaligpay.microsource.com.ph/checkout/8d782e0ccf07a334da4d19102d123ddb, SessionToken=8d782e0ccf07a334da4d19102d123ddb, Status=created
+2025-08-07 20:39:02.542 +08:00 [INF] Created checkout session  for booking "5186e5a8-d6f8-4140-8e96-c74f51d90efe", CheckoutURL: https://apisaligpay.microsource.com.ph/checkout/8d782e0ccf07a334da4d19102d123ddb, CheckoutId: 
+2025-08-07 20:40:25.236 +08:00 [INF] Application is shutting down...

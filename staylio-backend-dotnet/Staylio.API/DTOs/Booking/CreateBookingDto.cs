@@ -22,4 +22,24 @@ public class CreateBookingDto
 
     [StringLength(500)]
     public string? SpecialRequests { get; set; }
+    
+    // Guest information - optional, will use logged-in user if not provided
+    public GuestInfoDto? GuestInfo { get; set; }
+}
+
+public class GuestInfoDto
+{
+    [StringLength(100)]
+    public string? FirstName { get; set; }
+    
+    [StringLength(100)]
+    public string? LastName { get; set; }
+    
+    [EmailAddress]
+    [StringLength(256)]
+    public string? Email { get; set; }
+    
+    [Phone]
+    [StringLength(20)]
+    public string? Phone { get; set; }
 }

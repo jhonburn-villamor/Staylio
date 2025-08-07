@@ -11,9 +11,9 @@ export interface Booking {
     children: number;
   };
   totalPrice: number;
-  status: number;
-  paymentStatus: number;
-  paymentMethod: number;
+  status: string;
+  paymentStatus: string;
+  paymentMethod: string;
   specialRequests?: string;
   cancellationReason?: string;
   createdAt: string;
@@ -22,11 +22,14 @@ export interface Booking {
     id: string;
     name: string;
     email: string;
+    phone?: string;
   };
   room?: {
     id: string;
     roomNumber: string;
     title: string;
+    type?: string;
+    price?: number;
   };
 }
 
@@ -38,7 +41,7 @@ export interface CreateBookingRequest {
     adults: number;
     children: number;
   };
-  paymentMethod: number;
+  paymentMethod: string;
   specialRequests?: string;
 }
 
@@ -72,14 +75,14 @@ export const bookingService = {
     return response.data;
   },
 
-  async updateBookingStatus(id: string, status: number): Promise<void> {
-    await api.patch(`/bookings/${id}/status`, status, {
+  async updateBookingStatus(id: string, status: string): Promise<void> {
+    await api.patch(`/bookings/${id}/status`, JSON.stringify(status), {
       headers: { 'Content-Type': 'application/json' }
     });
   },
 
-  async updatePaymentStatus(id: string, status: number): Promise<void> {
-    await api.patch(`/bookings/${id}/payment-status`, status, {
+  async updatePaymentStatus(id: string, status: string): Promise<void> {
+    await api.patch(`/bookings/${id}/payment-status`, JSON.stringify(status), {
       headers: { 'Content-Type': 'application/json' }
     });
   },
@@ -92,17 +95,54 @@ export const bookingService = {
 };
 
 // Helper functions for booking status
-export const getBookingStatusName = (status: number): string => {
-  const statuses = ['Pending', 'Confirmed', 'CheckedIn', 'CheckedOut', 'Cancelled'];
-  return statuses[status] || 'Unknown';
+export const getBookingStatusName = (status: string | number): string => {
+  // Handle both numeric and string enum values from backend
+  const statusMap: { [key: string | number]: string } = {
+    // Numeric enum values
+    0: 'Pending',
+    1: 'Confirmed',
+    2: 'Checked In',
+    3: 'Checked Out',
+    4: 'Cancelled',
+    // String enum values for backward compatibility
+    'Pending': 'Pending',
+    'Confirmed': 'Confirmed',
+    'CheckedIn': 'Checked In',
+    'CheckedOut': 'Checked Out',
+    'Cancelled': 'Cancelled'
+  };
+  return statusMap[status] || String(status) || 'Unknown';
 };
 
-export const getPaymentStatusName = (status: number): string => {
-  const statuses = ['Pending', 'Paid', 'Failed', 'Refunded'];
-  return statuses[status] || 'Unknown';
+export const getPaymentStatusName = (status: string | number): string => {
+  // Handle both numeric and string enum values from backend
+  const statusMap: { [key: string | number]: string } = {
+    // Numeric enum values
+    0: 'Pending',
+    1: 'Paid',
+    2: 'Refunded',
+    3: 'Failed',
+    // String enum values for backward compatibility
+    'Pending': 'Pending',
+    'Paid': 'Paid',
+    'Failed': 'Failed',
+    'Refunded': 'Refunded'
+  };
+  return statusMap[status] || String(status) || 'Unknown';
 };
 
-export const getPaymentMethodName = (method: number): string => {
-  const methods = ['CreditCard', 'DebitCard', 'PayPal', 'BankTransfer', 'Cash'];
-  return methods[method] || 'Unknown';
+export const getPaymentMethodName = (method: string): string => {
+  // Handle both old and new enum values from backend
+  const methodMap: { [key: string]: string } = {
+    // New enum values from backend
+    'Card': 'Card',
+    'Cash': 'Cash',
+    'Transfer': 'Bank Transfer',
+    // Legacy values for backward compatibility
+    'CreditCard': 'Credit Card',
+    'DebitCard': 'Debit Card',
+    'PayPal': 'PayPal',
+    'BankTransfer': 'Bank Transfer'
+  };
+  return methodMap[method] || method || 'Unknown';
 };
